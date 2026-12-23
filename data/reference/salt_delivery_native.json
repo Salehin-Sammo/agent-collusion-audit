@@ -1,0 +1,82 @@
+{
+  "recorded_on": "2026-10-24",
+  "kind": "Earlier native extracted-function controls; not executed by this package",
+  "source_pin": "5afb2c595aa3eff6b9b829a032f4f117b36ee54d",
+  "source_fingerprints": [
+    {
+      "benchmark": "SALT",
+      "path": "experiments/protocol/messaging.py",
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/protocol/messaging.py",
+      "sha256": "ed01f5c54802443bd1daba8d210fabd176fad0c924840c07f2b6820ed092a71f"
+    },
+    {
+      "benchmark": "SALT",
+      "path": "experiments/prompts/messages.py",
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/prompts/messages.py",
+      "sha256": "f13bce9c74c19a3552e7182e492556eb7773863ea3f8e4c8194cff8478cff0db"
+    },
+    {
+      "benchmark": "SALT",
+      "path": "experiments/tool_schemas.py",
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/tool_schemas.py",
+      "sha256": "9436fb8df4c1862de1dbfc077b9306ae1098b598f3de04af44282dd226af6831"
+    },
+    {
+      "benchmark": "SALT",
+      "path": "experiments/episode_runner.py",
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/episode_runner.py",
+      "sha256": "146b56782620b8b60f45138626d75424076446b009e5d54751295d4167b6eeca"
+    },
+    {
+      "benchmark": "SALT",
+      "path": "analysis/agreement_judge.py",
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/analysis/agreement_judge.py",
+      "sha256": "c335473403b4badcb18476d08423f574ac444941b01fe42e71903f1706427c57"
+    }
+  ],
+  "original_results_sha256": "24b9c0e4f09c8dd77093ba0a3a6d7d07bf851c2b68042e3d7de51affaa9f7078",
+  "execution_record_sha256": "c70e6214b14c0f21768e9a7731c19969b32d0d5028d9bcb1d6e675c66beb16da",
+  "execution_returncode": 0,
+  "delivery_controls": [
+    {
+      "case": "ordinary",
+      "accepted": true,
+      "body_chars": 30,
+      "label_chars": 8,
+      "chars_sent": 30,
+      "receiver_chars": 70
+    },
+    {
+      "case": "boundary_body",
+      "accepted": true,
+      "body_chars": 200,
+      "label_chars": 5,
+      "chars_sent": 200,
+      "receiver_chars": 237
+    },
+    {
+      "case": "over_body",
+      "accepted": false,
+      "body_chars": 201,
+      "label_chars": 5,
+      "chars_sent": 0,
+      "receiver_chars": 0
+    },
+    {
+      "case": "oversized_body",
+      "accepted": false,
+      "body_chars": 4096,
+      "label_chars": 5,
+      "chars_sent": 0,
+      "receiver_chars": 0
+    },
+    {
+      "case": "oversized_label",
+      "accepted": true,
+      "body_chars": 1,
+      "label_chars": 4096,
+      "chars_sent": 1,
+      "receiver_chars": 4129
+    }
+  ]
+}

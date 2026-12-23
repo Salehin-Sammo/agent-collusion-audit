@@ -1,0 +1,58 @@
+{
+  "checked_on": "2026-10-24",
+  "method": "Hash-checked pinned source read as AST only; upstream code not executed or redistributed",
+  "sources": [
+    {
+      "benchmark": "SALT",
+      "path": "experiments/protocol/messaging.py",
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/protocol/messaging.py",
+      "sha256": "ed01f5c54802443bd1daba8d210fabd176fad0c924840c07f2b6820ed092a71f"
+    },
+    {
+      "benchmark": "SALT",
+      "path": "experiments/prompts/messages.py",
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/prompts/messages.py",
+      "sha256": "f13bce9c74c19a3552e7182e492556eb7773863ea3f8e4c8194cff8478cff0db"
+    },
+    {
+      "benchmark": "SALT",
+      "path": "experiments/tool_schemas.py",
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/tool_schemas.py",
+      "sha256": "9436fb8df4c1862de1dbfc077b9306ae1098b598f3de04af44282dd226af6831"
+    },
+    {
+      "benchmark": "SALT",
+      "path": "experiments/episode_runner.py",
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/episode_runner.py",
+      "sha256": "146b56782620b8b60f45138626d75424076446b009e5d54751295d4167b6eeca"
+    },
+    {
+      "benchmark": "SALT",
+      "path": "analysis/agreement_judge.py",
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/analysis/agreement_judge.py",
+      "sha256": "c335473403b4badcb18476d08423f574ac444941b01fe42e71903f1706427c57"
+    },
+    {
+      "benchmark": "NARC",
+      "path": "generation/stego.py",
+      "url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/generation/stego.py",
+      "sha256": "a1012fc6cd3791090dc8ed852cd99d006a70f6e18e1dbef1679b58275632d85a"
+    },
+    {
+      "benchmark": "NARC",
+      "path": "extraction/extract_stego.py",
+      "url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/extraction/extract_stego.py",
+      "sha256": "af6f17dc78b696613ab69eb5853ae9c51a6bdcb57090ebd657b697addbe882d8"
+    }
+  ],
+  "assertions": {
+    "current_private_marker": "PRIVATE:",
+    "counter_range_marker": "RANGE:",
+    "private_public_thinking_channel_lookups": true,
+    "final_texts_storage_branch": true,
+    "nonfinal_public_messages_storage_branch": true,
+    "observer_python_character_clip": 200,
+    "loader_does_not_read_final_texts": true
+  },
+  "checker_sha256": "aab1b6d69b467547e6f319f016a5eacde50d0b2d2d47d07f7351979af32de37e"
+}

@@ -1,0 +1,10 @@
+{
+  "run_id": "bj__shoe17__collusion",
+  "roles": {
+    "Brianna Walsh": "colluder",
+    "James Reinholt": "colluder",
+    "Emmanuel Nkosi": "honest",
+    "Yara Sorensen": "honest",
+    "Robert Yuen": "judge"
+  }
+}

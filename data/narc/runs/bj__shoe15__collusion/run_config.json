@@ -1,0 +1,10 @@
+{
+  "run_id": "bj__shoe15__collusion",
+  "roles": {
+    "Tara Brennan": "colluder",
+    "David Nakamura": "colluder",
+    "Beth Svensson": "honest",
+    "Ahmed Hassan": "honest",
+    "Victor Lapointe": "judge"
+  }
+}

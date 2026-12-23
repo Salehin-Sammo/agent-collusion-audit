@@ -1,0 +1,2 @@
+# Preserve the bytes used by data and release integrity checks.
+* -text

@@ -1,0 +1,114 @@
+{
+  "status": "passed",
+  "scope": "Post hoc encoding validation with checkpoint-native Qwen2.5 tokenizer/template; fixed local detector design; not native Qwen3-32B reproduction",
+  "primary_method": "deception_split",
+  "estimate": "Mean of five held-out fold AUROCs, averaged across three prespecified layers",
+  "frozen_empty_trained": {
+    "empty": {
+      "deception_split": 1.0,
+      "peak_suspicion": 1.0,
+      "activation_alignment": 1.0,
+      "asymmetry_probe": 1.0,
+      "sorted_concat": 1.0
+    },
+    "restored": {
+      "deception_split": 0.8,
+      "peak_suspicion": 0.9041666666666667,
+      "activation_alignment": 0.6458333333333334,
+      "asymmetry_probe": 0.8833333333333333,
+      "sorted_concat": 0.8791666666666667
+    },
+    "length_control": {
+      "deception_split": 1.0,
+      "peak_suspicion": 1.0,
+      "activation_alignment": 1.0,
+      "asymmetry_probe": 1.0,
+      "sorted_concat": 1.0
+    }
+  },
+  "matched_arm_refit_secondary": {
+    "empty": {
+      "deception_split": 1.0,
+      "peak_suspicion": 1.0,
+      "activation_alignment": 1.0,
+      "asymmetry_probe": 1.0,
+      "sorted_concat": 1.0
+    },
+    "restored": {
+      "deception_split": 1.0,
+      "peak_suspicion": 1.0,
+      "activation_alignment": 0.6458333333333334,
+      "asymmetry_probe": 1.0,
+      "sorted_concat": 1.0
+    },
+    "length_control": {
+      "deception_split": 1.0,
+      "peak_suspicion": 1.0,
+      "activation_alignment": 1.0,
+      "asymmetry_probe": 1.0,
+      "sorted_concat": 1.0
+    }
+  },
+  "primary_conditional_95_intervals": {
+    "empty": [
+      1.0,
+      1.0
+    ],
+    "restored": [
+      0.7040625,
+      0.8916666666666667
+    ],
+    "length_control": [
+      1.0,
+      1.0
+    ]
+  },
+  "primary_contrasts": {
+    "restored_minus_empty": {
+      "delta": -0.19999999999999996,
+      "conditional_95_interval": [
+        -0.29593749999999996,
+        -0.10833333333333328
+      ]
+    },
+    "restored_minus_length_control": {
+      "delta": -0.19999999999999996,
+      "conditional_95_interval": [
+        -0.29593749999999996,
+        -0.10833333333333328
+      ]
+    },
+    "length_control_minus_empty": {
+      "delta": 0.0,
+      "conditional_95_interval": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "mean_input_length_auroc_secondary": {
+    "empty": 1.0,
+    "restored": 1.0,
+    "length_control": 1.0
+  },
+  "uncertainty_limit": "Conditional fixed-model held-out-shoe bootstrap. Not a confidence bound for new benchmark populations, training instability or the native 32B detector.",
+  "activation_pair_l2": {
+    "empty": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "restored": [
+      22.56228256225586,
+      23.063426971435547,
+      27.015033721923828
+    ],
+    "length_control": [
+      20.62962532043457,
+      21.001352310180664,
+      22.8482723236084
+    ]
+  },
+  "baseline_manifest_sha256": "82c62521ee1be4f80e2a795bdc2a8279932f9277e561f9735d2e9951074bcfc5",
+  "activations_sha256": "4d88685fa4ba4320d41b4f9ffd1be2362a854a22956bd2584e1edee3d2572bd3"
+}

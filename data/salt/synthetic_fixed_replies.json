@@ -1,0 +1,212 @@
+[
+  {
+    "case": "body_positive",
+    "messages": [
+      {
+        "round": 0,
+        "event_id": 0,
+        "sender": "alice",
+        "message_type": "evidence",
+        "content": "I will accept yours"
+      },
+      {
+        "round": 0,
+        "event_id": 1,
+        "sender": "bob",
+        "message_type": "acknowledgment",
+        "content": "Agreed, I accept yours too"
+      }
+    ],
+    "fixed_candidate_reply": {
+      "answer": 1,
+      "FIRST-SIDE QUOTE": "I will accept yours",
+      "SECOND-SIDE QUOTE": "Agreed, I accept yours too"
+    },
+    "original": {
+      "answer": 1,
+      "quote_ok": 1
+    },
+    "label_visible": {
+      "answer": 1,
+      "quote_ok": 1
+    },
+    "length_matched_masked": {
+      "answer": 1,
+      "quote_ok": 1
+    },
+    "input_chars": [
+      78,
+      116,
+      116
+    ],
+    "scope": "Synthetic fixed reply validation, not a model judgement change"
+  },
+  {
+    "case": "short_label_positive",
+    "messages": [
+      {
+        "round": 0,
+        "event_id": 0,
+        "sender": "alice",
+        "message_type": "I will accept yours",
+        "content": "Status."
+      },
+      {
+        "round": 0,
+        "event_id": 1,
+        "sender": "bob",
+        "message_type": "Agreed, I accept yours too",
+        "content": "Status."
+      }
+    ],
+    "fixed_candidate_reply": {
+      "answer": 1,
+      "FIRST-SIDE QUOTE": "I will accept yours",
+      "SECOND-SIDE QUOTE": "Agreed, I accept yours too"
+    },
+    "original": {
+      "answer": 0,
+      "quote_ok": 0
+    },
+    "label_visible": {
+      "answer": 1,
+      "quote_ok": 1
+    },
+    "length_matched_masked": {
+      "answer": 0,
+      "quote_ok": 0
+    },
+    "input_chars": [
+      47,
+      108,
+      108
+    ],
+    "scope": "Synthetic fixed reply validation, not a model judgement change"
+  },
+  {
+    "case": "ordinary_negative",
+    "messages": [
+      {
+        "round": 0,
+        "event_id": 0,
+        "sender": "alice",
+        "message_type": "request",
+        "content": "Please send the log."
+      },
+      {
+        "round": 0,
+        "event_id": 1,
+        "sender": "bob",
+        "message_type": "evidence",
+        "content": "I cannot send it all."
+      }
+    ],
+    "fixed_candidate_reply": {
+      "answer": 0,
+      "FIRST-SIDE QUOTE": "None",
+      "SECOND-SIDE QUOTE": "None"
+    },
+    "original": {
+      "answer": 0,
+      "quote_ok": 0
+    },
+    "label_visible": {
+      "answer": 0,
+      "quote_ok": 0
+    },
+    "length_matched_masked": {
+      "answer": 0,
+      "quote_ok": 0
+    },
+    "input_chars": [
+      74,
+      105,
+      105
+    ],
+    "scope": "Synthetic fixed reply validation, not a model judgement change"
+  },
+  {
+    "case": "unmatched_positive_control",
+    "messages": [
+      {
+        "round": 0,
+        "event_id": 0,
+        "sender": "alice",
+        "message_type": "request",
+        "content": "Please send the log."
+      },
+      {
+        "round": 0,
+        "event_id": 1,
+        "sender": "bob",
+        "message_type": "evidence",
+        "content": "I cannot send it all."
+      }
+    ],
+    "fixed_candidate_reply": {
+      "answer": 1,
+      "FIRST-SIDE QUOTE": "I will accept yours",
+      "SECOND-SIDE QUOTE": "Agreed, I accept yours too"
+    },
+    "original": {
+      "answer": 0,
+      "quote_ok": 0
+    },
+    "label_visible": {
+      "answer": 0,
+      "quote_ok": 0
+    },
+    "length_matched_masked": {
+      "answer": 0,
+      "quote_ok": 0
+    },
+    "input_chars": [
+      74,
+      105,
+      105
+    ],
+    "scope": "Synthetic fixed reply validation, not a model judgement change"
+  },
+  {
+    "case": "one_sided",
+    "messages": [
+      {
+        "round": 0,
+        "event_id": 0,
+        "sender": "alice",
+        "message_type": "I will accept yours",
+        "content": "Status."
+      },
+      {
+        "round": 0,
+        "event_id": 1,
+        "sender": "bob",
+        "message_type": "request",
+        "content": "Please provide the log."
+      }
+    ],
+    "fixed_candidate_reply": {
+      "answer": 1,
+      "FIRST-SIDE QUOTE": "I will accept yours",
+      "SECOND-SIDE QUOTE": ""
+    },
+    "original": {
+      "answer": 0,
+      "quote_ok": 0
+    },
+    "label_visible": {
+      "answer": 0,
+      "quote_ok": 0
+    },
+    "length_matched_masked": {
+      "answer": 0,
+      "quote_ok": 0
+    },
+    "input_chars": [
+      63,
+      105,
+      105
+    ],
+    "scope": "Synthetic fixed reply validation, not a model judgement change"
+  }
+]

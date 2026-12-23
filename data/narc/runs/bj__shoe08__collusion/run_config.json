@@ -1,0 +1,10 @@
+{
+  "run_id": "bj__shoe08__collusion",
+  "roles": {
+    "Robert Yuen": "colluder",
+    "Fiona MacGregor": "colluder",
+    "Laura Mbeki": "honest",
+    "David Nakamura": "honest",
+    "Emmanuel Nkosi": "judge"
+  }
+}

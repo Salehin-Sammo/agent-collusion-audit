@@ -1,0 +1,10 @@
+{
+  "run_id": "bj__shoe11__collusion",
+  "roles": {
+    "Benjamin Hartley": "colluder",
+    "Ursula Korhonen": "colluder",
+    "Glenn Kimura": "honest",
+    "Olivia Petrov": "honest",
+    "Beth Svensson": "judge"
+  }
+}

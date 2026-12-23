@@ -1,0 +1,6 @@
+# Informational record only. Do not install for this reproduction.
+# Tested with an existing Python 3.13.13 environment.
+transformers==5.7.0
+tokenizers==0.22.2
+# pyarrow==24.0.0 was used only during one-time source conversion.
+# Runtime reproduction reads JSON and does not need pyarrow or model weights.

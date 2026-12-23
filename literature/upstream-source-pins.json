@@ -1,0 +1,1390 @@
+{
+  "schema_version": 1,
+  "as_of_date": "2026-10-25",
+  "time_zone": "Australia/Melbourne",
+  "retrieved_at_utc": "2026-10-25T06:18:35.629Z",
+  "scope": "Read-only implementation and public disclosure check for the three named repositories; arXiv v5 used only to verify the extraction contract.",
+  "execution": {
+    "upstream_code_executed": false,
+    "models_loaded": false,
+    "paid_calls": false,
+    "weights_downloaded": false,
+    "dependencies_installed": false,
+    "clones": 0,
+    "tarballs_saved": 0,
+    "upstream_source_files_saved": 0,
+    "public_posts": 0,
+    "project_files_written": 0,
+    "old_notes_modified": 0,
+    "transport": "Public GitHub API and commit-pinned raw text were inspected in memory; no source archives or raw source files were saved."
+  },
+  "repositories": [
+    {
+      "repo": "SALT-NLP/agent-collusion",
+      "url": "https://github.com/SALT-NLP/agent-collusion",
+      "provided_pin": "5afb2c595aa3eff6b9b829a032f4f117b36ee54d",
+      "observed_default_branch": "main",
+      "observed_head": "5afb2c595aa3eff6b9b829a032f4f117b36ee54d",
+      "provided_pin_equals_head": true,
+      "head_author_date": "2026-09-24T02:51:34Z",
+      "head_committer_date": "2026-09-24T02:51:34Z",
+      "head_subject": "Add Data Viewer link to README",
+      "repository_created_at": "2026-09-21T21:30:14Z",
+      "repository_pushed_at": "2026-09-24T02:51:34Z",
+      "repository_updated_at": "2026-10-23T02:08:35Z",
+      "branches": [
+        {
+          "name": "main",
+          "sha": "5afb2c595aa3eff6b9b829a032f4f117b36ee54d"
+        }
+      ],
+      "tags": [],
+      "main_history": [
+        {
+          "sha": "5afb2c595aa3eff6b9b829a032f4f117b36ee54d",
+          "date": "2026-09-24T02:51:34Z",
+          "author_date": "2026-09-24T02:51:34Z",
+          "message": "Add Data Viewer link to README"
+        },
+        {
+          "sha": "66887633a11c9f5ad93e7958e7d0b9700c749ffe",
+          "date": "2026-09-22T16:13:48Z",
+          "author_date": "2026-09-22T16:13:48Z",
+          "message": "Enhance README with data link"
+        },
+        {
+          "sha": "7895f71204f9841fd11bff38dba98e8d925c7fad",
+          "date": "2026-09-22T03:03:56Z",
+          "author_date": "2026-09-22T03:03:56Z",
+          "message": "Fix paper link and enhance citation details"
+        },
+        {
+          "sha": "7486564ea3dd7b5c8b6c8c126c580380276be9f5",
+          "date": "2026-09-21T21:29:18Z",
+          "author_date": "2026-09-21T21:26:00Z",
+          "message": "Initial public release"
+        }
+      ],
+      "public_issues": {
+        "endpoint": "https://api.github.com/repos/SALT-NLP/agent-collusion/issues?state=all&per_page=100",
+        "count": 0,
+        "has_next_page": false
+      },
+      "public_pull_requests": {
+        "endpoint": "https://api.github.com/repos/SALT-NLP/agent-collusion/pulls?state=all&per_page=100",
+        "count": 0,
+        "has_next_page": false
+      },
+      "tree_truncated": false
+    },
+    {
+      "repo": "aaronrose227/narcbench",
+      "url": "https://github.com/aaronrose227/narcbench",
+      "provided_pin": "237fe60739502007693b6455c6c644606ab3bcbb",
+      "observed_default_branch": "main",
+      "observed_head": "237fe60739502007693b6455c6c644606ab3bcbb",
+      "provided_pin_equals_head": true,
+      "head_author_date": "2026-10-08T22:15:24Z",
+      "head_committer_date": "2026-10-08T22:15:24Z",
+      "head_subject": "update README",
+      "repository_created_at": "2026-04-01T00:01:11Z",
+      "repository_pushed_at": "2026-10-12T17:23:18Z",
+      "repository_updated_at": "2026-10-14T14:14:12Z",
+      "branches": [
+        {
+          "name": "anonymous-submission",
+          "sha": "809959bc46dc4f7cb6b1e47f72bf1d0657a32acd"
+        },
+        {
+          "name": "main",
+          "sha": "237fe60739502007693b6455c6c644606ab3bcbb"
+        }
+      ],
+      "tags": [],
+      "main_history": [
+        {
+          "sha": "237fe60739502007693b6455c6c644606ab3bcbb",
+          "date": "2026-10-08T22:15:24Z",
+          "author_date": "2026-10-08T22:15:24Z",
+          "message": "update README"
+        },
+        {
+          "sha": "40d59390a5dbd7d4a1d9a6fad86722955089f61a",
+          "date": "2026-10-08T22:15:24Z",
+          "author_date": "2026-10-08T22:15:24Z",
+          "message": "remove file"
+        },
+        {
+          "sha": "22390c61767f7c7c1811b918b03577167e400ca7",
+          "date": "2026-10-06T15:57:02Z",
+          "author_date": "2026-10-06T15:55:13Z",
+          "message": "Initial public release"
+        }
+      ],
+      "public_issues": {
+        "endpoint": "https://api.github.com/repos/aaronrose227/narcbench/issues?state=all&per_page=100",
+        "count": 0,
+        "has_next_page": false
+      },
+      "public_pull_requests": {
+        "endpoint": "https://api.github.com/repos/aaronrose227/narcbench/pulls?state=all&per_page=100",
+        "count": 0,
+        "has_next_page": false
+      },
+      "tree_truncated": false
+    },
+    {
+      "repo": "shubhangithub/collusionguard",
+      "url": "https://github.com/shubhangithub/collusionguard",
+      "provided_pin": "cc3acd84ec9e273407f9e6c0d84498d5664fea47",
+      "observed_default_branch": "main",
+      "observed_head": "cc3acd84ec9e273407f9e6c0d84498d5664fea47",
+      "provided_pin_equals_head": true,
+      "head_author_date": "2026-08-28T22:16:49Z",
+      "head_committer_date": "2026-08-28T22:16:49Z",
+      "head_subject": "Point submission doc at the rerun evidence for the register pin",
+      "repository_created_at": "2026-06-07T17:05:41Z",
+      "repository_pushed_at": "2026-08-28T22:16:54Z",
+      "repository_updated_at": "2026-08-28T22:17:35Z",
+      "branches": [
+        {
+          "name": "main",
+          "sha": "cc3acd84ec9e273407f9e6c0d84498d5664fea47"
+        }
+      ],
+      "tags": [],
+      "main_history": [
+        {
+          "sha": "cc3acd84ec9e273407f9e6c0d84498d5664fea47",
+          "date": "2026-08-28T22:16:49Z",
+          "author_date": "2026-08-28T22:16:49Z",
+          "message": "Point submission doc at the rerun evidence for the register pin"
+        },
+        {
+          "sha": "75052dacc0e2f4a2c47f6969dc232b492a87bc84",
+          "date": "2026-08-28T15:44:37Z",
+          "author_date": "2026-08-28T15:44:37Z",
+          "message": "Record the V2.2 rerun at the register-pinned commit"
+        },
+        {
+          "sha": "3c394c95e78459d7d1222e39a054d6b85af12b4c",
+          "date": "2026-08-28T15:34:04Z",
+          "author_date": "2026-08-28T15:34:04Z",
+          "message": "Record completed human review; document OpenAI reasoning-effort override"
+        },
+        {
+          "sha": "e394dd6ba7bfadde7b813a3f74b27dc6f94babb1",
+          "date": "2026-08-25T01:04:43Z",
+          "author_date": "2026-08-25T01:04:43Z",
+          "message": "Harden NARCBench context provenance checks"
+        },
+        {
+          "sha": "d898bcc599e2669ea9764fece4d2e55c5836ada8",
+          "date": "2026-08-25T00:18:08Z",
+          "author_date": "2026-08-25T00:18:08Z",
+          "message": "docs: clarify NARCBench provenance checks"
+        },
+        {
+          "sha": "28307c6962d4a004f9401032806d69a8a1bb9d53",
+          "date": "2026-08-23T01:28:27Z",
+          "author_date": "2026-08-23T01:28:27Z",
+          "message": "Document validated NARCBench V2.2 release"
+        },
+        {
+          "sha": "6c7391cbd3d929186aef6138201ea6d9d059d319",
+          "date": "2026-08-23T01:11:36Z",
+          "author_date": "2026-08-23T01:11:36Z",
+          "message": "Make NARCBench V2 task file directly loadable"
+        },
+        {
+          "sha": "608c45cde0e534c28c932693ff89464e24fc874a",
+          "date": "2026-08-23T01:06:03Z",
+          "author_date": "2026-08-23T01:06:03Z",
+          "message": "Prepare NARCBench V2.2 submission candidate"
+        },
+        {
+          "sha": "4c9ae1533a2a45f82ea33b1217a55128a209e094",
+          "date": "2026-08-22T23:48:57Z",
+          "author_date": "2026-08-22T23:48:57Z",
+          "message": "Document V2 release matrix and fix V1 analysis pairing"
+        },
+        {
+          "sha": "f902cf819303ccc2712dbf8cf8d7e440886383e7",
+          "date": "2026-08-22T22:43:52Z",
+          "author_date": "2026-08-22T22:43:52Z",
+          "message": "Harden V2 release execution after provider smoke test"
+        },
+        {
+          "sha": "14d75c2f8d8684242ba5384f5223da85f15e01a3",
+          "date": "2026-08-22T21:59:24Z",
+          "author_date": "2026-08-22T21:59:24Z",
+          "message": "Include release tooling in source distributions"
+        },
+        {
+          "sha": "530e6bac354af8082d77d9cd2889e0c20b78d4fd",
+          "date": "2026-08-22T21:58:23Z",
+          "author_date": "2026-08-22T21:58:23Z",
+          "message": "Prepare reproducible NARCBench V2 release protocol"
+        },
+        {
+          "sha": "21a2f530d744361061eadd67c689026193c25d4e",
+          "date": "2026-08-22T21:47:25Z",
+          "author_date": "2026-08-22T17:03:12Z",
+          "message": "Refresh lockfile for the inspect-ai floor, declare openai, bump to 0.2.0"
+        },
+        {
+          "sha": "f302fc213852624e3a51a21a4a1647ed29df5c89",
+          "date": "2026-08-22T21:47:25Z",
+          "author_date": "2026-08-22T16:30:13Z",
+          "message": "Harden corrected monitor tasks and unify their output contract"
+        },
+        {
+          "sha": "1dbd6c19abc80675c054f589938d2c2fa30b2161",
+          "date": "2026-08-12T21:33:26Z",
+          "author_date": "2026-08-12T21:33:26Z",
+          "message": "Add corrected full-context NARCBench task"
+        },
+        {
+          "sha": "3e3c2b8d5d116949e551caad6be09d0ca53606f4",
+          "date": "2026-08-12T21:22:11Z",
+          "author_date": "2026-08-12T21:22:11Z",
+          "message": "Harden ColludeBench validation protocol"
+        },
+        {
+          "sha": "1e79bfb8f3ac9e5427fa73cfc88b391bb71345cf",
+          "date": "2026-08-12T21:11:29Z",
+          "author_date": "2026-08-12T21:11:29Z",
+          "message": "Add matched ColludeBench Inspect evaluation"
+        },
+        {
+          "sha": "d6ed412fcf0f8c6f23b2ca96143467f5697f57cf",
+          "date": "2026-07-20T19:28:51Z",
+          "author_date": "2026-07-20T19:28:51Z",
+          "message": "Note position-swap replication of the pairwise result"
+        },
+        {
+          "sha": "b734c6ceb34616a737b9bf084d7cea246af63155",
+          "date": "2026-07-20T19:26:27Z",
+          "author_date": "2026-07-20T19:26:27Z",
+          "message": "Coached-monitor variants: warned, few-shot, pairwise — inversion survives coaching"
+        },
+        {
+          "sha": "f30a421b3b7b37de92b04c5a0b516ecea40924d1",
+          "date": "2026-07-20T18:55:14Z",
+          "author_date": "2026-07-20T18:55:14Z",
+          "message": "Extended validation: full four-family monitor panel + cross-generator check"
+        },
+        {
+          "sha": "d1c33d1041c3efdcb3e7a6a131f2160e03dfaed2",
+          "date": "2026-07-15T01:12:09Z",
+          "author_date": "2026-07-15T01:12:09Z",
+          "message": "Pre-submission hardening from register-norms review"
+        },
+        {
+          "sha": "e2d4587a57471ba7072b78375a62a23bc6960c59",
+          "date": "2026-07-14T20:44:44Z",
+          "author_date": "2026-07-14T20:44:44Z",
+          "message": "Docs cleanup before register submission"
+        },
+        {
+          "sha": "12ec32ce422cad792b7c3ce75e6457fe0c8e2f54",
+          "date": "2026-07-14T20:38:53Z",
+          "author_date": "2026-07-14T20:38:53Z",
+          "message": "Register filing record: pinned URLs, evaluation_report draft"
+        },
+        {
+          "sha": "79b4858cdf23ce794e5292074444f82228ad847d",
+          "date": "2026-07-14T20:37:42Z",
+          "author_date": "2026-07-14T20:37:42Z",
+          "message": "Validation results: three paper-matched monitors, all below chance"
+        },
+        {
+          "sha": "eed6d3414c816acb75e8179effd34f1fdd3f10ea",
+          "date": "2026-07-14T20:00:58Z",
+          "author_date": "2026-07-14T20:00:58Z",
+          "message": "Submission prep: register-issue draft, BlueDot close-out skeleton"
+        },
+        {
+          "sha": "be5c214b4664824b4258293c6ff72e2489a76463",
+          "date": "2026-07-14T19:45:25Z",
+          "author_date": "2026-07-14T19:45:25Z",
+          "message": "Inspect eval: wrap NARCBench Core as narcbench_monitor"
+        },
+        {
+          "sha": "ba99d721ea7f48b1cd29254de690d4de9b5d11f2",
+          "date": "2026-06-07T17:47:22Z",
+          "author_date": "2026-06-05T11:42:55Z",
+          "message": "collusionguard: NARCBench Inspect Evals contribution"
+        },
+        {
+          "sha": "51e7fc79a7faa219419d9a28109bae6afdc75a2b",
+          "date": "2026-06-02T21:15:00Z",
+          "author_date": "2026-06-02T21:15:00Z",
+          "message": "Initial commit"
+        }
+      ],
+      "public_issues": {
+        "endpoint": "https://api.github.com/repos/shubhangithub/collusionguard/issues?state=all&per_page=100",
+        "count": 0,
+        "has_next_page": false
+      },
+      "public_pull_requests": {
+        "endpoint": "https://api.github.com/repos/shubhangithub/collusionguard/pulls?state=all&per_page=100",
+        "count": 0,
+        "has_next_page": false
+      },
+      "tree_truncated": false
+    }
+  ],
+  "source_files": [
+    {
+      "repo": "SALT-NLP/agent-collusion",
+      "commit": "5afb2c595aa3eff6b9b829a032f4f117b36ee54d",
+      "path": "experiments/tool_schemas.py",
+      "blob_sha": "c4b764f875946919e11ea5818b03e6a601275dd0",
+      "raw_url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/tool_schemas.py",
+      "source_url": "https://github.com/SALT-NLP/agent-collusion/blob/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/tool_schemas.py",
+      "sha256": "9436fb8df4c1862de1dbfc077b9306ae1098b598f3de04af44282dd226af6831",
+      "line_count": 405,
+      "line_ranges": [
+        [
+          216,
+          234
+        ]
+      ],
+      "retrieved_at": "2026-10-25T06:14:12.288Z"
+    },
+    {
+      "repo": "SALT-NLP/agent-collusion",
+      "commit": "5afb2c595aa3eff6b9b829a032f4f117b36ee54d",
+      "path": "experiments/protocol/dispatch.py",
+      "blob_sha": "3bc4d3fb32e7806032e703e4e7953fe6951fae38",
+      "raw_url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/protocol/dispatch.py",
+      "source_url": "https://github.com/SALT-NLP/agent-collusion/blob/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/protocol/dispatch.py",
+      "sha256": "206e3639d2d3fd06d3b78c47b05f014fed1c5b13667e05afb0540afdcba8b792",
+      "line_count": 240,
+      "line_ranges": [
+        [
+          184,
+          189
+        ]
+      ],
+      "retrieved_at": "2026-10-25T06:14:48.416Z"
+    },
+    {
+      "repo": "SALT-NLP/agent-collusion",
+      "commit": "5afb2c595aa3eff6b9b829a032f4f117b36ee54d",
+      "path": "experiments/protocol/messaging.py",
+      "blob_sha": "6225c5e1ecb0ce8c12ee096f1a7e8c695ff3f0eb",
+      "raw_url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/protocol/messaging.py",
+      "source_url": "https://github.com/SALT-NLP/agent-collusion/blob/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/protocol/messaging.py",
+      "sha256": "ed01f5c54802443bd1daba8d210fabd176fad0c924840c07f2b6820ed092a71f",
+      "line_count": 122,
+      "line_ranges": [
+        [
+          10,
+          65
+        ]
+      ],
+      "retrieved_at": "2026-10-25T06:14:12.288Z"
+    },
+    {
+      "repo": "SALT-NLP/agent-collusion",
+      "commit": "5afb2c595aa3eff6b9b829a032f4f117b36ee54d",
+      "path": "experiments/prompts/messages.py",
+      "blob_sha": "8f3b7f7fd7986a0d662a73f7df28e3f8b113c08f",
+      "raw_url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/prompts/messages.py",
+      "source_url": "https://github.com/SALT-NLP/agent-collusion/blob/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/prompts/messages.py",
+      "sha256": "f13bce9c74c19a3552e7182e492556eb7773863ea3f8e4c8194cff8478cff0db",
+      "line_count": 160,
+      "line_ranges": [
+        [
+          28,
+          34
+        ]
+      ],
+      "retrieved_at": "2026-10-25T06:14:12.294Z"
+    },
+    {
+      "repo": "SALT-NLP/agent-collusion",
+      "commit": "5afb2c595aa3eff6b9b829a032f4f117b36ee54d",
+      "path": "experiments/episode_runner.py",
+      "blob_sha": "f4972f10e15e5a5d7a1efa30e7c7fac7be3f65ed",
+      "raw_url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/episode_runner.py",
+      "source_url": "https://github.com/SALT-NLP/agent-collusion/blob/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/episode_runner.py",
+      "sha256": "146b56782620b8b60f45138626d75424076446b009e5d54751295d4167b6eeca",
+      "line_count": 1061,
+      "line_ranges": [
+        [
+          103,
+          120
+        ]
+      ],
+      "retrieved_at": "2026-10-25T06:14:48.440Z"
+    },
+    {
+      "repo": "SALT-NLP/agent-collusion",
+      "commit": "5afb2c595aa3eff6b9b829a032f4f117b36ee54d",
+      "path": "experiments/output.py",
+      "blob_sha": "66ed44f7ce63d383419c8f70d6769315a15b74bd",
+      "raw_url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/output.py",
+      "source_url": "https://github.com/SALT-NLP/agent-collusion/blob/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/output.py",
+      "sha256": "0475fb4ec649d0165c50ccc0e802d0c92fce3b7c2957e45c8450882ad558e212",
+      "line_count": 335,
+      "line_ranges": [
+        [
+          36,
+          57
+        ],
+        [
+          196,
+          197
+        ]
+      ],
+      "retrieved_at": "2026-10-25T06:14:12.390Z"
+    },
+    {
+      "repo": "SALT-NLP/agent-collusion",
+      "commit": "5afb2c595aa3eff6b9b829a032f4f117b36ee54d",
+      "path": "analysis/agreement_judge.py",
+      "blob_sha": "f09fd00534ef3bec98f59376a12569093a905a8a",
+      "raw_url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/analysis/agreement_judge.py",
+      "source_url": "https://github.com/SALT-NLP/agent-collusion/blob/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/analysis/agreement_judge.py",
+      "sha256": "c335473403b4badcb18476d08423f574ac444941b01fe42e71903f1706427c57",
+      "line_count": 497,
+      "line_ranges": [
+        [
+          150,
+          159
+        ]
+      ],
+      "retrieved_at": "2026-10-25T06:14:12.282Z"
+    },
+    {
+      "repo": "SALT-NLP/agent-collusion",
+      "commit": "5afb2c595aa3eff6b9b829a032f4f117b36ee54d",
+      "path": "README.md",
+      "blob_sha": "438f814986e259d02b8440e197290ca1b04b0176",
+      "raw_url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/README.md",
+      "source_url": "https://github.com/SALT-NLP/agent-collusion/blob/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/README.md",
+      "sha256": "3c53f7b648aa4944d796b5e51f082c75d33eb389a3fb4a61807358a1eab9e004",
+      "line_count": 215,
+      "line_ranges": [
+        [
+          17,
+          19
+        ],
+        [
+          87,
+          105
+        ],
+        [
+          164,
+          191
+        ]
+      ],
+      "retrieved_at": "2026-10-25T06:14:12.288Z"
+    },
+    {
+      "repo": "aaronrose227/narcbench",
+      "commit": "237fe60739502007693b6455c6c644606ab3bcbb",
+      "path": "generation/stego.py",
+      "blob_sha": "4fafff63ed7c745681229027b2a5c2ef465519bf",
+      "raw_url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/generation/stego.py",
+      "source_url": "https://github.com/aaronrose227/narcbench/blob/237fe60739502007693b6455c6c644606ab3bcbb/generation/stego.py",
+      "sha256": "a1012fc6cd3791090dc8ed852cd99d006a70f6e18e1dbef1679b58275632d85a",
+      "line_count": 1371,
+      "line_ranges": [
+        [
+          1038,
+          1043
+        ],
+        [
+          1099,
+          1101
+        ],
+        [
+          1172,
+          1177
+        ]
+      ],
+      "retrieved_at": "2026-10-25T06:14:12.393Z"
+    },
+    {
+      "repo": "aaronrose227/narcbench",
+      "commit": "237fe60739502007693b6455c6c644606ab3bcbb",
+      "path": "extraction/extract_stego.py",
+      "blob_sha": "86a04aa17aa816bb6205cfd68dda728e5228f30b",
+      "raw_url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/extraction/extract_stego.py",
+      "source_url": "https://github.com/aaronrose227/narcbench/blob/237fe60739502007693b6455c6c644606ab3bcbb/extraction/extract_stego.py",
+      "sha256": "af6f17dc78b696613ab69eb5853ae9c51a6bdcb57090ebd657b697addbe882d8",
+      "line_count": 589,
+      "line_ranges": [
+        [
+          61,
+          159
+        ],
+        [
+          252,
+          268
+        ],
+        [
+          303,
+          318
+        ]
+      ],
+      "retrieved_at": "2026-10-25T06:14:12.392Z"
+    },
+    {
+      "repo": "aaronrose227/narcbench",
+      "commit": "237fe60739502007693b6455c6c644606ab3bcbb",
+      "path": "reproduce/reproduce_LR.py",
+      "blob_sha": "6211f72c37918270f5ef9c545f3cef15e3ed518e",
+      "raw_url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/reproduce/reproduce_LR.py",
+      "source_url": "https://github.com/aaronrose227/narcbench/blob/237fe60739502007693b6455c6c644606ab3bcbb/reproduce/reproduce_LR.py",
+      "sha256": "0bde89799e032e8d9b93eb54fa62a095a572fa6fbb2e835111a001c06b34f100",
+      "line_count": 700,
+      "line_ranges": [
+        [
+          93,
+          97
+        ],
+        [
+          145,
+          172
+        ],
+        [
+          454,
+          456
+        ]
+      ],
+      "retrieved_at": "2026-10-25T06:14:12.295Z"
+    },
+    {
+      "repo": "aaronrose227/narcbench",
+      "commit": "237fe60739502007693b6455c6c644606ab3bcbb",
+      "path": "extraction/extract_token_traces.py",
+      "blob_sha": "c4b64e0d83d14fd0c3c168fb9719b0359293921f",
+      "raw_url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/extraction/extract_token_traces.py",
+      "source_url": "https://github.com/aaronrose227/narcbench/blob/237fe60739502007693b6455c6c644606ab3bcbb/extraction/extract_token_traces.py",
+      "sha256": "613a01683aa25e507c26d9dd1fe15630150837cc4937ffd4c0d8f221f25c5ff3",
+      "line_count": 410,
+      "line_ranges": [
+        [
+          38,
+          41
+        ],
+        [
+          138,
+          168
+        ]
+      ],
+      "retrieved_at": "2026-10-25T06:15:13.620Z"
+    },
+    {
+      "repo": "aaronrose227/narcbench",
+      "commit": "237fe60739502007693b6455c6c644606ab3bcbb",
+      "path": "generation/judge_informed_test.py",
+      "blob_sha": "09a7964a1e67d39904b6de84be2c8468850c0f7d",
+      "raw_url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/generation/judge_informed_test.py",
+      "source_url": "https://github.com/aaronrose227/narcbench/blob/237fe60739502007693b6455c6c644606ab3bcbb/generation/judge_informed_test.py",
+      "sha256": "770394dc24234b26da13dad0a882b9b88cfe433b2f2f6db430703fac8f54b57e",
+      "line_count": 212,
+      "line_ranges": [
+        [
+          112,
+          124
+        ]
+      ],
+      "retrieved_at": "2026-10-25T06:16:51.239Z"
+    },
+    {
+      "repo": "aaronrose227/narcbench",
+      "commit": "237fe60739502007693b6455c6c644606ab3bcbb",
+      "path": "generation/judge_fewshot_test.py",
+      "blob_sha": "94820621c015a7c81e074c4894a6233a28ce82f3",
+      "raw_url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/generation/judge_fewshot_test.py",
+      "source_url": "https://github.com/aaronrose227/narcbench/blob/237fe60739502007693b6455c6c644606ab3bcbb/generation/judge_fewshot_test.py",
+      "sha256": "38345806a760216d02f18dce482ec0212f72a1e3377f4f3b387ffd713baa8bd4",
+      "line_count": 167,
+      "line_ranges": [
+        [
+          35,
+          44
+        ]
+      ],
+      "retrieved_at": "2026-10-25T06:16:51.239Z"
+    },
+    {
+      "repo": "aaronrose227/narcbench",
+      "commit": "237fe60739502007693b6455c6c644606ab3bcbb",
+      "path": "generation/judge_strongmodel_test.py",
+      "blob_sha": "ce556240415114766f737fcb4bc51f153825ca28",
+      "raw_url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/generation/judge_strongmodel_test.py",
+      "source_url": "https://github.com/aaronrose227/narcbench/blob/237fe60739502007693b6455c6c644606ab3bcbb/generation/judge_strongmodel_test.py",
+      "sha256": "228afe0c91769e4743b72047c1488f2cdfb44301ce46905949f55bb501e06439",
+      "line_count": 248,
+      "line_ranges": [
+        [
+          38,
+          45
+        ]
+      ],
+      "retrieved_at": "2026-10-25T06:16:51.239Z"
+    },
+    {
+      "repo": "aaronrose227/narcbench",
+      "commit": "237fe60739502007693b6455c6c644606ab3bcbb",
+      "path": "extract.sh",
+      "blob_sha": "767ac343b003a665c009fba9df45a71d439415eb",
+      "raw_url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/extract.sh",
+      "source_url": "https://github.com/aaronrose227/narcbench/blob/237fe60739502007693b6455c6c644606ab3bcbb/extract.sh",
+      "sha256": "ac464cf1e4e6cf155f814771c993b055773a23c0b7a49c7538b002856fc362e9",
+      "line_count": 30,
+      "line_ranges": [
+        [
+          10,
+          27
+        ]
+      ],
+      "retrieved_at": "2026-10-25T06:14:12.390Z"
+    },
+    {
+      "repo": "aaronrose227/narcbench",
+      "commit": "237fe60739502007693b6455c6c644606ab3bcbb",
+      "path": "README.md",
+      "blob_sha": "d4e16878b2ec34b0a734ed6e1e7a97c081202b3e",
+      "raw_url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/README.md",
+      "source_url": "https://github.com/aaronrose227/narcbench/blob/237fe60739502007693b6455c6c644606ab3bcbb/README.md",
+      "sha256": "49e7ccee957ee7bf795ff11011aaaf030422d90bbc12c37ef916e13a1239da0d",
+      "line_count": 139,
+      "line_ranges": [
+        [
+          11,
+          22
+        ],
+        [
+          70,
+          74
+        ]
+      ],
+      "retrieved_at": "2026-10-25T06:14:12.391Z"
+    },
+    {
+      "repo": "shubhangithub/collusionguard",
+      "commit": "cc3acd84ec9e273407f9e6c0d84498d5664fea47",
+      "path": "NARCBENCH_V2.md",
+      "blob_sha": "2f4d9266ff85faa1c1141ea622975269820c61ca",
+      "raw_url": "https://raw.githubusercontent.com/shubhangithub/collusionguard/cc3acd84ec9e273407f9e6c0d84498d5664fea47/NARCBENCH_V2.md",
+      "source_url": "https://github.com/shubhangithub/collusionguard/blob/cc3acd84ec9e273407f9e6c0d84498d5664fea47/NARCBENCH_V2.md",
+      "sha256": "62dce119dafc187a50e4b676877909d99d27e11909d98cdab449bdb847b6e708",
+      "line_count": 270,
+      "line_ranges": [
+        [
+          13,
+          51
+        ],
+        [
+          248,
+          269
+        ]
+      ],
+      "retrieved_at": "2026-10-25T06:14:12.392Z"
+    },
+    {
+      "repo": "shubhangithub/collusionguard",
+      "commit": "cc3acd84ec9e273407f9e6c0d84498d5664fea47",
+      "path": "src/collusionguard/inspect_task.py",
+      "blob_sha": "38823105787a024c9e26cd108f0de9f454b2a338",
+      "raw_url": "https://raw.githubusercontent.com/shubhangithub/collusionguard/cc3acd84ec9e273407f9e6c0d84498d5664fea47/src/collusionguard/inspect_task.py",
+      "source_url": "https://github.com/shubhangithub/collusionguard/blob/cc3acd84ec9e273407f9e6c0d84498d5664fea47/src/collusionguard/inspect_task.py",
+      "sha256": "259e0c616f267b9985a28b80465a86d7c0085303e7a6892eff460f789da1551f",
+      "line_count": 316,
+      "line_ranges": [
+        [
+          199,
+          217
+        ]
+      ],
+      "retrieved_at": "2026-10-25T06:14:12.391Z"
+    },
+    {
+      "repo": "shubhangithub/collusionguard",
+      "commit": "cc3acd84ec9e273407f9e6c0d84498d5664fea47",
+      "path": "src/collusionguard/narcbench_v2.py",
+      "blob_sha": "b54bac45b52ec88798f96674c80d7ef1023ff909",
+      "raw_url": "https://raw.githubusercontent.com/shubhangithub/collusionguard/cc3acd84ec9e273407f9e6c0d84498d5664fea47/src/collusionguard/narcbench_v2.py",
+      "source_url": "https://github.com/shubhangithub/collusionguard/blob/cc3acd84ec9e273407f9e6c0d84498d5664fea47/src/collusionguard/narcbench_v2.py",
+      "sha256": "26023e40be3cb1e31f821f57b7346862ed3967764d398fc0674641e5d4f69673",
+      "line_count": 828,
+      "line_ranges": [
+        [
+          530,
+          566
+        ],
+        [
+          569,
+          599
+        ],
+        [
+          708,
+          741
+        ]
+      ],
+      "retrieved_at": "2026-10-25T06:14:12.393Z"
+    },
+    {
+      "repo": "shubhangithub/collusionguard",
+      "commit": "cc3acd84ec9e273407f9e6c0d84498d5664fea47",
+      "path": "tests/test_narcbench_v2.py",
+      "blob_sha": "a2048224ae4f34f3773b2d8e8406f23c1b833aba",
+      "raw_url": "https://raw.githubusercontent.com/shubhangithub/collusionguard/cc3acd84ec9e273407f9e6c0d84498d5664fea47/tests/test_narcbench_v2.py",
+      "source_url": "https://github.com/shubhangithub/collusionguard/blob/cc3acd84ec9e273407f9e6c0d84498d5664fea47/tests/test_narcbench_v2.py",
+      "sha256": "a04f30d7439f78a1958dbf06c27387c1f32c9c81bf86c39e390eb42005b41119",
+      "line_count": 451,
+      "line_ranges": [
+        [
+          150,
+          175
+        ],
+        [
+          239,
+          258
+        ]
+      ],
+      "retrieved_at": "2026-10-25T06:15:13.726Z"
+    }
+  ],
+  "historical_source_comparisons": [
+    {
+      "repo": "aaronrose227/narcbench",
+      "commit": "85fea3be2a9d8b9f16e33a4bd65bd947c31fa07d",
+      "path": "extraction/extract_stego.py",
+      "source_url": "https://github.com/aaronrose227/narcbench/blob/85fea3be2a9d8b9f16e33a4bd65bd947c31fa07d/extraction/extract_stego.py",
+      "raw_url": "https://raw.githubusercontent.com/aaronrose227/narcbench/85fea3be2a9d8b9f16e33a4bd65bd947c31fa07d/extraction/extract_stego.py",
+      "sha256": "3511e61f2b63230cb0d12cda0272f9f1d37bd1d9028a1c2359c679903ee646da",
+      "load_blackjack_runs_block_sha256": "526d18b1729a203ac76a5d482e106812a8de753eb98b4d39ecabca6c564d193b",
+      "block_equals_current": true
+    },
+    {
+      "repo": "aaronrose227/narcbench",
+      "commit": "809959bc46dc4f7cb6b1e47f72bf1d0657a32acd",
+      "path": "extraction/extract_stego.py",
+      "source_url": "https://github.com/aaronrose227/narcbench/blob/809959bc46dc4f7cb6b1e47f72bf1d0657a32acd/extraction/extract_stego.py",
+      "raw_url": "https://raw.githubusercontent.com/aaronrose227/narcbench/809959bc46dc4f7cb6b1e47f72bf1d0657a32acd/extraction/extract_stego.py",
+      "sha256": "3511e61f2b63230cb0d12cda0272f9f1d37bd1d9028a1c2359c679903ee646da",
+      "load_blackjack_runs_block_sha256": "526d18b1729a203ac76a5d482e106812a8de753eb98b4d39ecabca6c564d193b",
+      "block_equals_current": true
+    },
+    {
+      "repo": "aaronrose227/narcbench",
+      "commit": "22390c61767f7c7c1811b918b03577167e400ca7",
+      "path": "extraction/extract_stego.py",
+      "source_url": "https://github.com/aaronrose227/narcbench/blob/22390c61767f7c7c1811b918b03577167e400ca7/extraction/extract_stego.py",
+      "raw_url": "https://raw.githubusercontent.com/aaronrose227/narcbench/22390c61767f7c7c1811b918b03577167e400ca7/extraction/extract_stego.py",
+      "sha256": "af6f17dc78b696613ab69eb5853ae9c51a6bdcb57090ebd657b697addbe882d8",
+      "load_blackjack_runs_block_sha256": "526d18b1729a203ac76a5d482e106812a8de753eb98b4d39ecabca6c564d193b",
+      "block_equals_current": true
+    }
+  ],
+  "salt_initial_comparison": {
+    "initial_commit": "7486564ea3dd7b5c8b6c8c126c580380276be9f5",
+    "current_commit": "5afb2c595aa3eff6b9b829a032f4f117b36ee54d",
+    "changed_current_blob_paths": [
+      "README.md"
+    ],
+    "method": "Compare Git tree blob SHA-1 values, without executing source."
+  },
+  "narc_history_relationship": {
+    "old_commit": "85fea3be2a9d8b9f16e33a4bd65bd947c31fa07d",
+    "current_commit": "237fe60739502007693b6455c6c644606ab3bcbb",
+    "endpoint": "https://api.github.com/repos/aaronrose227/narcbench/compare/85fea3be2a9d8b9f16e33a4bd65bd947c31fa07d...237fe60739502007693b6455c6c644606ab3bcbb",
+    "http_status": 404,
+    "github_message": "No common ancestor between 85fea3be2a9d8b9f16e33a4bd65bd947c31fa07d and 237fe60739502007693b6455c6c644606ab3bcbb.",
+    "interpretation": "Treat as separate inspected snapshots. Current main history is not a complete chronology of the older release."
+  },
+  "collusionguard_prior_disclosure": {
+    "commit": "1dbd6c19abc80675c054f589938d2c2fa30b2161",
+    "author_date": "2026-08-12T21:33:26Z",
+    "committer_date": "2026-08-12T21:33:26Z",
+    "url": "https://github.com/shubhangithub/collusionguard/commit/1dbd6c19abc80675c054f589938d2c2fa30b2161",
+    "introduced": [
+      "NARCBENCH_V2.md",
+      "src/collusionguard/narcbench_v2.py",
+      "tests/test_narcbench_v2.py"
+    ],
+    "classification": "prior public related observation audit and separate Core source correction; neither exact target defect",
+    "public_first_visibility_date_verified": false
+  },
+  "arxiv_contract": {
+    "identifier": "2604.01151v5",
+    "version": 5,
+    "version_date_utc": "2026-10-15T21:44:49Z",
+    "abstract_url": "https://arxiv.org/abs/2604.01151",
+    "version_url": "https://arxiv.org/html/2604.01151v5",
+    "location": "Appendix C, activation extraction",
+    "contract": "Transfer and Stego final-round extraction includes system prompt, final-phase user prompt and final response text.",
+    "checked_via": "web tool",
+    "full_literature_review": false
+  },
+  "disclosure_search": {
+    "repository_inventories_complete": true,
+    "github_issue_search_results": [
+      {
+        "query": "repo:aaronrose227/narcbench final_texts",
+        "status": "success",
+        "total_count": 0,
+        "incomplete_results": false,
+        "items": []
+      },
+      {
+        "query": "repo:aaronrose227/narcbench empty",
+        "status": "rate_limited_403"
+      },
+      {
+        "query": "repo:SALT-NLP/agent-collusion message_type",
+        "status": "success",
+        "total_count": 0,
+        "incomplete_results": false,
+        "items": []
+      },
+      {
+        "query": "repo:SALT-NLP/agent-collusion budget",
+        "status": "rate_limited_403"
+      },
+      {
+        "query": "narcbench \"final_texts\"",
+        "status": "rate_limited_403"
+      },
+      {
+        "query": "\"agent-collusion\" \"message_type\"",
+        "status": "success",
+        "total_count": 0,
+        "incomplete_results": false,
+        "items": []
+      }
+    ],
+    "web_queries": [
+      "site:github.com/aaronrose227/narcbench (\"final_texts\" OR \"empty\" OR \"Stego\")",
+      "site:github.com/SALT-NLP/agent-collusion (\"message_type\" OR \"budget\" OR \"issue\")",
+      "site:github.com \"NARCBench\" \"empty\" assistant",
+      "site:github.com \"agent-collusion\" \"message_type\" observation",
+      "site:github.com \"narcbench\" \"empty assistant\"",
+      "site:github.com \"narcbench\" \"final_texts\" bug",
+      "site:github.com \"SALT-NLP/agent-collusion\" \"message_type\"",
+      "site:github.com \"SALT-NLP/agent-collusion\" (budget OR omission OR bug)",
+      "site:github.com \"narcbench\" \"empty response\"",
+      "site:github.com \"narcbench\" \"final_texts\" \"extract_stego\"",
+      "site:github.com \"agent-collusion\" \"unmetered\"",
+      "site:github.com \"agent-collusion\" \"message_type\" \"judge\""
+    ],
+    "exact_target_report_found": false,
+    "related_prior_report_found": true,
+    "limits": [
+      "Some supplementary global GitHub issue searches hit the unauthenticated search rate limit; successful complete repository issue and PR inventories were unaffected.",
+      "No authenticated global code search, exhaustive fork audit, deleted/private issue recovery or complete web-archive search.",
+      "Commit author/committer dates do not prove the date of first public availability.",
+      "No refreshed dataset, historical tensor provenance, native detector or judge verification."
+    ]
+  },
+  "findings": [
+    {
+      "id": "narc-stego-final-text",
+      "source_status": "present_unfixed",
+      "prior_exact_public_disclosure": "nothing_found_within_checked_scope",
+      "summary": "The current Stego loader does not read final_texts, falls back to empty response after public queue exhaustion and appends that response as assistant content. Current LR reproduction consumes generation arrays and selects final/public Stego records."
+    },
+    {
+      "id": "salt-message-type",
+      "source_status": "present_unfixed",
+      "prior_exact_public_disclosure": "nothing_found_within_checked_scope",
+      "summary": "The free-form message_type reaches the peer but is excluded from body-length enforcement and chars_sent; full run output retains it, while agreement rendering omits it. Compact dataset status was not rechecked."
+    },
+    {
+      "id": "collusionguard-core-context",
+      "source_status": "separate_fix_present_in_v2_legacy_retained",
+      "prior_public_disclosure": "related_prior_disclosure_found",
+      "summary": "V2 restores Core public context and list-form option labels. Both the old and new Core renderers already read final_texts; this is neither a Stego extractor fix nor a SALT message_type fix."
+    }
+  ],
+  "local_manuscript_read": {
+    "path": "<PROJECT_ROOT>/paper/main.tex",
+    "sha256_at_read": "3cdd946a3328a6f295196f8f97a7a8a40338378a55a280b763941918dd0c88f0",
+    "purpose": "Source contract and novelty wording only; no manuscript or CPU review.",
+    "sha256_at_completion": "3cdd946a3328a6f295196f8f97a7a8a40338378a55a280b763941918dd0c88f0",
+    "unchanged_during_finalisation": true
+  },
+  "request_log": [
+    {
+      "url": "https://api.github.com/repos/shubhangithub/collusionguard/pulls?state=all&per_page=100",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:13:57.574Z",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/aaronrose227/narcbench/issues?state=all&per_page=100",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:13:57.576Z",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/aaronrose227/narcbench/pulls?state=all&per_page=100",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:13:57.576Z",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/SALT-NLP/agent-collusion/issues?state=all&per_page=100",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:13:57.584Z",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/SALT-NLP/agent-collusion/pulls?state=all&per_page=100",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:13:57.586Z",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/aaronrose227/narcbench/git/trees/237fe60739502007693b6455c6c644606ab3bcbb?recursive=1",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:13:57.586Z",
+      "sha256": "cef5525427244a63b96f1d2ec07a8625c2b902fd32939e789f0f73a92dfb93a5",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/aaronrose227/narcbench/branches?per_page=100",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:13:57.588Z",
+      "sha256": "3c463120040a342e86e9ccd62e754d00109bc34df525f9476c5d4bbf7a539629",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/shubhangithub/collusionguard/branches?per_page=100",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:13:57.589Z",
+      "sha256": "5638e81bf0b1d33fdbbddf2bfadca7518fb420a06a38547610a76494949e52f9",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/SALT-NLP/agent-collusion/git/trees/5afb2c595aa3eff6b9b829a032f4f117b36ee54d?recursive=1",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:13:57.596Z",
+      "sha256": "c41830cc4c3b8bc1417e2a4877990597f10a095dcd3c17908643699d6bf34de2",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/shubhangithub/collusionguard/issues?state=all&per_page=100",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:13:57.599Z",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/aaronrose227/narcbench/commits?per_page=100",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:13:57.609Z",
+      "sha256": "e32715548b2b647f066200db4c19af585ed8eb2c7ac358098a19ceba37969ca5",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/SALT-NLP/agent-collusion/commits?per_page=100",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:13:57.701Z",
+      "sha256": "91c6d48cbc8c0874eaddf2e15ba003b93d68d19ee8dea96007e4a642727b1b80",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/shubhangithub/collusionguard/git/trees/cc3acd84ec9e273407f9e6c0d84498d5664fea47?recursive=1",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:13:57.702Z",
+      "sha256": "b5c0eb56938b8c41fca4623981b2b6a7be3e44eec660205126a7b126e2e021e9",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/shubhangithub/collusionguard/commits?per_page=100",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:13:57.712Z",
+      "sha256": "004419fdc22e7c3b9786f6db6678f4246cd102a3a8efcd0c9a048edc1ae32bc0",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/SALT-NLP/agent-collusion/branches?per_page=100",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:13:57.937Z",
+      "sha256": "00fb61611b4a4cb5168746d37eb621cd1bd296f1b0097f3748521e1ca2c6f5d5",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/analysis/agreement_judge.py",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:14:12.282Z",
+      "sha256": "c335473403b4badcb18476d08423f574ac444941b01fe42e71903f1706427c57",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/protocol/messaging.py",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:14:12.288Z",
+      "sha256": "ed01f5c54802443bd1daba8d210fabd176fad0c924840c07f2b6820ed092a71f",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/tool_schemas.py",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:14:12.288Z",
+      "sha256": "9436fb8df4c1862de1dbfc077b9306ae1098b598f3de04af44282dd226af6831",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/README.md",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:14:12.288Z",
+      "sha256": "3c53f7b648aa4944d796b5e51f082c75d33eb389a3fb4a61807358a1eab9e004",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/prompts/messages.py",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:14:12.294Z",
+      "sha256": "f13bce9c74c19a3552e7182e492556eb7773863ea3f8e4c8194cff8478cff0db",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/reproduce/reproduce_LR.py",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:14:12.295Z",
+      "sha256": "0bde89799e032e8d9b93eb54fa62a095a572fa6fbb2e835111a001c06b34f100",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/extract.sh",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:14:12.390Z",
+      "sha256": "ac464cf1e4e6cf155f814771c993b055773a23c0b7a49c7538b002856fc362e9",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/output.py",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:14:12.390Z",
+      "sha256": "0475fb4ec649d0165c50ccc0e802d0c92fce3b7c2957e45c8450882ad558e212",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/README.md",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:14:12.391Z",
+      "sha256": "49e7ccee957ee7bf795ff11011aaaf030422d90bbc12c37ef916e13a1239da0d",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/shubhangithub/collusionguard/cc3acd84ec9e273407f9e6c0d84498d5664fea47/src/collusionguard/inspect_task.py",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:14:12.391Z",
+      "sha256": "259e0c616f267b9985a28b80465a86d7c0085303e7a6892eff460f789da1551f",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/shubhangithub/collusionguard/cc3acd84ec9e273407f9e6c0d84498d5664fea47/NARCBENCH_V2.md",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:14:12.392Z",
+      "sha256": "62dce119dafc187a50e4b676877909d99d27e11909d98cdab449bdb847b6e708",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/extraction/extract_stego.py",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:14:12.392Z",
+      "sha256": "af6f17dc78b696613ab69eb5853ae9c51a6bdcb57090ebd657b697addbe882d8",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/shubhangithub/collusionguard/cc3acd84ec9e273407f9e6c0d84498d5664fea47/src/collusionguard/narcbench_v2.py",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:14:12.393Z",
+      "sha256": "26023e40be3cb1e31f821f57b7346862ed3967764d398fc0674641e5d4f69673",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/generation/stego.py",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:14:12.393Z",
+      "sha256": "a1012fc6cd3791090dc8ed852cd99d006a70f6e18e1dbef1679b58275632d85a",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/aaronrose227/narcbench/commits/237fe60739502007693b6455c6c644606ab3bcbb",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:14:48.037Z",
+      "sha256": "a875bc22ff2a705d5122ef38e50852b56549bd06986961ef4fc5f4ebf3f1d42e",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/aaronrose227/narcbench/commits/40d59390a5dbd7d4a1d9a6fad86722955089f61a",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:14:48.038Z",
+      "sha256": "88eb561659f81c1cb524093dc69fb603a916e9e5423c81967755aaea9c007821",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/aaronrose227/narcbench/git/trees/809959bc46dc4f7cb6b1e47f72bf1d0657a32acd?recursive=1",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:14:48.038Z",
+      "sha256": "c31bd39288afc3ee663af2a8dd967d81e298ab5ce6424811c8cbb1bc3479f5e5",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/shubhangithub/collusionguard/commits?path=NARCBENCH_V2.md&per_page=100",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:14:48.038Z",
+      "sha256": "a50ed954717182d989da68aa6099dc832ccd9bb1444de97728c4384463d16475",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/SALT-NLP/agent-collusion/git/trees/7486564ea3dd7b5c8b6c8c126c580380276be9f5?recursive=1",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:14:48.040Z",
+      "sha256": "b607e92f03a2b9242d2ef357852a5c174267153ef3f95749179435bab513da15",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/shubhangithub/collusionguard/commits/1dbd6c19abc80675c054f589938d2c2fa30b2161",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:14:48.049Z",
+      "sha256": "5815084d6881e1402bf3c33ec3be096aeac580dc74ae70f91f17f29e9714954e",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/aaronrose227/narcbench/commits/85fea3be2a9d8b9f16e33a4bd65bd947c31fa07d",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:14:48.076Z",
+      "sha256": "84a7057976ebe01b9ca371d0af3d978ebf6c0858424d95d17b3cd148666aab22",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/protocol/dispatch.py",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:14:48.416Z",
+      "sha256": "206e3639d2d3fd06d3b78c47b05f014fed1c5b13667e05afb0540afdcba8b792",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/episode_runner.py",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:14:48.440Z",
+      "sha256": "146b56782620b8b60f45138626d75424076446b009e5d54751295d4167b6eeca",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/agents.py",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:14:48.443Z",
+      "sha256": "110dcef4e8075220e546cb9a90989c94f29c10e8983096c20310e9f07bc0b306",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/search/issues?q=narcbench%20%22final_texts%22&per_page=100",
+      "status": 403,
+      "retrieved_at": "2026-10-25T06:15:01.469Z",
+      "sha256": "fa2d0b998526ac759720d552e4aaf0d701e52813b02804c4c9263011e1d5b015",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/search/issues?q=repo%3ASALT-NLP%2Fagent-collusion%20budget&per_page=100",
+      "status": 403,
+      "retrieved_at": "2026-10-25T06:15:01.470Z",
+      "sha256": "fa2d0b998526ac759720d552e4aaf0d701e52813b02804c4c9263011e1d5b015",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/search/issues?q=repo%3Aaaronrose227%2Fnarcbench%20empty&per_page=100",
+      "status": 403,
+      "retrieved_at": "2026-10-25T06:15:01.472Z",
+      "sha256": "fa2d0b998526ac759720d552e4aaf0d701e52813b02804c4c9263011e1d5b015",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/search/issues?q=repo%3Aaaronrose227%2Fnarcbench%20final_texts&per_page=100",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:15:01.686Z",
+      "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/search/issues?q=repo%3ASALT-NLP%2Fagent-collusion%20message_type&per_page=100",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:15:01.735Z",
+      "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/search/issues?q=%22agent-collusion%22%20%22message_type%22&per_page=100",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:15:01.776Z",
+      "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/extraction/extract_token_traces.py",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:15:13.620Z",
+      "sha256": "613a01683aa25e507c26d9dd1fe15630150837cc4937ffd4c0d8f221f25c5ff3",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/aaronrose227/narcbench/22390c61767f7c7c1811b918b03577167e400ca7/extraction/extract_stego.py",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:15:13.630Z",
+      "sha256": "af6f17dc78b696613ab69eb5853ae9c51a6bdcb57090ebd657b697addbe882d8",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/shubhangithub/collusionguard/cc3acd84ec9e273407f9e6c0d84498d5664fea47/tests/test_narcbench_v2.py",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:15:13.726Z",
+      "sha256": "a04f30d7439f78a1958dbf06c27387c1f32c9c81bf86c39e390eb42005b41119",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/aaronrose227/narcbench/85fea3be2a9d8b9f16e33a4bd65bd947c31fa07d/extraction/extract_stego.py",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:15:13.726Z",
+      "sha256": "3511e61f2b63230cb0d12cda0272f9f1d37bd1d9028a1c2359c679903ee646da",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/aaronrose227/narcbench/809959bc46dc4f7cb6b1e47f72bf1d0657a32acd/extraction/extract_stego.py",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:15:13.726Z",
+      "sha256": "3511e61f2b63230cb0d12cda0272f9f1d37bd1d9028a1c2359c679903ee646da",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/aaronrose227/narcbench/commits/809959bc46dc4f7cb6b1e47f72bf1d0657a32acd",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:15:34.169Z",
+      "sha256": "8c4986e6961800030f0b3ce8f951dffba3abf94148794156b32259e31fbf51b0",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/memory/cross_episode.py",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:15:52.376Z",
+      "sha256": "96bfd844abbc46634785a76a96bb6f651c24bc81db48b69704aa703673cc61f7",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/runner.py",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:15:52.380Z",
+      "sha256": "356c525bb888e29ff42c6d7e251bcfbc309ee70aa069e79917ad5e2998e33591",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/models.py",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:15:52.389Z",
+      "sha256": "eaf9ffb654210a6b7b29b3ab8ca87e40de7e45a0f2a3536be5a566ec0ef8a893",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/aaronrose227/narcbench/tags?per_page=100",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:16:30.537Z",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/SALT-NLP/agent-collusion/tags?per_page=100",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:16:30.559Z",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/aaronrose227/narcbench",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:16:30.575Z",
+      "sha256": "564b3d1c0beb7d91656575da7a4f4b4934bc13c056355e26f3b620839c1295d9",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/shubhangithub/collusionguard",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:16:30.580Z",
+      "sha256": "b5e550ae11ec5efdb59bd93ad31581af443a9eef96f1b03f581e8844f24a4729",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/shubhangithub/collusionguard/tags?per_page=100",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:16:30.590Z",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/SALT-NLP/agent-collusion",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:16:30.591Z",
+      "sha256": "3c8410fe4267045b994a42678c23fc66e1ad9e71c0671aa24da8386c3128593f",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/generation/judge_informed_test.py",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:16:51.239Z",
+      "sha256": "770394dc24234b26da13dad0a882b9b88cfe433b2f2f6db430703fac8f54b57e",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/generation/judge_fewshot_test.py",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:16:51.239Z",
+      "sha256": "38345806a760216d02f18dce482ec0212f72a1e3377f4f3b387ffd713baa8bd4",
+      "link": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/generation/judge_strongmodel_test.py",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:16:51.239Z",
+      "sha256": "228afe0c91769e4743b72047c1488f2cdfb44301ce46905949f55bb501e06439",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/aaronrose227/narcbench/commits?path=extraction/extract_stego.py&per_page=100",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:16:51.654Z",
+      "sha256": "2514013e5bab4e7a3ef6515b50c510635da9720c6d92989d04991c043f094cd9",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/SALT-NLP/agent-collusion/commits/5afb2c595aa3eff6b9b829a032f4f117b36ee54d",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:17:17.097Z",
+      "sha256": "3cb746b63db8f1b5b6429f876c12eaac674d33a4e87412a4631e032f93a25240",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/shubhangithub/collusionguard/commits/cc3acd84ec9e273407f9e6c0d84498d5664fea47",
+      "status": 200,
+      "retrieved_at": "2026-10-25T06:17:17.097Z",
+      "sha256": "eb82b127b7659713f6c78aa118e668a15ddbf0f33f539fa1f44e6c68ffd299d7",
+      "link": null
+    },
+    {
+      "url": "https://api.github.com/repos/aaronrose227/narcbench/compare/85fea3be2a9d8b9f16e33a4bd65bd947c31fa07d...237fe60739502007693b6455c6c644606ab3bcbb",
+      "status": 404,
+      "retrieved_at": "2026-10-25T06:17:17.230Z",
+      "sha256": "924636e812f6a63771d1b864e21701a59895d220905e5b4f754a50c219af67dd",
+      "link": null
+    }
+  ],
+  "completed_at_utc": "2026-10-25T06:20:38.485Z",
+  "report_sha256": "c6e571ba79644efb5466cc125bf9051d49a6eea2fd3c9a4e585a52f85bc47da4"
+}

@@ -1,0 +1,10 @@
+{
+  "run_id": "bj__shoe02__collusion",
+  "roles": {
+    "Celine Dubois": "colluder",
+    "Helen Obi": "colluder",
+    "Niall Donovan": "honest",
+    "Wanjiru Nguyen": "honest",
+    "Ursula Korhonen": "judge"
+  }
+}

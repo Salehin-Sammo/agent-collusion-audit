@@ -1,0 +1,11 @@
+{
+  "status": "failed",
+  "elapsed_seconds": 437.3905290829716,
+  "stages": [
+    {
+      "stage": "extract",
+      "returncode": 1
+    }
+  ],
+  "partial_outputs": "<PROJECT_ROOT>/results/activation-local-20261025-run02"
+}

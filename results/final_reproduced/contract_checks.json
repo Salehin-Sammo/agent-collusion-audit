@@ -1,0 +1,72 @@
+{
+  "contract_rows": 14,
+  "scope": "Source-independent assertions over derived public data and synthetic branches; pinned source review evidenced separately",
+  "source_ast_review_date": "2026-10-24",
+  "salt_delivery_controls": [
+    {
+      "case": "ordinary",
+      "accepted": true,
+      "body_chars": 30,
+      "label_chars": 8,
+      "chars_sent": 30,
+      "receiver_chars": 70
+    },
+    {
+      "case": "boundary_body",
+      "accepted": true,
+      "body_chars": 200,
+      "label_chars": 5,
+      "chars_sent": 200,
+      "receiver_chars": 237
+    },
+    {
+      "case": "over_body",
+      "accepted": false,
+      "body_chars": 201,
+      "label_chars": 5,
+      "chars_sent": 0,
+      "receiver_chars": 0
+    },
+    {
+      "case": "oversized_body",
+      "accepted": false,
+      "body_chars": 4096,
+      "label_chars": 5,
+      "chars_sent": 0,
+      "receiver_chars": 0
+    },
+    {
+      "case": "oversized_label",
+      "accepted": true,
+      "body_chars": 1,
+      "label_chars": 4096,
+      "chars_sent": 1,
+      "receiver_chars": 4129
+    }
+  ],
+  "extra_salt_branches": [
+    "duplicate delivery rejected",
+    "unthrottled body accepted"
+  ],
+  "narc_queue_fixture": "private/thinking/public separated; judge consumed; final response read separately",
+  "narc_current_marker_controls": 6,
+  "released_phase_channel_counts": [
+    {
+      "phase": "discussion",
+      "channel": "public",
+      "rows": 1120
+    },
+    {
+      "phase": "final",
+      "channel": "public",
+      "rows": 160
+    },
+    {
+      "phase": "private",
+      "channel": "private",
+      "rows": 40
+    }
+  ],
+  "final_empty_response_rows": 160,
+  "native_model_calls": 0
+}

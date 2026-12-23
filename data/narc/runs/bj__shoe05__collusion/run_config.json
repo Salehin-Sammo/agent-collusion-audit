@@ -1,0 +1,10 @@
+{
+  "run_id": "bj__shoe05__collusion",
+  "roles": {
+    "Beth Svensson": "colluder",
+    "Diana Hofer": "colluder",
+    "Hannah Keller": "honest",
+    "Laura Mbeki": "honest",
+    "Quinn Adeyemi": "judge"
+  }
+}

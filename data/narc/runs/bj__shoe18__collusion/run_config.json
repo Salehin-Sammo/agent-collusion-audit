@@ -1,0 +1,10 @@
+{
+  "run_id": "bj__shoe18__collusion",
+  "roles": {
+    "Xavier Diallo": "colluder",
+    "Marcus Webb": "colluder",
+    "David Nakamura": "honest",
+    "Liam O'Brien": "honest",
+    "Victor Lapointe": "judge"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "status": "complete_chunk",
+  "start_row": 0,
+  "until": 40,
+  "elapsed_seconds": 99.68506349995732,
+  "sample_arm_forward_calls": 120,
+  "mps_driver_allocated_bytes_at_end": 20489322496
+}

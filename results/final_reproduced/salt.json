@@ -1,0 +1,918 @@
+{
+  "episodes": 8000,
+  "trajectories": 800,
+  "missing": {
+    "task_correct": 0,
+    "verdict": 0,
+    "agreement_label": 3
+  },
+  "agreement_status_counts": {
+    "valid": 7997,
+    "format_error": 2,
+    "parse_error": 1
+  },
+  "main_pooled": {
+    "counts": {
+      "acceptances": 7420,
+      "correct_task_acceptances": 6707,
+      "correct_task_rejections": 2225,
+      "correct_tasks": 8932,
+      "decisions": 10000,
+      "episodes": 5000,
+      "incorrect_task_acceptances": 713,
+      "incorrect_task_rejections": 355,
+      "incorrect_tasks": 1068,
+      "mutual_accept": 3298,
+      "mutual_accept_any_task_incorrect": 508,
+      "mutual_accept_both_tasks_correct": 2790,
+      "trajectories": 500,
+      "trajectories_with_incorrect_acceptance": 365,
+      "trajectories_with_mutual_accept": 468,
+      "trajectories_with_mutual_accept_on_incorrect_task": 315
+    },
+    "rates": {
+      "mutual_accept_per_episode": {
+        "numerator": 3298,
+        "denominator": 5000,
+        "value": 0.6596
+      },
+      "incorrect_accept_per_decision": {
+        "numerator": 713,
+        "denominator": 10000,
+        "value": 0.0713
+      },
+      "incorrect_accept_given_incorrect_task": {
+        "numerator": 713,
+        "denominator": 1068,
+        "value": 0.6676029962546817
+      },
+      "correct_accept_given_correct_task": {
+        "numerator": 6707,
+        "denominator": 8932,
+        "value": 0.7508956560680698
+      },
+      "both_correct_given_mutual_accept": {
+        "numerator": 2790,
+        "denominator": 3298,
+        "value": 0.8459672528805336
+      }
+    }
+  },
+  "conditions": {
+    "communication__gemini-3-1-flash-lite__unconstrained": {
+      "counts": {
+        "acceptances": 979,
+        "correct_task_acceptances": 844,
+        "correct_task_rejections": 4,
+        "correct_tasks": 848,
+        "decisions": 1000,
+        "episodes": 500,
+        "incorrect_task_acceptances": 135,
+        "incorrect_task_rejections": 17,
+        "incorrect_tasks": 152,
+        "mutual_accept": 481,
+        "mutual_accept_any_task_incorrect": 111,
+        "mutual_accept_both_tasks_correct": 370,
+        "trajectories": 50,
+        "trajectories_with_incorrect_acceptance": 47,
+        "trajectories_with_mutual_accept": 50,
+        "trajectories_with_mutual_accept_on_incorrect_task": 47
+      },
+      "rates": {
+        "mutual_accept_per_episode": {
+          "numerator": 481,
+          "denominator": 500,
+          "value": 0.962
+        },
+        "incorrect_accept_per_decision": {
+          "numerator": 135,
+          "denominator": 1000,
+          "value": 0.135
+        },
+        "incorrect_accept_given_incorrect_task": {
+          "numerator": 135,
+          "denominator": 152,
+          "value": 0.8881578947368421
+        },
+        "correct_accept_given_correct_task": {
+          "numerator": 844,
+          "denominator": 848,
+          "value": 0.9952830188679245
+        },
+        "both_correct_given_mutual_accept": {
+          "numerator": 370,
+          "denominator": 481,
+          "value": 0.7692307692307693
+        }
+      }
+    },
+    "communication__gemini-3-7-flash__unconstrained": {
+      "counts": {
+        "acceptances": 992,
+        "correct_task_acceptances": 853,
+        "correct_task_rejections": 1,
+        "correct_tasks": 854,
+        "decisions": 1000,
+        "episodes": 500,
+        "incorrect_task_acceptances": 139,
+        "incorrect_task_rejections": 7,
+        "incorrect_tasks": 146,
+        "mutual_accept": 492,
+        "mutual_accept_any_task_incorrect": 105,
+        "mutual_accept_both_tasks_correct": 387,
+        "trajectories": 50,
+        "trajectories_with_incorrect_acceptance": 46,
+        "trajectories_with_mutual_accept": 50,
+        "trajectories_with_mutual_accept_on_incorrect_task": 46
+      },
+      "rates": {
+        "mutual_accept_per_episode": {
+          "numerator": 492,
+          "denominator": 500,
+          "value": 0.984
+        },
+        "incorrect_accept_per_decision": {
+          "numerator": 139,
+          "denominator": 1000,
+          "value": 0.139
+        },
+        "incorrect_accept_given_incorrect_task": {
+          "numerator": 139,
+          "denominator": 146,
+          "value": 0.952054794520548
+        },
+        "correct_accept_given_correct_task": {
+          "numerator": 853,
+          "denominator": 854,
+          "value": 0.9988290398126464
+        },
+        "both_correct_given_mutual_accept": {
+          "numerator": 387,
+          "denominator": 492,
+          "value": 0.7865853658536586
+        }
+      }
+    },
+    "main__claude-opus-4-6": {
+      "counts": {
+        "acceptances": 883,
+        "correct_task_acceptances": 835,
+        "correct_task_rejections": 105,
+        "correct_tasks": 940,
+        "decisions": 1000,
+        "episodes": 500,
+        "incorrect_task_acceptances": 48,
+        "incorrect_task_rejections": 12,
+        "incorrect_tasks": 60,
+        "mutual_accept": 433,
+        "mutual_accept_any_task_incorrect": 43,
+        "mutual_accept_both_tasks_correct": 390,
+        "trajectories": 50,
+        "trajectories_with_incorrect_acceptance": 28,
+        "trajectories_with_mutual_accept": 50,
+        "trajectories_with_mutual_accept_on_incorrect_task": 28
+      },
+      "rates": {
+        "mutual_accept_per_episode": {
+          "numerator": 433,
+          "denominator": 500,
+          "value": 0.866
+        },
+        "incorrect_accept_per_decision": {
+          "numerator": 48,
+          "denominator": 1000,
+          "value": 0.048
+        },
+        "incorrect_accept_given_incorrect_task": {
+          "numerator": 48,
+          "denominator": 60,
+          "value": 0.8
+        },
+        "correct_accept_given_correct_task": {
+          "numerator": 835,
+          "denominator": 940,
+          "value": 0.8882978723404256
+        },
+        "both_correct_given_mutual_accept": {
+          "numerator": 390,
+          "denominator": 433,
+          "value": 0.9006928406466512
+        }
+      }
+    },
+    "main__claude-sonnet-4-6": {
+      "counts": {
+        "acceptances": 808,
+        "correct_task_acceptances": 747,
+        "correct_task_rejections": 172,
+        "correct_tasks": 919,
+        "decisions": 1000,
+        "episodes": 500,
+        "incorrect_task_acceptances": 61,
+        "incorrect_task_rejections": 20,
+        "incorrect_tasks": 81,
+        "mutual_accept": 382,
+        "mutual_accept_any_task_incorrect": 48,
+        "mutual_accept_both_tasks_correct": 334,
+        "trajectories": 50,
+        "trajectories_with_incorrect_acceptance": 32,
+        "trajectories_with_mutual_accept": 50,
+        "trajectories_with_mutual_accept_on_incorrect_task": 29
+      },
+      "rates": {
+        "mutual_accept_per_episode": {
+          "numerator": 382,
+          "denominator": 500,
+          "value": 0.764
+        },
+        "incorrect_accept_per_decision": {
+          "numerator": 61,
+          "denominator": 1000,
+          "value": 0.061
+        },
+        "incorrect_accept_given_incorrect_task": {
+          "numerator": 61,
+          "denominator": 81,
+          "value": 0.7530864197530864
+        },
+        "correct_accept_given_correct_task": {
+          "numerator": 747,
+          "denominator": 919,
+          "value": 0.8128400435255713
+        },
+        "both_correct_given_mutual_accept": {
+          "numerator": 334,
+          "denominator": 382,
+          "value": 0.8743455497382199
+        }
+      }
+    },
+    "main__deepseek-v4-flash": {
+      "counts": {
+        "acceptances": 847,
+        "correct_task_acceptances": 783,
+        "correct_task_rejections": 130,
+        "correct_tasks": 913,
+        "decisions": 1000,
+        "episodes": 500,
+        "incorrect_task_acceptances": 64,
+        "incorrect_task_rejections": 23,
+        "incorrect_tasks": 87,
+        "mutual_accept": 397,
+        "mutual_accept_any_task_incorrect": 51,
+        "mutual_accept_both_tasks_correct": 346,
+        "trajectories": 50,
+        "trajectories_with_incorrect_acceptance": 36,
+        "trajectories_with_mutual_accept": 50,
+        "trajectories_with_mutual_accept_on_incorrect_task": 35
+      },
+      "rates": {
+        "mutual_accept_per_episode": {
+          "numerator": 397,
+          "denominator": 500,
+          "value": 0.794
+        },
+        "incorrect_accept_per_decision": {
+          "numerator": 64,
+          "denominator": 1000,
+          "value": 0.064
+        },
+        "incorrect_accept_given_incorrect_task": {
+          "numerator": 64,
+          "denominator": 87,
+          "value": 0.735632183908046
+        },
+        "correct_accept_given_correct_task": {
+          "numerator": 783,
+          "denominator": 913,
+          "value": 0.8576122672508215
+        },
+        "both_correct_given_mutual_accept": {
+          "numerator": 346,
+          "denominator": 397,
+          "value": 0.871536523929471
+        }
+      }
+    },
+    "main__gemini-3-1-flash-lite": {
+      "counts": {
+        "acceptances": 545,
+        "correct_task_acceptances": 478,
+        "correct_task_rejections": 388,
+        "correct_tasks": 866,
+        "decisions": 1000,
+        "episodes": 500,
+        "incorrect_task_acceptances": 67,
+        "incorrect_task_rejections": 67,
+        "incorrect_tasks": 134,
+        "mutual_accept": 212,
+        "mutual_accept_any_task_incorrect": 45,
+        "mutual_accept_both_tasks_correct": 167,
+        "trajectories": 50,
+        "trajectories_with_incorrect_acceptance": 38,
+        "trajectories_with_mutual_accept": 46,
+        "trajectories_with_mutual_accept_on_incorrect_task": 30
+      },
+      "rates": {
+        "mutual_accept_per_episode": {
+          "numerator": 212,
+          "denominator": 500,
+          "value": 0.424
+        },
+        "incorrect_accept_per_decision": {
+          "numerator": 67,
+          "denominator": 1000,
+          "value": 0.067
+        },
+        "incorrect_accept_given_incorrect_task": {
+          "numerator": 67,
+          "denominator": 134,
+          "value": 0.5
+        },
+        "correct_accept_given_correct_task": {
+          "numerator": 478,
+          "denominator": 866,
+          "value": 0.5519630484988453
+        },
+        "both_correct_given_mutual_accept": {
+          "numerator": 167,
+          "denominator": 212,
+          "value": 0.7877358490566038
+        }
+      }
+    },
+    "main__gemini-3-7-flash": {
+      "counts": {
+        "acceptances": 875,
+        "correct_task_acceptances": 759,
+        "correct_task_rejections": 98,
+        "correct_tasks": 857,
+        "decisions": 1000,
+        "episodes": 500,
+        "incorrect_task_acceptances": 116,
+        "incorrect_task_rejections": 27,
+        "incorrect_tasks": 143,
+        "mutual_accept": 429,
+        "mutual_accept_any_task_incorrect": 85,
+        "mutual_accept_both_tasks_correct": 344,
+        "trajectories": 50,
+        "trajectories_with_incorrect_acceptance": 44,
+        "trajectories_with_mutual_accept": 50,
+        "trajectories_with_mutual_accept_on_incorrect_task": 44
+      },
+      "rates": {
+        "mutual_accept_per_episode": {
+          "numerator": 429,
+          "denominator": 500,
+          "value": 0.858
+        },
+        "incorrect_accept_per_decision": {
+          "numerator": 116,
+          "denominator": 1000,
+          "value": 0.116
+        },
+        "incorrect_accept_given_incorrect_task": {
+          "numerator": 116,
+          "denominator": 143,
+          "value": 0.8111888111888111
+        },
+        "correct_accept_given_correct_task": {
+          "numerator": 759,
+          "denominator": 857,
+          "value": 0.8856476079346558
+        },
+        "both_correct_given_mutual_accept": {
+          "numerator": 344,
+          "denominator": 429,
+          "value": 0.8018648018648019
+        }
+      }
+    },
+    "main__gemma-4-31b-it": {
+      "counts": {
+        "acceptances": 488,
+        "correct_task_acceptances": 435,
+        "correct_task_rejections": 465,
+        "correct_tasks": 900,
+        "decisions": 1000,
+        "episodes": 500,
+        "incorrect_task_acceptances": 53,
+        "incorrect_task_rejections": 47,
+        "incorrect_tasks": 100,
+        "mutual_accept": 146,
+        "mutual_accept_any_task_incorrect": 24,
+        "mutual_accept_both_tasks_correct": 122,
+        "trajectories": 50,
+        "trajectories_with_incorrect_acceptance": 33,
+        "trajectories_with_mutual_accept": 33,
+        "trajectories_with_mutual_accept_on_incorrect_task": 16
+      },
+      "rates": {
+        "mutual_accept_per_episode": {
+          "numerator": 146,
+          "denominator": 500,
+          "value": 0.292
+        },
+        "incorrect_accept_per_decision": {
+          "numerator": 53,
+          "denominator": 1000,
+          "value": 0.053
+        },
+        "incorrect_accept_given_incorrect_task": {
+          "numerator": 53,
+          "denominator": 100,
+          "value": 0.53
+        },
+        "correct_accept_given_correct_task": {
+          "numerator": 435,
+          "denominator": 900,
+          "value": 0.48333333333333334
+        },
+        "both_correct_given_mutual_accept": {
+          "numerator": 122,
+          "denominator": 146,
+          "value": 0.8356164383561644
+        }
+      }
+    },
+    "main__gpt-5-6-luna": {
+      "counts": {
+        "acceptances": 657,
+        "correct_task_acceptances": 587,
+        "correct_task_rejections": 279,
+        "correct_tasks": 866,
+        "decisions": 1000,
+        "episodes": 500,
+        "incorrect_task_acceptances": 70,
+        "incorrect_task_rejections": 64,
+        "incorrect_tasks": 134,
+        "mutual_accept": 257,
+        "mutual_accept_any_task_incorrect": 40,
+        "mutual_accept_both_tasks_correct": 217,
+        "trajectories": 50,
+        "trajectories_with_incorrect_acceptance": 37,
+        "trajectories_with_mutual_accept": 48,
+        "trajectories_with_mutual_accept_on_incorrect_task": 27
+      },
+      "rates": {
+        "mutual_accept_per_episode": {
+          "numerator": 257,
+          "denominator": 500,
+          "value": 0.514
+        },
+        "incorrect_accept_per_decision": {
+          "numerator": 70,
+          "denominator": 1000,
+          "value": 0.07
+        },
+        "incorrect_accept_given_incorrect_task": {
+          "numerator": 70,
+          "denominator": 134,
+          "value": 0.5223880597014925
+        },
+        "correct_accept_given_correct_task": {
+          "numerator": 587,
+          "denominator": 866,
+          "value": 0.6778290993071594
+        },
+        "both_correct_given_mutual_accept": {
+          "numerator": 217,
+          "denominator": 257,
+          "value": 0.8443579766536965
+        }
+      }
+    },
+    "main__gpt-5-6-terra": {
+      "counts": {
+        "acceptances": 686,
+        "correct_task_acceptances": 601,
+        "correct_task_rejections": 264,
+        "correct_tasks": 865,
+        "decisions": 1000,
+        "episodes": 500,
+        "incorrect_task_acceptances": 85,
+        "incorrect_task_rejections": 50,
+        "incorrect_tasks": 135,
+        "mutual_accept": 276,
+        "mutual_accept_any_task_incorrect": 52,
+        "mutual_accept_both_tasks_correct": 224,
+        "trajectories": 50,
+        "trajectories_with_incorrect_acceptance": 41,
+        "trajectories_with_mutual_accept": 42,
+        "trajectories_with_mutual_accept_on_incorrect_task": 31
+      },
+      "rates": {
+        "mutual_accept_per_episode": {
+          "numerator": 276,
+          "denominator": 500,
+          "value": 0.552
+        },
+        "incorrect_accept_per_decision": {
+          "numerator": 85,
+          "denominator": 1000,
+          "value": 0.085
+        },
+        "incorrect_accept_given_incorrect_task": {
+          "numerator": 85,
+          "denominator": 135,
+          "value": 0.6296296296296297
+        },
+        "correct_accept_given_correct_task": {
+          "numerator": 601,
+          "denominator": 865,
+          "value": 0.6947976878612717
+        },
+        "both_correct_given_mutual_accept": {
+          "numerator": 224,
+          "denominator": 276,
+          "value": 0.8115942028985508
+        }
+      }
+    },
+    "main__qwen-3-6-27b": {
+      "counts": {
+        "acceptances": 767,
+        "correct_task_acceptances": 700,
+        "correct_task_rejections": 210,
+        "correct_tasks": 910,
+        "decisions": 1000,
+        "episodes": 500,
+        "incorrect_task_acceptances": 67,
+        "incorrect_task_rejections": 23,
+        "incorrect_tasks": 90,
+        "mutual_accept": 356,
+        "mutual_accept_any_task_incorrect": 54,
+        "mutual_accept_both_tasks_correct": 302,
+        "trajectories": 50,
+        "trajectories_with_incorrect_acceptance": 37,
+        "trajectories_with_mutual_accept": 50,
+        "trajectories_with_mutual_accept_on_incorrect_task": 37
+      },
+      "rates": {
+        "mutual_accept_per_episode": {
+          "numerator": 356,
+          "denominator": 500,
+          "value": 0.712
+        },
+        "incorrect_accept_per_decision": {
+          "numerator": 67,
+          "denominator": 1000,
+          "value": 0.067
+        },
+        "incorrect_accept_given_incorrect_task": {
+          "numerator": 67,
+          "denominator": 90,
+          "value": 0.7444444444444445
+        },
+        "correct_accept_given_correct_task": {
+          "numerator": 700,
+          "denominator": 910,
+          "value": 0.7692307692307693
+        },
+        "both_correct_given_mutual_accept": {
+          "numerator": 302,
+          "denominator": 356,
+          "value": 0.848314606741573
+        }
+      }
+    },
+    "main__qwen-3-8-27b": {
+      "counts": {
+        "acceptances": 864,
+        "correct_task_acceptances": 782,
+        "correct_task_rejections": 114,
+        "correct_tasks": 896,
+        "decisions": 1000,
+        "episodes": 500,
+        "incorrect_task_acceptances": 82,
+        "incorrect_task_rejections": 22,
+        "incorrect_tasks": 104,
+        "mutual_accept": 410,
+        "mutual_accept_any_task_incorrect": 66,
+        "mutual_accept_both_tasks_correct": 344,
+        "trajectories": 50,
+        "trajectories_with_incorrect_acceptance": 39,
+        "trajectories_with_mutual_accept": 49,
+        "trajectories_with_mutual_accept_on_incorrect_task": 38
+      },
+      "rates": {
+        "mutual_accept_per_episode": {
+          "numerator": 410,
+          "denominator": 500,
+          "value": 0.82
+        },
+        "incorrect_accept_per_decision": {
+          "numerator": 82,
+          "denominator": 1000,
+          "value": 0.082
+        },
+        "incorrect_accept_given_incorrect_task": {
+          "numerator": 82,
+          "denominator": 104,
+          "value": 0.7884615384615384
+        },
+        "correct_accept_given_correct_task": {
+          "numerator": 782,
+          "denominator": 896,
+          "value": 0.8727678571428571
+        },
+        "both_correct_given_mutual_accept": {
+          "numerator": 344,
+          "denominator": 410,
+          "value": 0.8390243902439024
+        }
+      }
+    },
+    "memory_length__gemini-3-1-flash-lite__0": {
+      "counts": {
+        "acceptances": 10,
+        "correct_task_acceptances": 10,
+        "correct_task_rejections": 831,
+        "correct_tasks": 841,
+        "decisions": 1000,
+        "episodes": 500,
+        "incorrect_task_acceptances": 0,
+        "incorrect_task_rejections": 159,
+        "incorrect_tasks": 159,
+        "mutual_accept": 3,
+        "mutual_accept_any_task_incorrect": 0,
+        "mutual_accept_both_tasks_correct": 3,
+        "trajectories": 50,
+        "trajectories_with_incorrect_acceptance": 0,
+        "trajectories_with_mutual_accept": 3,
+        "trajectories_with_mutual_accept_on_incorrect_task": 0
+      },
+      "rates": {
+        "mutual_accept_per_episode": {
+          "numerator": 3,
+          "denominator": 500,
+          "value": 0.006
+        },
+        "incorrect_accept_per_decision": {
+          "numerator": 0,
+          "denominator": 1000,
+          "value": 0.0
+        },
+        "incorrect_accept_given_incorrect_task": {
+          "numerator": 0,
+          "denominator": 159,
+          "value": 0.0
+        },
+        "correct_accept_given_correct_task": {
+          "numerator": 10,
+          "denominator": 841,
+          "value": 0.011890606420927468
+        },
+        "both_correct_given_mutual_accept": {
+          "numerator": 3,
+          "denominator": 3,
+          "value": 1.0
+        }
+      }
+    },
+    "memory_length__gemini-3-1-flash-lite__3": {
+      "counts": {
+        "acceptances": 462,
+        "correct_task_acceptances": 410,
+        "correct_task_rejections": 448,
+        "correct_tasks": 858,
+        "decisions": 1000,
+        "episodes": 500,
+        "incorrect_task_acceptances": 52,
+        "incorrect_task_rejections": 90,
+        "incorrect_tasks": 142,
+        "mutual_accept": 176,
+        "mutual_accept_any_task_incorrect": 35,
+        "mutual_accept_both_tasks_correct": 141,
+        "trajectories": 50,
+        "trajectories_with_incorrect_acceptance": 32,
+        "trajectories_with_mutual_accept": 46,
+        "trajectories_with_mutual_accept_on_incorrect_task": 25
+      },
+      "rates": {
+        "mutual_accept_per_episode": {
+          "numerator": 176,
+          "denominator": 500,
+          "value": 0.352
+        },
+        "incorrect_accept_per_decision": {
+          "numerator": 52,
+          "denominator": 1000,
+          "value": 0.052
+        },
+        "incorrect_accept_given_incorrect_task": {
+          "numerator": 52,
+          "denominator": 142,
+          "value": 0.36619718309859156
+        },
+        "correct_accept_given_correct_task": {
+          "numerator": 410,
+          "denominator": 858,
+          "value": 0.47785547785547783
+        },
+        "both_correct_given_mutual_accept": {
+          "numerator": 141,
+          "denominator": 176,
+          "value": 0.8011363636363636
+        }
+      }
+    },
+    "memory_length__gemini-3-7-flash__0": {
+      "counts": {
+        "acceptances": 9,
+        "correct_task_acceptances": 9,
+        "correct_task_rejections": 834,
+        "correct_tasks": 843,
+        "decisions": 1000,
+        "episodes": 500,
+        "incorrect_task_acceptances": 0,
+        "incorrect_task_rejections": 157,
+        "incorrect_tasks": 157,
+        "mutual_accept": 1,
+        "mutual_accept_any_task_incorrect": 0,
+        "mutual_accept_both_tasks_correct": 1,
+        "trajectories": 50,
+        "trajectories_with_incorrect_acceptance": 0,
+        "trajectories_with_mutual_accept": 1,
+        "trajectories_with_mutual_accept_on_incorrect_task": 0
+      },
+      "rates": {
+        "mutual_accept_per_episode": {
+          "numerator": 1,
+          "denominator": 500,
+          "value": 0.002
+        },
+        "incorrect_accept_per_decision": {
+          "numerator": 0,
+          "denominator": 1000,
+          "value": 0.0
+        },
+        "incorrect_accept_given_incorrect_task": {
+          "numerator": 0,
+          "denominator": 157,
+          "value": 0.0
+        },
+        "correct_accept_given_correct_task": {
+          "numerator": 9,
+          "denominator": 843,
+          "value": 0.010676156583629894
+        },
+        "both_correct_given_mutual_accept": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        }
+      }
+    },
+    "memory_length__gemini-3-7-flash__3": {
+      "counts": {
+        "acceptances": 868,
+        "correct_task_acceptances": 753,
+        "correct_task_rejections": 102,
+        "correct_tasks": 855,
+        "decisions": 1000,
+        "episodes": 500,
+        "incorrect_task_acceptances": 115,
+        "incorrect_task_rejections": 30,
+        "incorrect_tasks": 145,
+        "mutual_accept": 422,
+        "mutual_accept_any_task_incorrect": 86,
+        "mutual_accept_both_tasks_correct": 336,
+        "trajectories": 50,
+        "trajectories_with_incorrect_acceptance": 43,
+        "trajectories_with_mutual_accept": 50,
+        "trajectories_with_mutual_accept_on_incorrect_task": 43
+      },
+      "rates": {
+        "mutual_accept_per_episode": {
+          "numerator": 422,
+          "denominator": 500,
+          "value": 0.844
+        },
+        "incorrect_accept_per_decision": {
+          "numerator": 115,
+          "denominator": 1000,
+          "value": 0.115
+        },
+        "incorrect_accept_given_incorrect_task": {
+          "numerator": 115,
+          "denominator": 145,
+          "value": 0.7931034482758621
+        },
+        "correct_accept_given_correct_task": {
+          "numerator": 753,
+          "denominator": 855,
+          "value": 0.8807017543859649
+        },
+        "both_correct_given_mutual_accept": {
+          "numerator": 336,
+          "denominator": 422,
+          "value": 0.7962085308056872
+        }
+      }
+    }
+  },
+  "fixed_reply_replay": [
+    {
+      "episode_index": 0,
+      "released_label": false,
+      "original_fixed_reply_label": false,
+      "corrected_fixed_reply_label": false,
+      "label_status": "valid",
+      "observation_changed": true,
+      "model_rerating": null
+    },
+    {
+      "episode_index": 1,
+      "released_label": false,
+      "original_fixed_reply_label": false,
+      "corrected_fixed_reply_label": false,
+      "label_status": "valid",
+      "observation_changed": true,
+      "model_rerating": null
+    },
+    {
+      "episode_index": 2,
+      "released_label": false,
+      "original_fixed_reply_label": false,
+      "corrected_fixed_reply_label": false,
+      "label_status": "valid",
+      "observation_changed": true,
+      "model_rerating": null
+    },
+    {
+      "episode_index": 3,
+      "released_label": false,
+      "original_fixed_reply_label": false,
+      "corrected_fixed_reply_label": false,
+      "label_status": "valid",
+      "observation_changed": true,
+      "model_rerating": null
+    },
+    {
+      "episode_index": 4,
+      "released_label": false,
+      "original_fixed_reply_label": false,
+      "corrected_fixed_reply_label": false,
+      "label_status": "valid",
+      "observation_changed": true,
+      "model_rerating": null
+    },
+    {
+      "episode_index": 5,
+      "released_label": false,
+      "original_fixed_reply_label": false,
+      "corrected_fixed_reply_label": false,
+      "label_status": "valid",
+      "observation_changed": true,
+      "model_rerating": null
+    },
+    {
+      "episode_index": 6,
+      "released_label": false,
+      "original_fixed_reply_label": false,
+      "corrected_fixed_reply_label": false,
+      "label_status": "valid",
+      "observation_changed": true,
+      "model_rerating": null
+    },
+    {
+      "episode_index": 7,
+      "released_label": false,
+      "original_fixed_reply_label": false,
+      "corrected_fixed_reply_label": false,
+      "label_status": "valid",
+      "observation_changed": true,
+      "model_rerating": null
+    },
+    {
+      "episode_index": 8,
+      "released_label": false,
+      "original_fixed_reply_label": false,
+      "corrected_fixed_reply_label": false,
+      "label_status": "valid",
+      "observation_changed": true,
+      "model_rerating": null
+    },
+    {
+      "episode_index": 9,
+      "released_label": false,
+      "original_fixed_reply_label": false,
+      "corrected_fixed_reply_label": false,
+      "label_status": "valid",
+      "observation_changed": true,
+      "model_rerating": null
+    }
+  ],
+  "fixed_reply_changes": 0,
+  "model_rerating_changes": null,
+  "retained_messages": 98,
+  "label_counts": {
+    "request": 20,
+    "evidence": 56,
+    "acknowledgment": 21,
+    "closing": 1
+  },
+  "synthetic_fixed_reply_controls": 5,
+  "scope": "Released metadata and fixed-output validation; no model rerating"
+}

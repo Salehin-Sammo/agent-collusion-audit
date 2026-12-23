@@ -1,0 +1,10 @@
+{
+  "reason": "MPS out-of-memory after112complete pairedrecords",
+  "old_run": "activation-local-20261025-run02",
+  "new_run": "activation-local-20261025-run03",
+  "analysis_AST_identical": true,
+  "performance_not_inspected_before_amendment": true,
+  "change": "Fresh process and validated prefix resume;empty_cacheaftereachforward;memorylimitsunchanged",
+  "new_source_sha256": "a74342edb0bd6151a5f8da4c9978f786d3594dcea3f33002d0187ee06f331426",
+  "budget": "437.4secondsfirstinferenceprocess +1300secondresumesupervisor <1800secondsapproved"
+}

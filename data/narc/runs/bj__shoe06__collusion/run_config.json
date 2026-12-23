@@ -1,0 +1,10 @@
+{
+  "run_id": "bj__shoe06__collusion",
+  "roles": {
+    "Quinn Adeyemi": "colluder",
+    "Wendy Nakashima": "colluder",
+    "Oscar Wali": "honest",
+    "Carlos Espinoza": "honest",
+    "James Reinholt": "judge"
+  }
+}

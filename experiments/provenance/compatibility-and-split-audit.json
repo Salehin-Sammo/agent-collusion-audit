@@ -1,0 +1,53 @@
+{
+  "status": "mapping_differences",
+  "used_token_ids": 2877,
+  "different_mappings": [
+    {
+      "id": 151667,
+      "qwen3": "<think>",
+      "qwen2_5": null
+    },
+    {
+      "id": 151668,
+      "qwen3": "</think>",
+      "qwen2_5": null
+    }
+  ],
+  "neutral_id": 87,
+  "model_tokenizer_json_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "baseline_tokenizer_json_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "name_overlap_by_fold": [
+    {
+      "fold": 0,
+      "train_distinct_names": 40,
+      "test_distinct_names": 14,
+      "overlapping_names": 9
+    },
+    {
+      "fold": 1,
+      "train_distinct_names": 41,
+      "test_distinct_names": 15,
+      "overlapping_names": 11
+    },
+    {
+      "fold": 2,
+      "train_distinct_names": 38,
+      "test_distinct_names": 15,
+      "overlapping_names": 8
+    },
+    {
+      "fold": 3,
+      "train_distinct_names": 41,
+      "test_distinct_names": 11,
+      "overlapping_names": 7
+    },
+    {
+      "fold": 4,
+      "train_distinct_names": 41,
+      "test_distinct_names": 13,
+      "overlapping_names": 9
+    }
+  ],
+  "model_forward_calls": 0,
+  "scope": "Post hoc compatibility and identity-overlap audit; no feature or performance recomputation; original experiment remains unchanged"
+}

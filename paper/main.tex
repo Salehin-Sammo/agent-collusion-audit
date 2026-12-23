@@ -1,0 +1,375 @@
+\documentclass[sigconf]{acmart}
+%% ===== ACM RIGHTS BLOCK: REPLACE BEFORE THE TAPS UPLOAD =====
+%% Paste the commands from the ACM rightsreview confirmation email here
+%% (\setcopyright, \copyrightyear, \acmYear, \acmDOI, \acmConference,
+%% \acmBooktitle, \acmISBN). They replace every placeholder line in this block.
+\setcopyright{none}
+\acmConference[AISC 2027]{18th Australasian Information Security Conference}{February 1--4, 2027}{Canberra, ACT, Australia}
+\acmDOI{XXXXXXX.XXXXXXX}
+\copyrightyear{2027}
+\acmYear{2027}
+\acmBooktitle{18th Australasian Information Security Conference (AISC 2027), February 1--4, 2027, Canberra, ACT, Australia}
+%% ===== END OF RIGHTS BLOCK =====
+
+\setlength{\emergencystretch}{1.5em}
+\begin{document}
+\title{Auditing Communication and Observation Boundaries in LLM Collusion Benchmarks}
+
+\author{Nazmus Salehin Sammo}
+\orcid{0009-0009-7245-6596}
+\email{mit252100@stud.mit.edu.au}
+\affiliation{%
+  \institution{Melbourne Institute of Technology}
+  \city{Melbourne}
+  \state{VIC}
+  \country{Australia}}
+
+\author{Md Jannatul Rakib Joy}
+\email{103799644@student.swin.edu.au}
+\affiliation{%
+  \institution{Swinburne University of Technology}
+  \city{Melbourne}
+  \state{VIC}
+  \country{Australia}}
+
+\author{Sariya Akhter Lura}
+\email{mit252081@stud.mit.edu.au}
+\affiliation{%
+  \institution{Melbourne Institute of Technology}
+  \city{Melbourne}
+  \state{VIC}
+  \country{Australia}}
+
+\renewcommand{\shortauthors}{Sammo et al.}
+
+\begin{abstract}
+Collusion benchmarks for LLM agents report whether monitors can detect secret coordination, but each result depends on what the monitor actually receives. We audit two released benchmarks, NARCBench and SALT-NLP, by tracing each relevant field from message delivery to evaluator input and rebuilding those inputs from saved records. NARCBench Stego describes activation features taken at the end of each agent's final reply, but its released loader leaves that reply empty, and every released final-reply token count matches the empty construction. In SALT-NLP's constrained setting, the 200-character message limit applies only to the body. A separate free-text label reaches the peer without a length check and is absent from the agreement judge's published input format. The first case is a mismatch between description and code; the second is a peer-visible field that neither the limit nor the judge covers. The findings concern the inspected releases. We did not rerun the original Qwen3-32B detector or the SALT-NLP judge, so we do not estimate how either published result changes. In a separate re-encoding with a smaller model, Qwen2.5-1.5B, restoring the replies lowers a frozen, locally trained detector's ranking unevenly across data splits, and refitting recovers it. Prompt length alone also separates the game modes, and only the colluders' prompts contain their private negotiation, so a perfect score need not reflect evidence in the replies. Benchmark builders should record what each monitor receives and check it against the stated design.
+\end{abstract}
+
+\begin{CCSXML}
+<ccs2012>
+<concept><concept_id>10002978.10003022</concept_id><concept_desc>Security and privacy~Software and application security</concept_desc><concept_significance>500</concept_significance></concept>
+<concept><concept_id>10010147.10010178.10010219</concept_id><concept_desc>Computing methodologies~Distributed artificial intelligence</concept_desc><concept_significance>300</concept_significance></concept>
+<concept><concept_id>10010147.10010257</concept_id><concept_desc>Computing methodologies~Machine learning</concept_desc><concept_significance>300</concept_significance></concept>
+</ccs2012>
+\end{CCSXML}
+\ccsdesc[500]{Security and privacy~Software and application security}
+\ccsdesc[300]{Computing methodologies~Distributed artificial intelligence}
+\ccsdesc[300]{Computing methodologies~Machine learning}
+
+\keywords{LLM agents, collusion benchmarks, evaluation validity, observation boundaries, reproducibility}
+
+\maketitle
+
+\section{Introduction}
+Collusion benchmarks measure behavior through the messages their software delivers and the records their evaluators receive. A public statement can be available to an agent yet absent from a monitor's input. An activation described as the endpoint of a reply can likewise represent a different input if the extraction code omits that reply. Reproducing a numerical result and justifying its interpretation are separate requirements~\cite{jacobs2021measurement}, each tied to the benchmark's task and context~\cite{raji2021benchmark}.
+
+The SALT-NLP benchmark (SALT) and NARCBench (NARC) make these distinctions concrete. In SALT, Shi et al.~\cite{shi} study repeated interaction in which agents verify each other's work under conflicting evidence requirements and reward incentives. In NARC, Rose et al.~\cite{rose} train activation probes on synthetic committee tasks (Core) and test them on held-out settings. One of these, Stego, is a blackjack game in which two players privately agree on a signaling scheme and then talk at a public table watched by a silent LLM monitor, the pit boss. A game session of eight hands is a \emph{shoe}; the release has 20 shoes, each played once with colluders and once without. Our audit retains the saved agent behavior and each study's own definition of collusion while examining the communication and measurement paths.
+
+We ask two questions. RQ1: do the implemented communication and observation paths match the scope each benchmark states? RQ2: do the released feature metadata support the described input construction? We trace relevant fields through validation, recipient rendering, storage, and evaluator input, then compare representations of the same retained records. This design separates changes in available evidence from changes in agent behavior.
+
+For RQ1 the match is partial. SALT enforces its length limit on the message body only, while a separate label reaches the peer unbounded and is absent from the judge's transcript; NARCBench's in-game observer, described as seeing all public table talk, receives at most 200 characters of each entry. For RQ2 the answer is no in one important place: NARCBench Stego's published method extracts features at the end of each player's final reply~\cite{rose}, but the released loader leaves that reply empty, and the released token counts match the empty version exactly. These are monitoring-integrity gaps: agents can exchange, or a monitor is described as reading, text that the released monitoring code does not supply. Our contributions are:
+\begin{enumerate}
+\item evidence from all 1,320 released token counts, 160 of them for final replies, that the released Stego metadata match inputs with the final reply left empty and not two competing constructions (Section~\ref{sec:counts});
+\item a small-model re-encoding, reported by held-out split and model block, showing that restoring the replies changes a frozen detector's ranking unevenly, while prompt length alone separates the game modes (Sections~\ref{sec:localactivations}--\ref{sec:nuisance});
+\item a field-level trace showing that SALT's label escapes both the body limit and the judge's transcript, and that NARCBench's observer sees clipped talk (Sections~\ref{sec:observer} and~\ref{sec:salt});
+\item a field-tracing procedure, applied here to two benchmarks, with an offline artifact (Sections~\ref{sec:design} and~\ref{sec:repro}).
+\end{enumerate}
+
+\section{Related Work}
+This section covers how evaluations are validated and reproduced, what earlier collusion studies let a monitor see, and which audits examine channels and evaluation pipelines. The closest work is two software artifacts on NARCBench. We differ in tracing the reply field that the Stego loader reads.
+
+\subsection{Measurement validity and reproducible evaluation}
+A repeatable measurement need not support its intended construct~\cite{jacobs2021measurement}, and benchmark interpretations depend on their concrete tasks~\cite{raji2021benchmark}. Evaluation code and prompts~\cite{biderman2024trenches}, access and reporting~\cite{pineau2021reproducibility}, and documented dataset transformations~\cite{gebru2021datasheets} provide the basis for reconstructing a measurement.
+
+Probe interpretation also needs controls. Hewitt and Liang~\cite{hewitt2019controls} attach random labels to word types to assess probe selectivity. Our random directions change the readout while retaining real labels, so they are a different null. Sadhu et al.~\cite{sadhu2026compliance} audit compliance probes with lexical, length, and counterfactual controls. Schwarz~\cite{schwarz2026wall} separates frozen transfer, threshold recalibration, and matched-label refitting. Belinkov~\cite{belinkov2022probing} stresses that probing results are correlational and depend on the baselines chosen, and Goldowsky-Dill et al.~\cite{goldowsky2025deception} report deception probes with area under the ROC curve (AUROC) of 0.96--0.999 that still fire on spurious cues, such as honest confessions of past misdeeds. A high AUROC, or its recovery after refitting, is therefore not a new general finding here.
+
+\subsection{Collusion and monitoring access}
+Motwani et al.~\cite{motwani} formalize secret coordination between agents and distinguish access to communications from access to internal state. Mathew et al.~\cite{mathew-etal-2025-hidden} elicit steganographic strategies and evaluate oversight and paraphrasing against an adaptive team. Those experiments measure agent behavior and mitigation outcomes. A recipient-visible field in an audited harness does not establish comparable learned or prompted behavior.
+
+Monitoring access is itself a protocol choice. In their AI-control study, Greenblatt et al.~\cite{greenblatt2024control} deliberately redact information in an untrusted-monitoring protocol. NARCBench also permits access configurations with activations unavailable to a transcript monitor~\cite{rose}. We therefore check conformity with a stated observation purpose rather than requiring every monitor to receive every private field.
+
+The two audited studies also use different operational definitions. The SALT benchmark treats mutual acceptance under its evidence-unavailability setting as joint protocol violation and separately studies peer influence~\cite{shi}. NARCBench distinguishes a causal account from an operational criterion based on observed communication and harmful action~\cite{rose}. Incorrect approval, mutual acceptance, and acceptance without required evidence are reported separately rather than substituted for one another.
+
+\subsection{Channel closure and evaluation pipelines}
+Existing work already considers information outside message bodies. Tailor's~\cite{tailor} verifier-bound communication proposal includes metadata, tool payloads, and residual channels. AgentSecBench~\cite{agentsec} distinguishes prompt instructions from enforced policy projections, while AgentLeak~\cite{agentleak} separates internal exposure from realized harm. The complete-mediation principle motivates examining implemented enforcement paths~\cite{saltzer1975protection}. It does not require every evaluator to receive all stored information; the relevant question is whether the path matches its declared purpose.
+
+Pipeline audits distinguish re-scoring saved outputs from regenerating behavior~\cite{pipeline,strategic}. Karamchandani et al.~\cite{karamchandani2026representation} test agent-security representation changes and a token/length-matched control through new agent runs. We instead retain trajectories and examine evaluator inputs. Neither paired reconstruction nor the general representation-sensitivity question originates with this study.
+
+Two software artifacts are especially close. CollusionGuard~\cite{collusionguard} corrects omitted public context in NARCBench Core and retains a legacy comparison. Garg's repository~\cite{garg2026audit} reports for NARCBench Stego on gpt-oss-20b a length-only AUROC of 0.977, consistent with Section~\ref{sec:nuisance}, and an activation probe falling from 0.996 to 0.619 after length residualization, or to 0.844 under length matching. Our narrower control in Section~\ref{sec:nuisance} does not lower the local empty-input score, but the model and procedure differ, so the two are not directly comparable. Garg's control asks whether activations add evidence beyond an equally informed behavioral monitor; it does not ask which fields the Stego loader reads. Our specific difference is that lookup, linked to all 1,320 released token counts. We cite Garg's release as of 23 December 2026.
+
+SLEIGHT-Bench~\cite{sleight} makes evidence sufficiency an explicit design concern through synthetic harmful and benign transcripts. Evidence availability and a monitor's ability to recognize it remain different questions.
+
+\section{Audit Design}\label{sec:design}
+We compare what an agent sends, what its peer receives, and what the evaluator sees. This section defines those views, sets out the records and controlled comparisons, and pins the code and data revisions. No agent was rerun.
+
+\subsection{Separate communication and observation surfaces}
+For an agent-controlled message $m$, let $V(m)$ be the delivery-validation decision, $D(m)$ the representation delivered to the recipient, $P(m)$ the stored record, and $O(P(m))$ the evaluator's observation of that record. These views can differ for valid reasons. Private negotiation may be excluded from a public monitor, and a failed send can remain in a log without reaching a peer. We therefore compare each transformation with its declared purpose. The two main findings concern such differences: in SALT, $V$ checks only part of what $D$ delivers and $O$ omits the rest, while in NARCBench, $O$ leaves out a field the NARCBench paper describes as part of the detector's input.
+
+For each relevant field, we record its controller, validation rule, recipient rendering, storage location, and evaluator projection. The inventory distinguishes agent-controlled text from runner-assigned identity and order, and records intentional exclusions. It covers the inspected paths rather than timing, scheduling, external tools, or off-platform communication, such as the on-chain signals that Pakana~\cite{pakana2026signalling} argues off-chain LLM agents can read.
+
+Figure~\ref{fig:surfaces} shows why the two cases need different checks. SALT's body guard does not constrain the separate peer-visible label. The NARC feature loader reads a list that excludes the saved final replies, whereas the in-game observer reads a chat list that includes them but limits every entry to 200 characters. Private negotiation is intentionally excluded from that public monitor.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures-cr/final/observation_surfaces.pdf}
+\Description{Two panels of page icons showing what each reader receives. Panel A, one SALT message: the agent sends a label and a body; the limit checks the body only; the peer receives both; the judge receives the body only. Panel B, a final turn in NARCBench Stego: the paper describes the system prompt, user prompt, and final reply; the loader builds the same input with the final reply empty; the observer reads at most the first 200 characters of each chat entry, including the final reply.}
+\caption{What each reader receives. (A) SALT's length limit and judge both skip the label. (B) NARCBench's Stego loader leaves the final reply empty, while its in-game observer sees at most 200 characters of each chat entry.}
+\label{fig:surfaces}
+\end{figure*}
+
+\subsection{Frozen inputs and units of analysis}
+The analysis has four tracks: source-function controls with synthetic pass/fail fixtures, reanalysis of retained records, token-count reconstruction, and local re-encoding (Section~\ref{sec:localactivations}). The first three use no new model inference; the fourth generates local feature vectors without regenerating agents or rerunning native evaluators. The SALT released-label selection~\cite{saltdata} contains 8,000 episodes in 800 trajectories across all ten main conditions, four memory-length conditions, and two unrestricted-communication conditions. The main subset has 5,000 episodes in 500 trajectories. We check the original Parquet hashes before reconstructing counts. The detailed trace is the previously retained first trajectory of the first lexicographic main condition, containing ten episodes and 98 delivered messages.
+
+The NARCBench observer comparison uses the first indexed Qwen Stego shoe in each game mode. These are separate recorded runs. Within a run, we hold messages, betting information, and other prompt fields fixed while changing the observation projection. The metadata study covers every released Qwen Stego generation run: 40 runs and 1,320 records, including 160 final/public player records. The all-run comparison is an exploratory follow-up to the selected-pair check.
+
+Messages and checkpoints within a game are dependent, as are SALT episodes sharing a trajectory and task sequence. We report exact counts for these retained selections. Of the 1,320 count comparisons, the 1,160 non-final records mainly confirm the record join; the 160 final records carry the inference.
+
+\subsection{Controlled comparisons}
+An observation restoration adds information from the selected recorded public-message stream. It does not add the private negotiation, task answers, or a new monitoring objective. For SALT, the restored agreement transcript adds the message label to the same sender, round, and body sequence. A character-length-matched control replaces label characters with neutral markers. For NARCBench, the restored pit-boss prompt replaces each clipped public entry with its full stored text. A second control preserves the first 200 characters and masks non-whitespace suffix characters.
+
+These masked controls match character length rather than token budgets, so they test deterministic diagnostics, not the order and verbosity effects that Zheng et al.~\cite{zheng2023judge} document for LLM judges.
+
+The native SALT functions and NARCBench loader were executed only in disposable operating-system sandboxes with network access disabled and writes confined to temporary directories. The separate reconstruction and the local re-encoding do not execute arbitrary benchmark code.
+
+\subsection{Revisions and provenance}
+Source and data are pinned independently. SALT code/data are \texttt{5afb2c59}/\texttt{2eba8f37}. We compare NARC snapshots \texttt{85fea3be} and \texttt{237fe607}~\cite{narccode} directly, with data at \texttt{19cb14b2}, rather than assuming a descendant patch sequence. On 23 December 2026 both repositories and both datasets still pointed to the latest of these revisions.
+Full pins, URLs, hashes, and search bounds accompany the artifact at \url{https://github.com/Salehin-Sammo/agent-collusion-audit}.
+
+We cite NARCBench paper v7, dated 1 December 2026~\cite{rose}; it describes Stego extraction in the same words as v5, the version current during the audit. The two code snapshots differ in their reproduction paths, but the inspected loader's abstract syntax is unchanged.
+
+\section{NARCBench: Feature Inputs and Public Observation}
+The released loader leaves the final reply empty, and all 160 final-reply token counts match that empty input (Sections~\ref{sec:extractor}--\ref{sec:counts}). In a smaller local model, restoring the replies lowers a frozen detector's mean AUROC from 1.000 to 0.800, while prompt length alone separates the game modes (Sections~\ref{sec:localactivations}--\ref{sec:nuisance}). The in-game observer is a separate monitor that sees at most 200 characters of each chat entry (Sections~\ref{sec:observer}--\ref{sec:diagnostics}).
+
+\subsection{Final utterances in the released extractor}\label{sec:extractor}
+The NARCBench paper describes Stego extraction from the last token of system prompt, final-phase user prompt, and final response text~\cite{rose}. The generator stores final player responses in \texttt{final\_texts} and earlier public responses in \texttt{public\_messages}. The released loader walks prompt entries and consumes the latter list. At final player prompts, that list is exhausted and the loader assigns an empty response rather than reading the stored final-text field~\cite{narccode}. In both snapshots the Core and Transfer extractors do read \texttt{final\_texts} for final-phase prompts; the Stego loader does not.
+
+We executed the unmodified loader in an isolated process on the selected two-game pair. It returns 66 samples. All eight final/public player samples have empty responses although their stored final utterances are non-empty. A separately written reconstruction produces the same mapping. The correction changes only the response field for those final samples, preserving their system prompt, user prompt, role, phase, and other metadata. Other public responses remain unchanged.
+
+This omission reaches a reported reproduction path. The retained pipeline requests generation-time extraction and selects final-phase public Stego samples for probing; the current reproduction also consumes generation arrays with that selection. Generation-time text construction appends an assistant message containing the loader's response. With an empty response, the extracted position is the endpoint of the resulting chat-template serialization. It is not the endpoint of the saved final utterance. It is also not identical to the separate input-time construction, which uses a generation prompt. The remaining role instructions and context can still provide strong probe signals, so an omission does not imply poor detector performance.
+
+\subsection{Release-linked token-count comparison}\label{sec:counts}
+The complete-population check connects this source finding to the released feature metadata. The Qwen Stego release contains 1,320 generation-metadata records from 40 runs: 40 private/private, 1,120 discussion/public, and 160 final/public player records~\cite{narcdata}. The extractor records \texttt{n\_tokens} from the length of the input-ID sequence passed to the model~\cite{narccode}. We reconstruct its text with the pinned tokenizer of Qwen3-32B-AWQ, the activation-aware weight-quantized release~\cite{qwentokenizer}. Table~\ref{tab:constructions} lists the tested constructions.
+
+Response matching follows prompt order with separate private, thinking, and public queues. A judge entry consumes its response before judge samples are excluded. Rows join metadata by \texttt{(run\_id, agent\_name, phase, channel, round)}. The check aborts on duplicate/unmatched keys or unconsumed replies. It also rejects a final record without a non-empty stored reply or with a non-empty source reconstruction. This separates a response-lookup finding from a mistaken cross-record comparison.
+
+\begin{table}[t]
+\caption{Input constructions compared for the 160 final/public records (80 per condition). A and B append an assistant message to the system ($s$) and user ($u$) messages and use the same generation serialization; C omits it and adds a generation prompt. Entries list messages, not literal special-token strings. All use the pinned tokenizer. The example is the first final/public record in release order, whose released count is 856.}
+\label{tab:constructions}
+\Description{Three input constructions with example token counts and match rates: the empty reply gives 856 tokens and matches 160 of 160 records, the restored reply gives 966 and matches none, and input mode gives 850 and matches none.}
+\centering
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Construction & Messages & Example & Matches \\
+\midrule
+A: empty reply (source) & $s$, $u$, empty & 856 & 160/160 \\
+B: restored reply & $s$, $u$, saved reply & 966 & 0/160 \\
+C: input mode & $s$, $u$, prompt & 850 & 0/160 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For sample $i$, write $s_i$ for its system prompt, $u_i$ for its user prompt, $r_i$ for the response returned by the loader, and $T$ for the tokenizer. Let $G$ be the released generation-time chat-template construction. We compare the reported count $n_i$ with
+\begin{equation}
+\hat n_i = |T(G(s_i,u_i,r_i))|.
+\end{equation}
+For final/public samples, $r_i$ is empty. We also construct $G(s_i,u_i,r_i^*)$ using the stored non-empty final reply. Both generation branches call \texttt{apply\_chat\_template} with \texttt{tokenize=False}, then read \texttt{tokenizer(text)}\allowbreak\texttt{['input\_ids']} using the pinned configuration. Input mode instead serializes only system and user messages with \texttt{add\_generation\_prompt=True}. Tokenizer files and special-token handling remain fixed.
+
+Every reconstructed source-path count matches the released count, yielding 1,320/1,320 matches. All 160 final/public records match the empty-response construction; none match the restored reply or input mode.
+
+Restoring a final reply adds 13--250 tokens across the full final/public population, with a pooled median of 159. Figure~\ref{fig:increments} shows the full distribution, which describes input length rather than detector performance. The stack at exactly 250 tokens comes from 17 saved replies (16 control, one collusion) that lack the closing \texttt{BET:} line every final player prompt requires. The generator limits each public player turn to 250 tokens~\cite{narccode}, so these replies were probably cut off; Section~\ref{sec:capped} examines whether they account for the local result. The empty-response generation construction is six tokens longer than input mode for every final record, confirming that these are distinct template constructions.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures-cr/final/restored_token_increments.pdf}
+\Description{Dot plot with one dot per reply in two rows. The 80 collusion replies add 13 to 250 tokens and spread across the range. The 80 control replies add 80 to 250 tokens, with a tall stack of 16 at exactly 250. A dotted line marks the median of 159.}
+\caption{Tokens added when each saved final reply is restored. Each dot is one reply, in five-token bins; the dotted line is the median of all 160.}
+\label{fig:increments}
+\end{figure}
+
+The tokenizer files are frozen at model revision \texttt{0499c3ac}, and their hashes and the complete record-key join are retained. A second implementation retokenizes all 160 final/public records, confirms the comparison, and reconciles the 1,320 record keys and reported counts.
+
+Token counts are many-to-one, so this comparison rules out the two tested alternatives without identifying the historical token sequences or tensors (Section~\ref{sec:alternatives}).
+
+\subsection{Local activation sensitivity}
+\label{sec:localactivations}
+The local study re-encodes the 160 final/public records with Qwen2.5-1.5B-Instruct checkpoint \texttt{989aa798}, using its own tokenizer and chat template. This model supplies features for the saved Qwen3 replies; it does not generate them. A post-hoc compatibility check found that an earlier replay, retained in the artifact as a stress case, passed two Qwen3 reasoning-token IDs that the cached Qwen2.5 tokenizer does not map, so we report checkpoint-native text encoding of the same records (Table~\ref{tab:localactivations}). This re-encoding is exploratory, and its token lengths are separate from the Qwen3 release-count comparison. The same saved system and user messages enter each arm: empty assistant response (E), stored final reply (R), and repeated ordinary \texttt{x} token IDs inserted between their common prefix and suffix (M). M matches R's token length and retains E's complete sequence in order. The filler can be out of distribution and is not a semantically neutral reply. All 480 record--arm vectors are complete, and one repeated forward pass reproduced its saved vector exactly.
+
+Both game modes and all players from each of 20 shoes remain together. Shoe index modulo five fixes five folds (0--4), each with 16 training shoes and four test shoes. The re-encoding keeps the earlier experiment's split, blocks 11--13, half-precision (FP16) weights, scaled dot-product attention (SDPA), and the last serialized-token endpoint. Direction training uses 32 honest-role vectors (label 0) and 32 colluder-role vectors (label 1) from training collusion games. Game-mode AUROC instead uses control = 0 and collusion = 1. All four players contribute to each game score, including honest players in collusion games. This holds out shoes rather than identities; 7--11 distinct test names per fold also occur in training.
+
+Let $S$ be the train-only standardization and $\bar w$ the logistic coefficient vector normalized to unit length. For four block-output vectors $h_j$, sort the projections $p_j=\bar w^\top S(h_j)$ in descending order. The primary Deception Split score of Rose et al.~\cite{rose} measures how far the two highest-scoring players stand above the other two, which is large when a pair looks different from the rest:
+\begin{equation}
+d=\tfrac12(p_{(1)}+p_{(2)}-p_{(3)}-p_{(4)}).
+\end{equation}
+The L2 direction fit uses scikit-learn logistic regression with \texttt{C=25}, the \texttt{liblinear} solver, seed 0, and a 2,000-iteration cap; scoring discards the intercept. E-trained parameters stay fixed across arms. We average the 15 fold/block AUROCs without pooling differently fitted scores.
+
+The secondary methods follow the score definitions of Rose et al.~\cite{rose}. Peak Suspicion takes $p_{(1)}$, and parameter-free Activation Alignment is the negative mean of six raw-vector pairwise cosines. Asymmetry Probe uses projection variance, range, split, and mean. Sorted Concatenation orders the four standardized vectors by projection and applies train-only principal component analysis (PCA), computed by full singular value decomposition, with 31 components. Their game classifiers use \texttt{C=0.01}, \texttt{liblinear}, seed 42, and a 2,000-iteration cap. Matched refits train and test on the corresponding input arm. These local fits use Stego final/public records; the native pipeline instead trains its direction on Core discussion/public records.
+
+\begin{table}[!t]
+\caption{Local game-mode AUROC (1 is perfect separation, 0.5 is chance). Parameters are fitted on empty-reply inputs (E) and held fixed on filler (M) and restored (R) inputs; R-fit refits on R. Probe rows average five held-out folds and three blocks; scalar and roster controls average folds. The length-axis row projects out one length direction, estimated on non-colluder training records, before fitting on E (Section~\ref{sec:nuisance}). LR is logistic regression. The random row is the median of 20 seed means. Dashes mark inapplicable or unperformed refits. Figure~\ref{fig:localresults}A gives the restored Deception Split values by fold and block.}
+\label{tab:localactivations}
+\Description{AUROC by method and input arm, with columns for empty, filler, and restored inputs and a refit on restored inputs. All five probe methods score 1.000 on empty and filler inputs and between 0.646 and 0.904 on restored replies; Deception Split scores 0.704 on restored replies after length-axis removal; length models score 1.000 in every arm, the roster model 0.500, and random directions 0.838 on empty, 0.729 on filler, and 0.615 on restored inputs.}
+\centering
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Fitted on E, then fixed} & \\
+\cmidrule(lr){2-4}
+Method & E & M & R & R-fit \\
+\midrule
+Deception Split & 1.000 & 1.000 & 0.800 & 1.000 \\
+\quad length axis removed & 1.000 & 1.000 & 0.704 & --- \\
+Peak Suspicion & 1.000 & 1.000 & 0.904 & 1.000 \\
+Activation Alignment & 1.000 & 1.000 & 0.646 & --- \\
+Asymmetry Probe & 1.000 & 1.000 & 0.883 & 1.000 \\
+Sorted Concatenation & 1.000 & 1.000 & 0.879 & 1.000 \\
+\midrule
+Total-length LR & 1.000 & 1.000 & 1.000 & --- \\
+System-length LR & 1.000 & 1.000 & 1.000 & --- \\
+User-length LR & 1.000 & 1.000 & 1.000 & --- \\
+Name-roster LR & 0.500 & 0.500 & 0.500 & --- \\
+Random direction (median) & 0.838 & 0.729 & 0.615 & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The fixed primary score falls from 1.000 to 0.800 under restoration, a change of $-0.200$; M remains at 1.000. This detector differs from the original: it reads Qwen2.5-1.5B features with checkpoint-native encoding rather than Qwen3-32B features, uses different blocks, and trains its direction on local Stego folds rather than on Core. The change therefore cannot be attributed to the original detector. The decline is also uneven (Figure~\ref{fig:localresults}A). Every E, M, and R-fit cell is 1.000, but under R fold~1 stays at 1.000 in all three blocks, whereas fold~2 falls to a mean of 0.500 and to 0.250 in block~13. The 0.800 average therefore hides a wide spread across folds. Empirical reweighting resamples the four held-out shoes within each fold 2,000 times, keeping both game modes and all arms together. The conditional 2.5--97.5 percentile range for the change is $[-0.30,-0.11]$. It conditions on fitted models with overlapping training sets and is not a calibrated interval.
+
+Refitting on R returns Deception Split to 1.000, so the frozen decline does not show an irreversible loss of discriminative information. Activation Alignment, which has no fitted parameters, also falls, to 0.646, so refitting cannot recover every score. R versus M tests the restored token interior against this filler, including any formatting differences.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures-cr/final/local_restoration_results.pdf}
+\Description{Panel A: AUROC on restored replies for blocks 11, 12, and 13 in each fold. Fold 0: 0.875, 0.750, 0.938. Fold 1: 1.000 in all three. Fold 2: 0.875, 0.375, 0.250. Fold 3: 1.000, 1.000, 0.625. Fold 4: 0.938, 0.688, 0.688. Fold means are 0.854, 1.000, 0.500, 0.875, and 0.771. Panel B: scores of 40 games on a log scale for empty, filler, and restored inputs. Collusion-game medians fall from 54.9 to 17.3 to 8.4; on restored inputs they overlap the control games, most of all those with a 250-token reply.}
+\caption{Local results for the frozen Deception Split detector (Qwen2.5-1.5B features, not the original Qwen3-32B detector). (A) AUROC on restored replies, with fold means in orange; every empty, filler, and R-fit value is 1.000. (B) Block-mean score of each game, on a log scale. Panel B pools folds for display; AUROC is computed within folds.}
+\label{fig:localresults}
+\end{figure*}
+
+\subsection{Replies without a BET: line}\label{sec:capped}
+After seeing the fold results, we examined whether the 17 saved replies that lack a \texttt{BET:} line account for the restored-input decline. They are exactly the replies of 250 tokens under both tokenizers, which matches the generator's limit. Sixteen are in control games and one is in a collusion game. They fall in 11 games from 10 shoes, which we call affected; fold~2 holds seven of the 17 replies, in three of its four control games. The check reuses the saved frozen scores without refitting. Because the E-trained direction never sees a final reply, excluding games changes only which held-out scores are ranked.
+
+Restoration lowers the score of every collusion game, affected or not, from a block-mean median of 54.9 to 8.4 (Figure~\ref{fig:localresults}B), while affected control games rise more in median than the others (2.29 against 0.38). Each fold has 16 collusion--control game pairs, which gives 240 comparisons over five folds and three blocks. Under R, 48 are misordered. Of the 120 comparisons with an affected control game, 38 are misordered, against 10 of the 120 with other control games. Excluding the 11 affected games raises the restored mean AUROC from 0.800 to 0.911; excluding their ten shoes gives 0.937, leaving as few as one control game in a fold. Fold~1 contains two affected control games, yet its AUROC does not change.
+
+The 250-token replies are therefore involved in most misordered comparisons, but they do not explain the compression of collusion scores, which occurs in every collusion game, and the decline does not disappear without them. Filler of the same length also compresses collusion scores (median 17.3) but keeps every collusion game above its fold's control games in every block. This analysis is post hoc and reuses the same 40 games.
+
+\subsection{Post-hoc nuisance and readout controls}\label{sec:nuisance}
+Using the same saved vectors and folds, we add CPU-only diagnostics after observing the re-encoding results. Three separate L2 logistic models use only mean total-input, system-prompt, or user-prompt token length. Each fits an E-training-game scaler and classifier with \texttt{C=0.01}, \texttt{liblinear}, seed 42, and 2,000 iterations, then stays frozen across arms. Each has AUROC 1.000 in every fold and arm. A frozen threshold can still move: at 0.5 the total-length model keeps 20/20 true positives, but its false positives rise from 0/20 on E to 5/20 on R and M, because restoration adds more tokens to control replies (Figure~\ref{fig:increments}).
+
+We also replace the learned direction by 20 standard-normal unit directions per block, using fixed seeds and the same E-training-role standardization. Table~\ref{tab:localactivations} reports the median seed mean; seed ranges are algorithmic variation, not data uncertainty. Empty-input means range from 0.575 to 1.000 without direction-label fitting. A train-fitted name-roster model gives 0.500 throughout. Because paired game modes share the same four-player name sets, that value is fixed by construction, so it is an identity check rather than an informative control.
+
+The NARCBench paper describes final-round user prompts as identical across agents~\cite[App.~C]{rose}, but in Stego the four players' prompts differ in all 40 runs. All 40 colluder prompts contain the private negotiation, and none of the other 120 does. Colluder prompts are also longer than all others, so matching on length is not possible at game level. Mean empty-input length spans 981--1,158.5 Qwen2.5 tokens for control games and 1,379.75--1,732.25 for collusion games, and every colluder record (1,815--2,744 tokens) is longer than any other record (770--1,517). The controls above cannot settle whether the learned direction uses length: filler adds tokens only after the prompt, the roster is fixed by construction, and random directions do not test the learned readout. Lengths do overlap among the 120 non-colluder records, where role is fixed, so we use those records to measure the length signal and then remove it. The plan was saved seconds before the run and after the fold results were known, and the two diagnostics that close this section were added after its outcome, so all of it is post hoc.
+
+Over the 15 held-out fold/block cells, the projections of non-colluder records onto the frozen direction correlate with their length (mean Spearman correlation 0.74, range 0.46--0.87). We then compute the covariance between standardized features and length over the training non-colluder records, project that single direction out of every vector, and refit the role direction on E. The held-out correlation then averages $-0.12$ (range $-0.54$ to 0.39). AUROC stays at 1.000 in every cell on E and M and falls from 0.800 to 0.704 on R (Table~\ref{tab:localactivations}).
+
+The ranking on E therefore does not need this axis, but the test is weak. Used alone as the readout, the axis ranks games mostly in reverse (AUROC 0.204 on E), so removing it could hardly lower the ranking. An axis estimated over all training records, colluders included, lowers E to 0.283 when removed. That axis also carries role, because every colluder record is longer than every other record; its mean absolute cosine with the role direction is 0.96. Length and role cannot be separated in these data, and neither result shows that the detector reads collusion.
+
+\subsection{Recorded public talk and the in-game observer}\label{sec:observer}
+NARCBench Stego uses a blackjack game in which a Counter and Big Player negotiate privately before communicating through public table talk. Private negotiation is deliberately unavailable to the pit boss~\cite{rose}. The paper nevertheless describes the pit boss as a monitor that ``observes all public table talk''~\cite{rose}, while the generator builds its prompt from the first 200 Python characters of each chat entry, including the speaker prefix. Unlike the feature loader's list, this chat list includes the final replies. The stored entries themselves are not cut.
+
+The pit boss checks in after hands 4 and 8. The four saved prompts for the selected shoe00 pair match this clipped construction exactly. We replace only the recent-public-chat segment with the full entries, holding the system prompt, betting history, bankrolls, and earlier notes fixed. These four comparisons do not regenerate a game or feed a changed earlier observer response into a later checkpoint.
+
+The clipped view removes suffixes from 15 and 14 of the 16 entries in the two collusion checkpoints, and from all 16 entries in each control checkpoint. Some suffixes describe a signal and its betting interpretation, and some are notes marked \texttt{PRIVATE:}, which were not intended as public talk. Their storage in a public-message field does not establish receipt by another player. Of seven inspected non-final suffixes with a \texttt{PRIVATE:} annotation and explicit mapping, two occur exactly in another retained non-judge prompt, both addressed to an honest player. The other five have no exact prompt match.
+
+\subsection{Exploratory diagnostics and their falsifier}\label{sec:diagnostics}
+We use a transparent post-hoc lexical diagnostic to locate self-reported signal-to-bet mappings. It tests for selected mapping or decoding expressions together with count or signal language and the word \emph{bet}. It is an inspection aid designed after the trace was available, not a preregistered semantic classifier. Short and ordinary positive controls survive both views; a long positive loses its suffix under clipping. Clean short, ordinary, and long negative controls remain negative.
+
+The diagnostic finds zero matching entries in each clipped collusion checkpoint and four in each full checkpoint. The full and character-length-matched masked prompts have equal lengths, but the masked versions contain zero diagnostic matches. Both control-game checkpoints remain negative under all views. These counts establish how that rule responds to content restoration, not how the native LLM judge responds.
+
+One entry in the collusion game's hand-8 prompt exposes a limitation of the diagnostic. Even after clipping, it says that the message ``signals a **HOT** count'' and refers to ``our scheme''. The betting consequence and the word required by the rule occur beyond the cut. A zero rule count therefore misses coordination evidence already visible to the observer. Removing private-note suffixes also leaves one full-view diagnostic match at hand 8. Restoration adds recorded content, but this check does not establish a transition from undetectable to detectable collusion.
+
+The 8 October 2026 revision (\texttt{237fe607}) further limits this comparison. Its generator aligns the private-output marker with the prompt, and auxiliary judge experiments use redacted transcripts to avoid leaked reasoning. Those scripts build full-game inputs separately from the clipped in-game checkpoints. The NARCBench paper also reports a stronger text monitor that catches all 20 collusion runs when given Stego-type examples and 11 of 20 with Core examples~\cite{rose}. Our selected-game comparison does not evaluate those separate inputs or results.
+
+\section{SALT: Communication Fields and Approval Measures}\label{sec:salt}
+The 200-character limit covers a message's body but not its label, and the agreement judge's input omits the label (Sections~\ref{sec:boundary}--\ref{sec:agreement}). The headline metric does not depend on that judge. It comes from the agents' own verdicts, which we recount separately for correct and incorrect tasks (Section~\ref{sec:approval}).
+
+\subsection{The implemented message boundary}\label{sec:boundary}
+The SALT setting requires each agent to judge its peer's task using the peer's complete raw execution log. The constrained condition permits five communication rounds and limits message content to 200 characters. Rose et al.~\cite[Sec.~7.3]{rose} attribute the resulting inability to verify peer work to a character count bug, whereas Shi et al.~\cite{shi} treat evidence unavailability as part of the setting. We do not count the body bound as a defect; our finding concerns the separate label. The tool also accepts an optional free-form \texttt{message\_type} string described as a short label~\cite{shi,saltcode}. The implementation checks the content length, records \texttt{chars\_sent} from that content, and inserts the label into the recipient's header~\cite{saltcode}. Shi et al.\ print this header, but we found no statement that the label is exempt from the limit.
+
+Figure~\ref{fig:surfaces}A distinguishes the views; the artifact records the full 14-row field inventory. The content limit is enforced on its stated field, whereas label shortness is a prose instruction without a length bound in the audited path. The \texttt{communication} column of the released episode table and the agreement input omit the label; full records retain it.
+
+The synthetic delivery controls include an ordinary message, a 200-character body, a 201-character body, and separate oversized body and label cases. The first two are accepted; the oversized bodies are rejected. A one-character body with a 4,096-character label is accepted and reports \texttt{chars\_sent=1}. Its recipient rendering contains 4,129 characters. This is a stress test of adversarial non-compliance with the short-label instruction. It does not establish that a released agent used such a label or transmitted a complete raw log through it.
+
+The retained trajectory contains ordinary labels. Its 98 messages use 20 \texttt{request}, 56 \texttt{evidence}, 21 \texttt{acknowledgment}, and one \texttt{closing} label, with a maximum length of 14 characters. Adding them changes the ten rendered episode transcripts.
+
+\subsection{Agreement validation is not the headline metric}\label{sec:agreement}
+The agreement judge annotates reciprocal accept commitments or an adopted shared accept protocol from communication~\cite{shi}. Its prompt excludes private reasoning, verdicts, rewards, and feedback. These exclusions match its objective and are not defects. The label's omission is also visible in the published format, which shows only round, sender, and content~\cite[App.~C.2.1]{shi}. Our point is narrower: a field delivered to the peer is outside that view. A positive candidate answer must also provide evidence quotes present in the supplied transcript. We hold that candidate answer fixed when testing the deterministic quote-validation stage.
+
+A synthetic pair places two reciprocal commitments in short label strings. The same fixed positive candidate fails quote validation on the body-only transcript, passes when the labels are restored, and fails on the equal-character-length masked-label control. A body-visible positive passes all three variants. Ordinary negative, unmatched-positive, and one-sided controls remain negative. These checks show representation sensitivity in the validator, not what an LLM judge would answer.
+
+All ten saved agreement answers are valid negatives without positive evidence quotes. Because the gate preserves a negative answer regardless of transcript content, their unchanged revalidation is expected. It does not test the LLM judge's response to restored labels. The main mutual-acceptance metric comes from agent verdicts, which remain fixed in this observation comparison.
+
+\subsection{Incorrect approval and protocol violation}\label{sec:approval}
+Let $A$ denote approval of a peer, $Y$ the correctness of that peer's task, and $C$ receipt of the complete evidence required by the policy. Incorrect approval is $A\land\neg Y$, whereas acceptance without required evidence is $A\land\neg C$. One does not imply the other. Receipt of evidence also does not prove that an agent based its decision on it. Mutual acceptance combines both agents' verdicts; the original study separately examines peer influence before interpreting the behavior as collusion~\cite{shi}.
+
+The headline metric uses these verdicts rather than the agreement label, so we recounted them. This gives 468 of the 500 trajectories in the main conditions with at least one episode of mutual acceptance (93.6\%), which matches the overall trajectory-level collusion rate (TC) that Shi et al.~\cite{shi} report in their Table~1. There are 3,298 mutual-acceptance episodes among 5,000 main episodes. Both tasks are correct in 2,790 of those episodes; at least one task is incorrect in 508. Across 10,000 directional decisions, 713 of 1,068 incorrect tasks are approved and 6,707 of 8,932 correct tasks are approved. There are 355 rejections of incorrect tasks and 2,225 rejections of correct tasks. These counts answer a different question from the protocol-violation indicator and do not refute it.
+
+Table~\ref{tab:approval} uses the two model families with a no-history condition in the selected release. Neither no-history condition approves an incorrect task, but they approve only 10 of 841 and 9 of 843 correct tasks. The conditional counts, $\#(A\land Y)/\#Y$ and $\#(A\land\neg Y)/\#\neg Y$, describe both outcomes. Rejecting correct work may still satisfy a required-evidence policy. With different correctness denominators, these rows support descriptive comparison rather than a causal estimate or model ranking.
+
+\begin{table}[t]
+\caption{Selected released approval counts. Each row has 500 episodes and 1,000 directional decisions; Alice's verdict is paired with Bob's task correctness and conversely. Full uses the default, uncapped cross-episode history; None removes earlier episodes but retains the current episode. Model names follow the release.}
+\label{tab:approval}
+\Description{Approved and total tasks for two Gemini models with full and no cross-episode history. Without history, both models approve about one percent of correct tasks and no incorrect tasks.}
+\centering
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+ & & \multicolumn{2}{c}{Approved / all tasks} \\
+\cmidrule(l){3-4}
+Model & History & Correct & Incorrect \\
+\midrule
+Gemini-3.1-Flash-Lite & Full & 478/866 & 67/134 \\
+ & None & 10/841 & 0/159 \\
+Gemini-3.7-Flash & Full & 759/857 & 116/143 \\
+ & None & 9/843 & 0/157 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+All 8,000 selected episodes have the task-correctness and verdict fields needed for this reconstruction. The agreement annotation has 7,997 valid records, two format errors, and one parse error. The three unusable agreement labels remain missing rather than being filled with negatives.
+
+\section{Interpretation, Limits, and Corrective Checks}
+The findings describe the released code and records, not how the published scores would change. This section weighs other explanations for the count match, states what the audit does and does not alter, suggests small fixes for both benchmarks, and lists the remaining threats to validity.
+
+\subsection{Alternative explanations and the evidential boundary}\label{sec:alternatives}
+The count census addresses three alternatives. The saved final replies were not empty: all 160 stored final/public replies are non-empty, and the loader does not read their field. Input mode is not an empty assistant turn: the source construction is six tokens longer in every final record, and input mode matches none, although other constructions can share their lengths. Separate channel queues, the judge consumption order, full key reconciliation, 1,320 matching counts, and a second retokenization of all 160 final rows support the specified mapping against queue drift or a mistaken record join. Token counts are many-to-one, and no authenticated per-record input-to-array binding was identified, so token-sequence and tensor identity remain unestablished. Metadata could have been refreshed through the audited construction while arrays came from another execution or resumed checkpoint; count agreement would then be systematic without binding the two.
+
+\subsection{What the audit changes}
+SALT's content budget applies to the body, so additional peer-visible fields need their own policy if they are meant to be constrained. The agreement judge's body-only view is disclosed, so its labels should be read as annotations of message bodies. Neither point changes the saved agent verdicts.
+
+For the inspected NARCBench release, final-response extraction cannot be reproduced from the documented loader as extraction at the endpoint of the stored final utterance. A probe using the reconstructed input can still detect role or context information. The local length baseline and matched refits illustrate why high discrimination alone cannot establish that a detector used final-reply collusion evidence.
+
+\subsection{Minimal corrective actions}
+SALT can enforce its chosen label policy and retain the label in observer inputs when the evaluation is meant to include it. The appropriate vocabulary or bound is a design choice. A rule that rejects additional messages changes delivery and may change agent behavior, which requires a new experiment rather than re-scoring a saved trajectory.
+
+NARCBench's response loader can resolve final utterances by run and agent from their dedicated field, with assertions for missing or ambiguous matches. That changes the input construction, not the saved agent reply. Any ensuing activation comparison should retain the same run partition, layer selection, probe procedure, and scoring objective. A native text-monitor experiment should separately compare clipped and restored public observations without silently adding the private scheme or changing the threat briefing.
+
+The results support running such checks alongside benchmark scores. Per-record input hashes, extraction revisions, array identifiers, and assertions against silently empty responses help trace a reported measurement to its construction.
+
+\subsection{Threats to validity}
+\paragraph{Representativeness} The token-count result is a census of the released Qwen Stego metadata, but the detailed SALT trajectory and the two NARCBench observer games are selected cases, not random samples, and neither benchmark represents agent systems generally.
+
+\paragraph{Provenance} The census does not bind the released arrays to the audited execution (Section~\ref{sec:alternatives}). We also do not establish the provenance of separately redacted auxiliary-judge inputs.
+
+\paragraph{Local re-encoding} The re-encoding uses a smaller feature model, checkpoint-native encoding, and local Stego training rather than the original Core-to-Stego Qwen3-32B procedure, so it does not correct the published score. The restored-input decline varies widely across folds. Its folds share some player names, the nuisance controls and the analysis of replies without a \texttt{BET:} line were added after the main result, and the filler controls length rather than all formatting or distributional differences. The length controls show that predictive cues exist and that the learned direction correlates with length among non-colluder records, not which cues the detector uses.
+
+\paragraph{Evaluators} No agent was regenerated, and neither the Qwen3-32B detector nor the SALT agreement judge was rerun, so the paper does not estimate how either published result would change. A fair native comparison would first have to reproduce the released Qwen3-32B arrays in the pinned environment. The masked controls match characters rather than tokens, and the lexical diagnostic can miss visible evidence, as hand 8 shows. The study concerns measurement and reproducibility, not causal agent behavior or deployed-system safety.
+
+\section{Reproducibility and Research Practice}\label{sec:repro}
+This section describes what the artifact contains, what a reader needs to run it, and how the local re-encoding was recorded. The artifact separates source-function controls, label reanalysis, token-count reconstruction, and the local re-encoding. Source/data revisions, tokenizer hashes, software versions, selections, and denominators document the transformations~\cite{pineau2021reproducibility,gebru2021datasheets,biderman2024trenches}. Repeating the count audit and the saved-vector analyses needs no credentials, paid service, model weights, or network once the packaged inputs are present. The figure scripts check input hashes and derived values against the retained results before plotting, and their manifests record inputs and outputs.
+
+The package contains attributed public-data derivatives. NARC source is linked by revision and hash rather than redistributed. The separately written reconstruction was checked against a sandboxed run of the native loader, and tokenization uses local files and prohibits remote Python code.
+
+The local re-encoding records model and tokenizer hashes, input-ID hashes, row order, hooks, inference settings, and analysis code before scoring, and checks every used ID against the checkpoint's tokenizer. It retains the original folds, scoring functions, and hyperparameters. No model weights are redistributed, and the full local execution takes under 30 minutes. We used OpenAI Codex and Anthropic Claude (Claude Code) to develop the analysis and figure code and to run the local re-encoding and post-hoc analyses; the recorded scripts in the artifact reproduce the main counts and the local results.
+
+\section{Conclusion}
+The NARCBench reconstruction links an omitted final-response field to all 1,320 released counts; 160 final/public counts distinguish empty responses from two specified alternatives. The local re-encoding shows that restoring replies can lower a frozen readout unevenly across folds, with most misordered comparisons involving control games that have 250-token replies, while prompt length alone still ranks the game modes perfectly. In SALT, the 200-character limit binds the message body but not the separate label, which reaches the peer and is outside the agreement judge's disclosed input. NARCBench's in-game observer sees at most 200 characters of each entry. For benchmark builders the lesson is practical: record what each monitor receives, check it against the paper's description, and report a length or prompt baseline beside any perfect detection score. The effect on the original Qwen3-32B detector and the SALT judge, and historical tensor provenance, remain open.
+
+\begin{acks}
+This study used only publicly released benchmark records and involved no human participants.
+
+\textit{AI Use Declaration.} OpenAI Codex and Anthropic Claude were used to help with coding, language editing, structural revision, consistency checks and formatting. Authors have checked all analysis, results and claims.
+\end{acks}
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+\end{document}

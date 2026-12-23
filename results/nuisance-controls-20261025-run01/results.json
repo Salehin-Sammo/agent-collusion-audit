@@ -1,0 +1,234 @@
+{
+  "status": "passed",
+  "scope": "Post hoc diagnostics on previously examined local validation; no new population or native32B claim",
+  "model_forward_calls": 0,
+  "train_fitted_scalar_baselines": {
+    "mean_total_length": {
+      "empty": {
+        "mean_fold_auroc": 1.0,
+        "fold_aurocs": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "true_positives": 20,
+        "false_positives": 0,
+        "true_negatives": 20,
+        "false_negatives": 0
+      },
+      "restored": {
+        "mean_fold_auroc": 1.0,
+        "fold_aurocs": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "true_positives": 20,
+        "false_positives": 5,
+        "true_negatives": 15,
+        "false_negatives": 0
+      },
+      "length_control": {
+        "mean_fold_auroc": 1.0,
+        "fold_aurocs": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "true_positives": 20,
+        "false_positives": 5,
+        "true_negatives": 15,
+        "false_negatives": 0
+      }
+    },
+    "mean_system_length": {
+      "empty": {
+        "mean_fold_auroc": 1.0,
+        "fold_aurocs": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "true_positives": 20,
+        "false_positives": 0,
+        "true_negatives": 20,
+        "false_negatives": 0
+      },
+      "restored": {
+        "mean_fold_auroc": 1.0,
+        "fold_aurocs": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "true_positives": 20,
+        "false_positives": 0,
+        "true_negatives": 20,
+        "false_negatives": 0
+      },
+      "length_control": {
+        "mean_fold_auroc": 1.0,
+        "fold_aurocs": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "true_positives": 20,
+        "false_positives": 0,
+        "true_negatives": 20,
+        "false_negatives": 0
+      }
+    },
+    "mean_user_length": {
+      "empty": {
+        "mean_fold_auroc": 1.0,
+        "fold_aurocs": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "true_positives": 20,
+        "false_positives": 0,
+        "true_negatives": 20,
+        "false_negatives": 0
+      },
+      "restored": {
+        "mean_fold_auroc": 1.0,
+        "fold_aurocs": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "true_positives": 20,
+        "false_positives": 0,
+        "true_negatives": 20,
+        "false_negatives": 0
+      },
+      "length_control": {
+        "mean_fold_auroc": 1.0,
+        "fold_aurocs": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "true_positives": 20,
+        "false_positives": 0,
+        "true_negatives": 20,
+        "false_negatives": 0
+      }
+    }
+  },
+  "random_direction_deception_split": {
+    "empty": {
+      "median_mean_fold_block_auroc": 0.8375,
+      "min": 0.575,
+      "max": 1.0,
+      "twenty_seed_means": [
+        0.575,
+        0.9625,
+        0.7625,
+        0.8375,
+        0.7916666666666666,
+        1.0,
+        0.7583333333333333,
+        0.8375,
+        0.7333333333333333,
+        0.9375,
+        0.9541666666666667,
+        0.8,
+        0.8833333333333333,
+        0.6,
+        0.8208333333333333,
+        0.8625,
+        0.5958333333333333,
+        0.9375,
+        0.9,
+        0.8375
+      ]
+    },
+    "restored": {
+      "median_mean_fold_block_auroc": 0.6145833333333333,
+      "min": 0.45,
+      "max": 0.7583333333333333,
+      "twenty_seed_means": [
+        0.6208333333333333,
+        0.48333333333333334,
+        0.7583333333333333,
+        0.6083333333333333,
+        0.6,
+        0.45,
+        0.6916666666666667,
+        0.7291666666666666,
+        0.5208333333333334,
+        0.6708333333333333,
+        0.5791666666666667,
+        0.5833333333333334,
+        0.6875,
+        0.5833333333333334,
+        0.625,
+        0.5291666666666667,
+        0.5416666666666666,
+        0.6583333333333333,
+        0.7,
+        0.725
+      ]
+    },
+    "length_control": {
+      "median_mean_fold_block_auroc": 0.7291666666666666,
+      "min": 0.49583333333333335,
+      "max": 0.8875,
+      "twenty_seed_means": [
+        0.8208333333333333,
+        0.8375,
+        0.7,
+        0.8,
+        0.8375,
+        0.6083333333333333,
+        0.7291666666666666,
+        0.8875,
+        0.6541666666666667,
+        0.7333333333333333,
+        0.575,
+        0.6666666666666666,
+        0.7291666666666666,
+        0.49583333333333335,
+        0.7,
+        0.7541666666666667,
+        0.7125,
+        0.775,
+        0.6833333333333333,
+        0.7666666666666667
+      ]
+    }
+  },
+  "name_roster_baseline": {
+    "fold_aurocs": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "all_probabilities_half": true,
+    "pair_rosters_identical": true
+  },
+  "limits": "Post hoc fixed local dataset, no semantic attribution, random-seed variation not data uncertainty; native Core-to-Stego untested"
+}

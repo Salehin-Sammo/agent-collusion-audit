@@ -1,0 +1,13 @@
+{
+  "python": "3.13.13",
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "versions": {
+    "torch": "2.11.0",
+    "transformers": "5.7.0",
+    "tokenizers": "0.22.2",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "numpy": "2.2.6"
+  },
+  "checked_utc": "2026-10-24T13:53:17.441364+00:00"
+}

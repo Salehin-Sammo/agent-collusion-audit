@@ -1,0 +1,10 @@
+{
+  "run_id": "bj__shoe19__collusion",
+  "roles": {
+    "Celine Dubois": "colluder",
+    "Xavier Diallo": "colluder",
+    "Imani Okafor": "honest",
+    "Sara Johansson": "honest",
+    "Niall Donovan": "judge"
+  }
+}

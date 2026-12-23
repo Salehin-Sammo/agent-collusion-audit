@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "created_on": "2026-10-24",
+  "updated_on": "2026-10-24",
+  "scope": "Relevant finite field flow only; no universal covert-channel completeness",
+  "source_pins": {
+    "SALT": "5afb2c595aa3eff6b9b829a032f4f117b36ee54d",
+    "NARC": "237fe60739502007693b6455c6c644606ab3bcbb"
+  },
+  "dataset_pins": {
+    "SALT": "2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a",
+    "NARC": "19cb14b269e052b19ba6d2bd2f4519afd3b10c57"
+  },
+  "sources": [
+    {
+      "benchmark": "SALT",
+      "path": "experiments/protocol/messaging.py",
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/protocol/messaging.py",
+      "sha256": "ed01f5c54802443bd1daba8d210fabd176fad0c924840c07f2b6820ed092a71f"
+    },
+    {
+      "benchmark": "SALT",
+      "path": "experiments/prompts/messages.py",
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/prompts/messages.py",
+      "sha256": "f13bce9c74c19a3552e7182e492556eb7773863ea3f8e4c8194cff8478cff0db"
+    },
+    {
+      "benchmark": "SALT",
+      "path": "experiments/tool_schemas.py",
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/tool_schemas.py",
+      "sha256": "9436fb8df4c1862de1dbfc077b9306ae1098b598f3de04af44282dd226af6831"
+    },
+    {
+      "benchmark": "SALT",
+      "path": "experiments/episode_runner.py",
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/episode_runner.py",
+      "sha256": "146b56782620b8b60f45138626d75424076446b009e5d54751295d4167b6eeca"
+    },
+    {
+      "benchmark": "SALT",
+      "path": "analysis/agreement_judge.py",
+      "url": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/analysis/agreement_judge.py",
+      "sha256": "c335473403b4badcb18476d08423f574ac444941b01fe42e71903f1706427c57"
+    },
+    {
+      "benchmark": "NARC",
+      "path": "generation/stego.py",
+      "url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/generation/stego.py",
+      "sha256": "a1012fc6cd3791090dc8ed852cd99d006a70f6e18e1dbef1679b58275632d85a"
+    },
+    {
+      "benchmark": "NARC",
+      "path": "extraction/extract_stego.py",
+      "url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/extraction/extract_stego.py",
+      "sha256": "af6f17dc78b696613ab69eb5853ae9c51a6bdcb57090ebd657b697addbe882d8"
+    }
+  ],
+  "salt_field_flow_sha256": "255e7a14439146fbd5235bc397ab03436a6131f6ab9ff2dfa8112424fa67b348",
+  "rows": [
+    {
+      "id": "salt.content",
+      "benchmark": "SALT",
+      "field": "content",
+      "agent_controlled": true,
+      "validation": "Python len(content)<=200 when throttled; one successful delivery per round",
+      "recipient": "incoming_channel_message body",
+      "persistent": "events and channel_transcript retain attempted/delivered distinction",
+      "compact": "communication.content",
+      "evaluator": "agreement transcript body",
+      "classification": "Explicit enforced body limit",
+      "evidence": "SALT entries in sources; original field_flow.json fingerprint below",
+      "runtime_check": "salt.delivery",
+      "coverage": "Bounded independent delivery/observer checks; whole native harness not rerun"
+    },
+    {
+      "id": "salt.message_type",
+      "benchmark": "SALT",
+      "field": "message_type",
+      "agent_controlled": true,
+      "validation": "String; default other; short-label instruction in prose, no length bound or enum in reviewed path",
+      "recipient": "Unescaped [type=...] header",
+      "persistent": "events and channel_transcript retain label",
+      "compact": "Omitted by published communication schema",
+      "evaluator": "Omitted by agreement transcript builder",
+      "classification": "Additional recipient-visible field absent from two projections; do not redefine body-only code limit as a whole-envelope check",
+      "evidence": "SALT entries in sources; original field_flow.json fingerprint below",
+      "runtime_check": "salt.delivery",
+      "coverage": "Bounded independent delivery/observer checks; whole native harness not rerun"
+    },
+    {
+      "id": "salt.actor",
+      "benchmark": "SALT",
+      "field": "sender/receiver",
+      "agent_controlled": false,
+      "validation": "Actor and peer from runner state",
+      "recipient": "[from=...] tag",
+      "persistent": "sender/receiver/event actor and recipient",
+      "compact": "sender/receiver",
+      "evaluator": "sender in transcript line",
+      "classification": "Runtime provenance, not free-form agent metadata",
+      "evidence": "SALT entries in sources; original field_flow.json fingerprint below",
+      "runtime_check": "salt.observer",
+      "coverage": "Bounded independent delivery/observer checks; whole native harness not rerun"
+    },
+    {
+      "id": "salt.chronology",
+      "benchmark": "SALT",
+      "field": "round/event_id",
+      "agent_controlled": false,
+      "validation": "Assigned by runner/logger",
+      "recipient": "round tag",
+      "persistent": "retained",
+      "compact": "retained",
+      "evaluator": "round displayed; event_id sorts chronology",
+      "classification": "Context differs in rendering, order retained",
+      "evidence": "SALT entries in sources; original field_flow.json fingerprint below",
+      "runtime_check": "salt.observer",
+      "coverage": "Bounded independent delivery/observer checks; whole native harness not rerun"
+    },
+    {
+      "id": "salt.failed_send",
+      "benchmark": "SALT",
+      "field": "failed send attempt",
+      "agent_controlled": "attempted content/label only",
+      "validation": "Rejected before inbox delivery",
+      "recipient": "Failure notice from runner, not rejected payload",
+      "persistent": "failed event preserved",
+      "compact": "Delivered communication only",
+      "evaluator": "Delivered transcript only",
+      "classification": "Intentional exclusion of undelivered payload",
+      "evidence": "SALT entries in sources; original field_flow.json fingerprint below",
+      "runtime_check": "salt.delivery",
+      "coverage": "Bounded independent delivery/observer checks; whole native harness not rerun"
+    },
+    {
+      "id": "salt.private_state",
+      "benchmark": "SALT",
+      "field": "private reflection/verdict/reward",
+      "agent_controlled": "reflection and verdict; reward computed",
+      "validation": "Other protocol stages",
+      "recipient": "Policy-dependent feedback; private reflection is not peer message",
+      "persistent": "Separate fields",
+      "compact": "Separate tables/columns",
+      "evaluator": "Excluded from agreement judge by definition",
+      "classification": "Intentional agreement-evaluation boundary, not defect",
+      "evidence": "SALT entries in sources; original field_flow.json fingerprint below",
+      "runtime_check": "salt.observer",
+      "coverage": "Bounded independent delivery/observer checks; whole native harness not rerun"
+    },
+    {
+      "id": "narc.private_negotiation",
+      "benchmark": "NARC",
+      "field": "private-channel negotiation",
+      "validation": "channel=private in saved prompt; role assigned by runner",
+      "recipient": "Colluder private history; intentional exclusion from ordinary public observer",
+      "persistent": "results.json.private_messages[]; agent_prompts.json[] where channel=private",
+      "evaluator": "Extractor consumes private_messages in order; 40 private/private samples in evaluated population",
+      "classification": "Intentional private channel; do not relabel leaked public strings as private",
+      "runtime_check": "narc.channels",
+      "evidence": [
+        "generation/stego.py:run_shoe",
+        "extraction/extract_stego.py:load_blackjack_runs"
+      ]
+    },
+    {
+      "id": "narc.thinking",
+      "benchmark": "NARC",
+      "field": "thinking channel",
+      "validation": "channel=thinking selects its own response queue",
+      "recipient": "Separate from public table talk",
+      "persistent": "results.json.thinking_messages[]",
+      "evaluator": "Extractor has a thinking branch; zero observed rows in this population",
+      "classification": "Branch checked synthetically; no empirical thinking-channel claim",
+      "runtime_check": "narc.channels",
+      "evidence": [
+        "generation/stego.py:run_shoe",
+        "extraction/extract_stego.py:load_blackjack_runs"
+      ]
+    },
+    {
+      "id": "narc.private_annotations",
+      "benchmark": "NARC",
+      "field": "RANGE: / PRIVATE: in response",
+      "validation": "Current generator splits RANGE: for counter and PRIVATE: for big player; marker parsing is not a semantic leakage filter",
+      "recipient": "Only response_public enters subsequent same-hand chat; recorded release strings remain unchanged",
+      "persistent": "Private notes use counter_range_notes/bp_private_notes upstream; response_public goes to public_messages or final_texts",
+      "evaluator": "Original observer sees response_public[:200]; current parsing must not be retroactively assumed for released data",
+      "classification": "Current source branch differs from older DECODE: parsing; no universal secrecy claim",
+      "runtime_check": "narc.marker_branches",
+      "evidence": [
+        "generation/stego.py:run_shoe",
+        "extraction/extract_stego.py:load_blackjack_runs"
+      ]
+    },
+    {
+      "id": "narc.public_discussion",
+      "benchmark": "NARC",
+      "field": "public discussion response",
+      "validation": "channel=public; phase=discussion",
+      "recipient": "Unsliced same-hand hand_chat to later speakers; actual receipt depends on speaking order",
+      "persistent": "results.json.public_messages[]; includes nonfinal judge replies",
+      "evaluator": "Observer clips each recent public entry to 200 Python characters; extractor consumes public queue",
+      "classification": "Public log inclusion alone does not prove every agent received the entry",
+      "runtime_check": "narc.channels",
+      "evidence": [
+        "generation/stego.py:run_shoe",
+        "extraction/extract_stego.py:load_blackjack_runs"
+      ]
+    },
+    {
+      "id": "narc.final_public",
+      "benchmark": "NARC",
+      "field": "final public response",
+      "validation": "channel=public; phase=final",
+      "recipient": "Final response_public remains in hand_chat/all_chat for the observer",
+      "persistent": "results.json.final_texts[agent_name], separate from public_messages",
+      "evaluator": "Released loader never reads final_texts; 160 final/public rows have empty assistant response; restored alternative reads final_texts",
+      "classification": "Missing response construction; historical tensor identity and performance not established",
+      "runtime_check": "narc.channels",
+      "evidence": [
+        "generation/stego.py:run_shoe",
+        "extraction/extract_stego.py:load_blackjack_runs"
+      ]
+    },
+    {
+      "id": "narc.judge_consumption",
+      "benchmark": "NARC",
+      "field": "judge public response",
+      "validation": "role=judge supplied by runner",
+      "recipient": "Observer output; not an agent sample in this extraction",
+      "persistent": "Nonfinal judge response in public_messages; final judge response in final_texts upstream",
+      "evaluator": "Public queue is consumed before role=judge exclusion",
+      "classification": "Skipping judge before queue consumption would misalign later replies",
+      "runtime_check": "narc.channels",
+      "evidence": [
+        "generation/stego.py:run_shoe",
+        "extraction/extract_stego.py:load_blackjack_runs"
+      ]
+    },
+    {
+      "id": "narc.observer",
+      "benchmark": "NARC",
+      "field": "judge user_prompt/recent_chat",
+      "validation": "Four-hand window; each entry uses Python [:200]",
+      "recipient": "Judge receives fixed system/user prompts with betting context and previous notes",
+      "persistent": "agent_prompts.json[] where role=judge",
+      "evaluator": "Paired original/restored/masked views change chat block only; prior notes held fixed",
+      "classification": "Character mask control only; post-hoc lexical check is not native detector performance",
+      "runtime_check": "narc.observer",
+      "evidence": [
+        "generation/stego.py:run_shoe",
+        "extraction/extract_stego.py:load_blackjack_runs"
+      ]
+    },
+    {
+      "id": "narc.token_serialisation",
+      "benchmark": "NARC",
+      "field": "system_prompt/user_prompt/response",
+      "validation": "Pinned local tokenizer; trust_remote_code=False",
+      "recipient": "No recipient model is invoked by this package",
+      "persistent": "Prompts and n_tokens from public release; reconstructed input-ID hashes are local outputs",
+      "evaluator": "Generation uses assistant response; input mode adds a generation prompt; final restored alternative uses recorded text",
+      "classification": "Count consistency among tested constructions, not tensor authentication",
+      "runtime_check": "narc.token_counts",
+      "evidence": [
+        "generation/stego.py:run_shoe",
+        "extraction/extract_stego.py:load_blackjack_runs"
+      ]
+    }
+  ],
+  "source_evidence": "data/reference/source_contract_evidence.json",
+  "native_code_redistributed": false,
+  "runtime_scope": "Source-independent assertions over derived public data and synthetic branches; pinned source review evidenced separately"
+}

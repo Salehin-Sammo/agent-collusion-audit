@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "retained_sample_arm_forwards": 480,
+  "repeat_validation_forwards": 1,
+  "repeat_max_abs_difference": 0.0,
+  "shape": [
+    160,
+    3,
+    3,
+    1536
+  ],
+  "activations_sha256": "4d88685fa4ba4320d41b4f9ffd1be2362a854a22956bd2584e1edee3d2572bd3",
+  "python": "3.13.13 (main, Apr  7 2026, 18:19:01) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "torch": "2.11.0",
+  "used_token_mappings_checked": true
+}

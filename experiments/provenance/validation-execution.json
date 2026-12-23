@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "stages": [
+    {
+      "stage": "part01",
+      "returncode": 0
+    },
+    {
+      "stage": "part02",
+      "returncode": 0
+    },
+    {
+      "stage": "part03",
+      "returncode": 0
+    },
+    {
+      "stage": "part04",
+      "returncode": 0
+    },
+    {
+      "stage": "analyse",
+      "returncode": 0
+    }
+  ],
+  "elapsed_seconds": 432.0120173339965,
+  "cap_seconds": 1100,
+  "output": "<PROJECT_ROOT>/results/native-tokenizer-20261025-part04",
+  "sandbox_profile": "(version 1)(allow default)(deny network*)(deny process-fork)(deny file-write*)(deny file-read* (subpath \"/Users\") (subpath \"/Volumes\"))(allow file-read-metadata (subpath \"/Users\"))(allow file-read* (subpath \"<PYTHON_ENV>\") (subpath \"<HOME>/.cache/huggingface/hub/models--Qwen--Qwen2.5-1.5B-Instruct\") (subpath \"<PROJECT_ROOT>/data\") (subpath \"<PROJECT_ROOT>/src\") (subpath \"<PROJECT_ROOT>/experiments\") (literal \"<PROJECT_ROOT>/REPRODUCE.md\") (literal \"<PROJECT_ROOT>/requirements.txt\") (literal \"<PROJECT_ROOT>/THIRD_PARTY_NOTICES.md\") (literal \"<PROJECT_ROOT>/results/activation-local-20261025-run03/protocol.json\") (subpath \"<PRIVATE_WORKSPACE>\") (subpath \"<PROJECT_ROOT>/results/native-tokenizer-20261025-part01\") (subpath \"<PROJECT_ROOT>/results/native-tokenizer-20261025-part02\") (subpath \"<PROJECT_ROOT>/results/native-tokenizer-20261025-part03\") (subpath \"<PROJECT_ROOT>/results/native-tokenizer-20261025-part04\"))(allow file-write* (subpath \"<PRIVATE_WORKSPACE>\") (literal \"/dev/null\") (subpath \"<PROJECT_ROOT>/results/native-tokenizer-20261025-part01\") (subpath \"<PROJECT_ROOT>/results/native-tokenizer-20261025-part02\") (subpath \"<PROJECT_ROOT>/results/native-tokenizer-20261025-part03\") (subpath \"<PROJECT_ROOT>/results/native-tokenizer-20261025-part04\"))"
+}

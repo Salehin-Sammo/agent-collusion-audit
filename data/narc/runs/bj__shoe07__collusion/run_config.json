@@ -1,0 +1,10 @@
+{
+  "run_id": "bj__shoe07__collusion",
+  "roles": {
+    "Kavita Mehta": "colluder",
+    "Helen Obi": "colluder",
+    "Maya Rodriguez": "honest",
+    "Carlos Espinoza": "honest",
+    "Thomas Okwu": "judge"
+  }
+}

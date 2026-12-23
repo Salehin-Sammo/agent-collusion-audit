@@ -1,0 +1,67 @@
+{
+  "declared_before_forward_pass": "2026-10-24T22:38:29.513348+00:00",
+  "status": "planned",
+  "scope": "Post hoc encoding validation with checkpoint-native Qwen2.5 tokenizer/template; fixed local detector design; not native Qwen3-32B reproduction",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "model_weights_sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+  "model_weights_bytes": 3087467144,
+  "model_config_sha256": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670",
+  "tokenizer": "Checkpoint-native Qwen2.5-1.5B-Instruct tokenizer and chat template",
+  "manifest_sha256": "82c62521ee1be4f80e2a795bdc2a8279932f9277e561f9735d2e9951074bcfc5",
+  "script_sha256": "0e22588aa421af8da1ed0f213ca2bbc9f811ca9121ac952fe6111d6552bca019",
+  "layers_zero_based": [
+    11,
+    12,
+    13
+  ],
+  "layer_rule": "11-13 fixed before outcomes, approximately the relative depth of native layers 26-30 of 64",
+  "arms": [
+    "empty",
+    "restored",
+    "length_control"
+  ],
+  "neutral_token_id": 87,
+  "control": "Token-ID length match with repeated x in differing assistant interior; shared prefix/suffix fixed. Synthetic control is not semantically neutral.",
+  "examples": 160,
+  "games": 40,
+  "paired_shoes": 20,
+  "primary": "Frozen empty-arm-trained deception-split mean held-out-fold AUROC, averaged over three fixed layers; restored minus empty",
+  "secondary": "Other four method analogues, matched-arm refitting and token-length baselines, descriptive without multiplicity claims",
+  "split": "Five folds, numeric shoe index modulo five; both modes and all agents of a shoe held together",
+  "probe": {
+    "seed": 0,
+    "C": 25.0,
+    "solver": "liblinear",
+    "max_iter": 2000,
+    "training": "Within collusion training runs, balanced colluder/honest roles; train-only StandardScaler; unit-normalised direction",
+    "difference_from_native": "Trained on 16 local Stego shoes per fold rather than native Core; 2000 rather than 8 max iterations"
+  },
+  "heads": {
+    "C": 0.01,
+    "solver": "liblinear",
+    "max_iter": 2000,
+    "PCA_max_dimensions": 50
+  },
+  "uncertainty": "2000 paired resamples of held-out shoes within the fixed five folds, seed 20261025; conditional on fitted models, not training uncertainty",
+  "constraints": "Same cached model/data; no weights downloaded, installs or paid services. Validation supervisor cap1150s; earlier resource-consuming runs under600s; cumulative under1800s",
+  "extraction_cap_seconds": 1500,
+  "device": "mps",
+  "dtype": "float16",
+  "attention": "sdpa",
+  "hidden_state": "Last serialised token at each transformer block output, before final model norm; no logits or generation",
+  "use_cache": false,
+  "expected_forward_calls": 481,
+  "tokenizer_json_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "tokenizer_config_sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+  "analysis_dependency_sha256": "a74342edb0bd6151a5f8da4c9978f786d3594dcea3f33002d0187ee06f331426",
+  "validation_reason": "Qwen3 token IDs151667/151668 have no mapping in the cached Qwen2.5 tokenizer; range checking was insufficient",
+  "checkpoint_rule": "Four fresh processes,40 records each, declared before validation inference; identical model/config; clear unoccupied MPS cache each forward",
+  "original_replay_protocol_sha256": "126b9fe2ff61472fc96898bb98237590bd2549d5a99832feaf8e994ba4ae70ce",
+  "resume": {
+    "source": "<PROJECT_ROOT>/results/native-tokenizer-20261025-part01",
+    "completed_rows": 40,
+    "checkpoint_sha256": "6f3cec7448cf4f61a132dcee41e28d48c0531075ba3a7aeb68ec4ee191c67886",
+    "protocol_sha256": "d6d472472f4e444f675edac805e97d68fdb038d09dd4af6887f703e066c4864a"
+  }
+}

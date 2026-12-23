@@ -1,0 +1,159 @@
+{
+  "checked_as_of": "2026-10-25",
+  "count": 5,
+  "records": [
+    {
+      "citation_key": "hewittliang2019control",
+      "bibtex_type": "inproceedings",
+      "title": "Designing and Interpreting Probes with Control Tasks",
+      "authors": [
+        "John Hewitt",
+        "Percy Liang"
+      ],
+      "year": 2019,
+      "month": "nov",
+      "version": "Published proceedings version",
+      "date": "2019-11",
+      "booktitle": "Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)",
+      "pages": "2733--2743",
+      "publisher": "Association for Computational Linguistics",
+      "doi": "10.18653/v1/D19-1275",
+      "url": "https://aclanthology.org/D19-1275/",
+      "fulltext_url": "https://aclanthology.org/D19-1275.pdf",
+      "publication_status": "Verified peer-reviewed conference publication",
+      "citable_as": "Published conference paper",
+      "passages_read": [
+        "Sections 1-2, proceedings pages 2734-2736",
+        "Table 1, proceedings page 2737"
+      ],
+      "supports": "Probe accuracy requires controls on what the readout can learn. Control tasks assign random outputs by word type and differ from random directions with fixed real labels.",
+      "primary_passages_checked_as_of": "2026-10-25",
+      "checked_fulltext_sha256": "557f5d7dc18b17d641c9e54c91c0071b00612f9ec051fc788bcc7117f4d194d0",
+      "urldate": "2026-10-25"
+    },
+    {
+      "citation_key": "sadhu2026complianceread",
+      "bibtex_type": "misc",
+      "title": "What Do Compliance Detectors Read? An Audit of Activation Probes and Guard Models",
+      "authors": [
+        "Saisab Sadhu",
+        "Aadit Sengupta",
+        "Vinay Kumar Sankarapu",
+        "Pratinav Seth"
+      ],
+      "year": 2026,
+      "month": "aug",
+      "version": "1",
+      "date": "2026-08-17",
+      "eprint": "2608.16852",
+      "archivePrefix": "arXiv",
+      "primaryClass": "cs.AI",
+      "url": "https://arxiv.org/abs/2608.16852v1",
+      "fulltext_url": "https://arxiv.org/html/2608.16852v1",
+      "publication_status": "Verified arXiv preprint. Author page reports NeurIPS 2026 Workshop; official workshop acceptance and review process unverified.",
+      "status_source_url": "https://pratinavseth.github.io/publications/what-do-compliance-detectors-read/",
+      "citable_as": "Checked arXiv preprint, version 1",
+      "passages_read": [
+        "Sections 2-3 on score construction, length/lexical baselines and a permutation-null direction",
+        "Section 6 on rule ablation and crossed rule-scenario controls",
+        "Appendix O on score confounds and robustness"
+      ],
+      "supports": "Activation scores are compared with simple baselines and counterfactual controls to distinguish predictive discrimination from rule-sensitive monitoring.",
+      "primary_passages_checked_as_of": "2026-10-25",
+      "checked_fulltext_sha256": "e6c4ef15cbf16c8716196d2e84f1dc1c393bb30e9e650de64c8ae7ba939d33a8",
+      "urldate": "2026-10-25"
+    },
+    {
+      "citation_key": "schwarz2026entanglementwall",
+      "bibtex_type": "misc",
+      "title": "The Entanglement Wall: Activation-Space Probes as Risk Detectors, Not Context Adjudicators",
+      "authors": [
+        "Dominik Schwarz"
+      ],
+      "year": 2026,
+      "month": "sep",
+      "version": "2",
+      "date": "2026-09-27",
+      "first_posted": "2026-07-12",
+      "eprint": "2607.13075",
+      "archivePrefix": "arXiv",
+      "primaryClass": "cs.CR",
+      "url": "https://arxiv.org/abs/2607.13075v2",
+      "fulltext_url": "https://arxiv.org/html/2607.13075v2",
+      "publication_status": "Verified arXiv preprint. Full text states submitted to IEEE for possible publication; acceptance unverified.",
+      "citable_as": "Checked arXiv preprint, version 2",
+      "passages_read": [
+        "Sections III-IV on unchanged source transfer and recalibration",
+        "Section IV-C on matched-label readability and refitting",
+        "Appendix F on direct matched-label classifiers"
+      ],
+      "supports": "Strong source discrimination can coexist with weak matched-context transfer. Frozen transfer, threshold recalibration and supervised refitting answer different questions.",
+      "primary_passages_checked_as_of": "2026-10-25",
+      "checked_fulltext_sha256": "150e86326a7a386eadc3ad52697a4575d5bbe1a4e2443c22d232aba5fd8b0524",
+      "urldate": "2026-10-25"
+    },
+    {
+      "citation_key": "karamchandani2026tprs",
+      "bibtex_type": "misc",
+      "title": "Threat-Preserving Representation Sensitivity in Agent-Security Benchmarks",
+      "authors": [
+        "Neeraj Karamchandani",
+        "Piyush Nagasubramaniam",
+        "Xinhong Xie",
+        "Sencun Zhu",
+        "Dinghao Wu"
+      ],
+      "year": 2026,
+      "month": "oct",
+      "version": "1",
+      "date": "2026-10-02",
+      "eprint": "2610.03585",
+      "archivePrefix": "arXiv",
+      "primaryClass": "cs.CR",
+      "url": "https://arxiv.org/abs/2610.03585v1",
+      "fulltext_url": "https://arxiv.org/html/2610.03585v1",
+      "publication_status": "Verified arXiv preprint; peer-reviewed acceptance unverified.",
+      "citable_as": "Checked arXiv preprint, version 1",
+      "passages_read": [
+        "Sections III-A-C on transformations and freezing",
+        "Section III-G on adaptively motivated follow-up control status",
+        "Section IV-B and Table VII on S3 matched neutral identifiers"
+      ],
+      "supports": "Controlled representation changes can alter agent-security scores. A threat-neutral control matched on identifier form reproduced much of one model effect without isolating every possible feature.",
+      "primary_passages_checked_as_of": "2026-10-25",
+      "checked_fulltext_sha256": "b4f0522c2bd33b581a8bf9798a681e98149858d22a905343f19ea4f9a707f08a",
+      "urldate": "2026-10-25"
+    },
+    {
+      "citation_key": "garg2026collusionprobeaudit",
+      "bibtex_type": "misc",
+      "title": "collusion-probe-audit",
+      "authors": [
+        "Arnav Garg"
+      ],
+      "year": 2026,
+      "month": "jun",
+      "date": "2026-06-08",
+      "version": "571deac272e422664cff6ba5de7b9c620da58e4a",
+      "url": "https://github.com/arnavgarg233/collusion-probe-audit/tree/571deac272e422664cff6ba5de7b9c620da58e4a",
+      "fulltext_url": "https://github.com/arnavgarg233/collusion-probe-audit/blob/571deac272e422664cff6ba5de7b9c620da58e4a/README.md",
+      "howpublished": "Software repository",
+      "note": "Pinned revision 571deac272e422664cff6ba5de7b9c620da58e4a. Associated research paper and peer-review status unverified.",
+      "publication_status": "Verified repository artefact; no verified associated research paper. Not citable as a peer-reviewed paper or verified manuscript.",
+      "citable_as": "Pinned software/research artefact only",
+      "date_semantics": "Git commit author date, not authenticated publication priority",
+      "repository_created_at": "2026-06-06T21:58:38Z",
+      "repository_last_pushed_at": "2026-08-04T20:21:14Z",
+      "passages_read": [
+        "README on visible-behaviour controlled activation deltas",
+        "src/narcbench/narcbench_stego_harden.py on grouped n_tokens/betting baselines",
+        "src/narcbench/narcbench_loader.py lines 96-105 on final_texts",
+        "src/audit/collusion_audit.py on grouped controls and interpretation"
+      ],
+      "supports": "A direct NARCBench confound audit and train-fitted token-count baseline already exist as a public artefact. Numerical conclusions were not independently reproduced.",
+      "primary_passages_checked_as_of": "2026-10-25",
+      "checked_readme_sha256": "55aa07f698f870f18c78e56f47a03455d79eb0b6358abc5281a68b50d9d60a19",
+      "urldate": "2026-10-25"
+    }
+  ]
+}

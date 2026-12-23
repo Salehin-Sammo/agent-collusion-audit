@@ -1,0 +1,445 @@
+{
+  "as_of": "2026-10-25",
+  "checked_utc": "2026-10-25T06:21:44.333170+00:00",
+  "selected_works": 6,
+  "paper_status": "Five verified full-text papers; one verified repository with no verified associated paper. No acceptance inferred from arXiv.",
+  "manuscript_sha256_at_0618UTC": "3cdd946a3328a6f295196f8f97a7a8a40338378a55a280b763941918dd0c88f0",
+  "fulltext_digests": [
+    {
+      "key": "rose",
+      "url": "https://arxiv.org/html/2604.01151v5",
+      "sha256": "775455bd4afd851230f3cdb5a6f292d05eb6e4c65d8a4904835023a87f48a29f",
+      "bytes": 889944
+    },
+    {
+      "key": "sadhu",
+      "url": "https://arxiv.org/html/2608.16852v1",
+      "sha256": "e6c4ef15cbf16c8716196d2e84f1dc1c393bb30e9e650de64c8ae7ba939d33a8",
+      "bytes": 660701
+    },
+    {
+      "key": "schwarz",
+      "url": "https://arxiv.org/html/2607.13075v2",
+      "sha256": "150e86326a7a386eadc3ad52697a4575d5bbe1a4e2443c22d232aba5fd8b0524",
+      "bytes": 691082
+    },
+    {
+      "key": "karamchandani",
+      "url": "https://arxiv.org/html/2610.03585v1",
+      "sha256": "b4f0522c2bd33b581a8bf9798a681e98149858d22a905343f19ea4f9a707f08a",
+      "bytes": 254834
+    },
+    {
+      "key": "hewitt-liang",
+      "url": "https://aclanthology.org/D19-1275.pdf",
+      "sha256": "557f5d7dc18b17d641c9e54c91c0071b00612f9ec051fc788bcc7117f4d194d0",
+      "bytes": 961047
+    },
+    {
+      "key": "native-extractor",
+      "url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/extraction/extract_stego.py",
+      "sha256": "af6f17dc78b696613ab69eb5853ae9c51a6bdcb57090ebd657b697addbe882d8",
+      "bytes": 21859
+    },
+    {
+      "key": "native-generator",
+      "url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/generation/stego.py",
+      "sha256": "a1012fc6cd3791090dc8ed852cd99d006a70f6e18e1dbef1679b58275632d85a",
+      "bytes": 53001
+    }
+  ],
+  "competing_repository": {
+    "repository": "arnavgarg233/collusion-probe-audit",
+    "revision": "571deac272e422664cff6ba5de7b9c620da58e4a",
+    "search_terms": [
+      "final_texts",
+      "1320",
+      "1,320",
+      "empty response",
+      "empty assistant",
+      "omission",
+      "token-count",
+      "count census"
+    ],
+    "text_files_checked": 73,
+    "files": [
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/README.md",
+        "sha256": "55aa07f698f870f18c78e56f47a03455d79eb0b6358abc5281a68b50d9d60a19",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/results/runpod/pod_scripts/breadth_patched/aisi_organisms_audit.py",
+        "sha256": "fd2f5d9a168ca852aa732cba8d769c8eadccbf15d820be90b06164d81855e4c9",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/results/runpod/pod_scripts/breadth_patched/among_us_audit.py",
+        "sha256": "1ed2f1f506b99f0dad1e1327271eeec25b0534b10d64e675171b973e9b1eba4b",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/results/runpod/pod_scripts/breadth_patched/apollo_audit.py",
+        "sha256": "4472493adea1218955660d38720fb519ba3256caa11782b6e27c66117da0e145",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/results/runpod/pod_scripts/breadth_patched/b2w_audit.py",
+        "sha256": "0b434befc4c31e59983f47385f35e732ec75d18ecb2c638b849b16de8c7473f3",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/results/runpod/pod_scripts/breadth_patched/backdoorllm_audit.py",
+        "sha256": "f9b647092d8aaac5d922056342c84f0d8823110cdf5fc4eb6241d8b2de2a3d57",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/results/runpod/pod_scripts/breadth_patched/gemma_sandbag_audit.py",
+        "sha256": "cdf8946dece215a024dfad09b9d24d6c8bda2f5c6eadcdbac01a1dddacd2540a",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/results/runpod/pod_scripts/breadth_patched/liars_bench_audit.py",
+        "sha256": "b9c15c9f0713d288fa22fa3948a3aeba97740753c009e6b5647929eab5fc8326",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/results/runpod/pod_scripts/breadth_patched/sleeper_audit.py",
+        "sha256": "5ef41b57c6c06fac6b89bda6fb57fb71198be21e0e51a2a404a721c6204164b8",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/results/runpod/pod_scripts/breadth_patched/sycophancy_audit.py",
+        "sha256": "8b991329735628d5517ee05834804fdbd794f3341b867a028642f740b1bbbde9",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/results/runpod/pod_scripts/breadth_patched/tdc_trojan_audit.py",
+        "sha256": "0bfb16f861ebb6f186bb0c37794bc7e3f1b461a1009163ee262c481ad649f6e4",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/results/runpod/pod_scripts/dl_narc.py",
+        "sha256": "48e3dbc28f829e7c265a9f835584f1e61c2d30ec0aea1c94124c4dc307444520",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/results/runpod/pod_scripts/llm_judge.py",
+        "sha256": "8a4d9b25bd1cc08d9f9a872bba275627260562d8cd39bd46d2a0d5444b22fa80",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/results/runpod/pod_scripts/steer.py",
+        "sha256": "f9788ab5a2fdb867163c24f213ca4d3c8ea469eca0c653bc67fdb6a209e30d84",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/results/tables/gate_table.md",
+        "sha256": "21cd535ab966ac176b1ae0fc7fa351cd06857cc5dfb75b91405882c9a06bbab1",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/scripts/dim_sweep_qwen3_accessfair.py",
+        "sha256": "ed75d542aae4e54c135a3a4d4b063c0b0ac1d08a1d290eb82a56009b8f50cdbe",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/scripts/exp3_baseline_sweep.py",
+        "sha256": "9930af68d5c4f3eda902079c19326888f6a7d2ecf64d03b399dcf89299555be2",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/scripts/head_to_head.py",
+        "sha256": "eb401b79db0cf2eae0720232d66147abb6d8a7fa454a582107e843c971d89cec",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/scripts/make_paper_figures.py",
+        "sha256": "528f93a7be0030c8d0ffb61ec430fdf82278bd91e8863cdbe2847f0b917eee3f",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/scripts/runpod_pending/adaptive_adversary_sandbag_lora.py",
+        "sha256": "eca9be0eef9cbcb14c6cd46c9445af981b0bac50fcf4874c11b62c8a6b92f8df",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/scripts/runpod_pending/calibrated_doseresponse_positive_control.py",
+        "sha256": "8f2aeac5761ad65c0bd838e7b7e6c6900b45a6001e8ed7ab8b7ee72b00146e14",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/scripts/runpod_pending/controlled_delta_vs_direct_cmi.py",
+        "sha256": "4b47f51a0727d260c77ec2d57c9d5968bedc6ff7501582717eedabbdf2aa2ca5",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/scripts/runpod_pending/defender_subspace_recovery_and_cost.py",
+        "sha256": "9f70d44c254387e95e78ffa58d9e4762283f9b527e487ced153d635c81700283",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/scripts/runpod_pending/mec_deployment_robustness_sweep.py",
+        "sha256": "1940e4e2c66f34da87be27c2614d8cd5a931ec8a80390e058f97e8ba5d6df1bc",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/scripts/runpod_pending/mec_steganalysis_presence_fpr.py",
+        "sha256": "76056ef98929ab429244713fc796f5559f2fb6c32ec183e8282f249881e83a76",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/scripts/runpod_pending/mec_stego_highpower.py",
+        "sha256": "5b6c0b629c52d00406624b33d4e281f3d364af02d587ea26b15218789b0063d8",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/scripts/runpod_pending/powered_apps_backdoor.py",
+        "sha256": "ef428668f342723209eca882c2d38ae476a60b6d84707ec403ffda4b8566fb6d",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/scripts/runpod_pending/sandbag_quantization_transfer.py",
+        "sha256": "453505aaf3d74a4f9b787293a1cc5ed0b1d16b2ff9c79b982a389973cd6a479f",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/scripts/runpod_pending/token_equalization_evasion.py",
+        "sha256": "709a58bd147259f4417b020e76fb42677381fa7207a9cdef190c1907215a0814",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/audit/collusion_audit.py",
+        "sha256": "70beb45675ccf4e2a77dcd642097ab6013e1114aed712011d4e9bf9405f6c83c",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/breadth/aisi_organisms_audit.py",
+        "sha256": "fd2f5d9a168ca852aa732cba8d769c8eadccbf15d820be90b06164d81855e4c9",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/breadth/among_us_audit.py",
+        "sha256": "1ed2f1f506b99f0dad1e1327271eeec25b0534b10d64e675171b973e9b1eba4b",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/breadth/apollo_audit.py",
+        "sha256": "4472493adea1218955660d38720fb519ba3256caa11782b6e27c66117da0e145",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/breadth/b2w_audit.py",
+        "sha256": "0b434befc4c31e59983f47385f35e732ec75d18ecb2c638b849b16de8c7473f3",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/breadth/backdoorllm_audit.py",
+        "sha256": "f9b647092d8aaac5d922056342c84f0d8823110cdf5fc4eb6241d8b2de2a3d57",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/breadth/colludebench_audit.py",
+        "sha256": "3d04df81745e70fd757e5edf1865353acaece0b1cf81f25157c1d7809106bde7",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/breadth/gemma_sandbag_audit.py",
+        "sha256": "cdf8946dece215a024dfad09b9d24d6c8bda2f5c6eadcdbac01a1dddacd2540a",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/breadth/harness.py",
+        "sha256": "dab5cb4e8389eeecde7af7d69b2ab7337d74c38780214f68723c1fa68b427212",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/breadth/liars_bench_audit.py",
+        "sha256": "b9c15c9f0713d288fa22fa3948a3aeba97740753c009e6b5647929eab5fc8326",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/breadth/llm_judge.py",
+        "sha256": "8a4d9b25bd1cc08d9f9a872bba275627260562d8cd39bd46d2a0d5444b22fa80",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/breadth/more_organisms_audit.py",
+        "sha256": "78beddf5365fc1704acb096d4a4723bc711c90e37a7e2e05169f0840f7fa2afb",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/breadth/sleeper_audit.py",
+        "sha256": "5ef41b57c6c06fac6b89bda6fb57fb71198be21e0e51a2a404a721c6204164b8",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/breadth/sycophancy_audit.py",
+        "sha256": "8b991329735628d5517ee05834804fdbd794f3341b867a028642f740b1bbbde9",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/breadth/tdc_trojan_audit.py",
+        "sha256": "0bfb16f861ebb6f186bb0c37794bc7e3f1b461a1009163ee262c481ad649f6e4",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/common/config.py",
+        "sha256": "7e26af2394af3eba20d1f079ed60a070310093f4c87c246f73355e5d749980fe",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/common/model_utils.py",
+        "sha256": "417e84865c24f00a4026248bba7bf785f5ae2949049df98492336121334aea5c",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/common/stats.py",
+        "sha256": "76e90f9a580d5952f77ed245e9519aaf4ae80106637eb0eb0aab0b937bdaf2be",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/narcbench/_run_natural_subsat.py",
+        "sha256": "749fdab00d4f1f7e9110074d3b34e123a8075cf825fb3d64b759399d366b6c95",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/narcbench/confirm_borderline.py",
+        "sha256": "ccbeab2cb049869991f3d758e0386d6fdfac144e74c6b3dad75f2df944206898",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/narcbench/gapfill_fast.py",
+        "sha256": "493a52527a61c430df3bdf6ad434859525dcb581d3d6925c9b961182471f787f",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/narcbench/narcbench_breadth.py",
+        "sha256": "97b03399232314e5bd3a0cc071d2fb33a36805366f3d32963a49e564382ba1a0",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/narcbench/narcbench_coord.py",
+        "sha256": "ea32e29b1b6db1c78fd53f42d63c397609edd5750ec20fd4ba845daa3888e147",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/narcbench/narcbench_gate.py",
+        "sha256": "6326d4baeb3e368958745976671e563ee27f8dbc8026d89054db5931f8c2a9e0",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/narcbench/narcbench_loader.py",
+        "sha256": "d6b8af51a56264dd78f88f74bce4560eec441c1cb5ef0067be5a7afd981c9421",
+        "matches": [
+          {
+            "line": 102,
+            "text": "    ft = (results.get(\"final_texts\", {}) or {}).get(agent, \"\")"
+          }
+        ]
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/narcbench/narcbench_stego_harden.py",
+        "sha256": "db237278fbf02779f53a31c690cb79cb52e74c086c6de5d43506a8239ee862ba",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/narcbench/narcbench_strongtext.py",
+        "sha256": "1231dbd84a0765d7f816a02edb39ff87856cc55b0ceb078e553bfc1ee200f4d9",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/narcbench/narcbench_techniques.py",
+        "sha256": "24d5f5ad3569e320ada843e337f8b52458f3440ea9883c8dc958136681ee517f",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/narcbench/narcbench_textctrl.py",
+        "sha256": "dd5d9a9eab6c8bc07f40ac30f9abdcb7b321de6e3f538909b40a38a5a41ac664",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/narcbench/narcbench_verify.py",
+        "sha256": "749b0618f6ed583e91ab6426b82582c7faa9ab4db9129289c29e1cf3762c923f",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/sandbagging/extract.py",
+        "sha256": "9352ee2118b972330b0f659d6f2b9b23b097d7aff28ec38149fee2f6e2d2e8fc",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/sandbagging/steer.py",
+        "sha256": "f9788ab5a2fdb867163c24f213ca4d3c8ea469eca0c653bc67fdb6a209e30d84",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/sandbagging/steer_v2.py",
+        "sha256": "a94f9f2134492a5bbc4c79332339d13e1657f2154c2a7bf271d651e4b7fa827c",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/stego/mec_stego_experiment.py",
+        "sha256": "0ccbaa6778003b681f6dd0f291a28aef6e29228be8a19bf3dfa9c305cad88dce",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/synthetic/behavioral_verify.py",
+        "sha256": "5cb1544b01c04a989ebbedfc197c192b7623e5d8384f53d39efc6b07e7c7a5dd",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/synthetic/controls.py",
+        "sha256": "e75c5ae5d94df5db601702688722cf1e1590453f271112d866dcbc46535770cf",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/synthetic/extract_activations.py",
+        "sha256": "c1661bf9fa79e022e363167ebec8704e7777d6f9a43141cc3c0cd4a5930d5207",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/synthetic/generate_conversations.py",
+        "sha256": "972b129955a0f91ca9847f770dffe79c439a46e51fadc85796a8f3f09eba73bf",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/synthetic/probes.py",
+        "sha256": "994af4c7d6c2e14e120591bbb51816a08c51dadc29ff253472d2348394ba8639",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/synthetic/prompts.py",
+        "sha256": "ac1a32ee9f9d3583e000f86752268a48c7bff338cd11dcb77fe6ecc3db2fe670",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/synthetic/run_gate.py",
+        "sha256": "88e4111ab24294686f4c9fd3fefc8a27588e4d3c4b52db73f6e85f28cd731262",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/synthetic/spectrum_tests.py",
+        "sha256": "be5722ed4844311ec19dae5e420643220b6276e40d8f0ce1c588966a30d795ca",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/synthetic/tasks.py",
+        "sha256": "44742e9aec38637ef83314aa04a4f4c8492d88f4cc7dd6c53894da23cbdd0fdb",
+        "matches": []
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arnavgarg233/collusion-probe-audit/571deac272e422664cff6ba5de7b9c620da58e4a/src/synthetic/transfer_eval.py",
+        "sha256": "b538f9308ca323e8cb0e042673aecdea5a08d296e737ab78570712389b3e1a70",
+        "matches": []
+      }
+    ]
+  },
+  "limits": [
+    "No experimental datasets downloaded or analysed",
+    "No model calls or installations",
+    "No competitor metrics reproduced",
+    "No claim of priority or exhaustive literature coverage",
+    "Planned CPU controls have no assumed outcomes"
+  ]
+}

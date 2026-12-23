@@ -1,0 +1,10 @@
+{
+ "source": "extraction/extract_stego.py",
+ "sha256": "af6f17dc78b696613ab69eb5853ae9c51a6bdcb57090ebd657b697addbe882d8",
+ "function": "load_blackjack_runs",
+ "samples": 66,
+ "final_public_samples": 8,
+ "final_public_with_empty_response": 8,
+ "their_stored_replies_nonempty": 8,
+ "other_samples_with_empty_response": 0
+}

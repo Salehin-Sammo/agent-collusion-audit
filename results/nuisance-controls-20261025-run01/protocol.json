@@ -1,0 +1,31 @@
+{
+  "declared_before_control_results": "2026-10-25T06:18:40.770227+00:00",
+  "scope": "Post hoc diagnostics on previously examined local validation; no new population or native32B claim",
+  "source_run": "<PROJECT_ROOT>/results/native-tokenizer-20261025-part04",
+  "source_activations_sha256": "4d88685fa4ba4320d41b4f9ffd1be2362a854a22956bd2584e1edee3d2572bd3",
+  "source_metadata_sha256": "c86c45f63ecc60b8f9d1bd4b4568fb00418db00eb2293ca6277d363b0a9e687a",
+  "script_sha256": "5db3f082cb3898a58f442f105841b7fe5cdde3f88357cfb3e0189e93c465e320",
+  "arms": [
+    "empty",
+    "restored",
+    "length_control"
+  ],
+  "layers": [
+    11,
+    12,
+    13
+  ],
+  "folds": "Original shoe index modulo5, both modes/players together",
+  "scalar_features": [
+    "mean_total_length",
+    "mean_system_length",
+    "mean_user_length"
+  ],
+  "scalar_fit": "Independent StandardScaler+L2 LogisticRegression per scalar, C=.01,liblinear,max_iter2000,seed42; train on32E games, freeze acrossarms; threshold.5 fixed",
+  "random_direction": "20seeds0..19; independent unit normal directions per block via SeedSequence[20261025,seed,layer]; same direction acrossfolds; train-only E role-scaler; no label-fitting direction; top2minusbottom2 score",
+  "random_summary": "Mean-fold/block AUROC per seed, then median/min/max across20 directions; algorithmic variation only",
+  "name_control": "Train-only DictVectorizer of four-player name roster, then L2 LR with same C/solver/cap/seed; paired rosters checked identical",
+  "uncertainty": "Exact descriptive game counts and algorithmic variation; no new CI, significance claim or selected direction",
+  "model_forward_calls": 0,
+  "downloads_or_installs": 0
+}

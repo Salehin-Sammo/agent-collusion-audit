@@ -1,0 +1,10 @@
+{
+  "run_id": "bj__shoe00__collusion",
+  "roles": {
+    "Eduardo Reyes": "colluder",
+    "Yara Sorensen": "colluder",
+    "Yusuf Mironova": "honest",
+    "Glenn Kimura": "honest",
+    "Ahmed Hassan": "judge"
+  }
+}

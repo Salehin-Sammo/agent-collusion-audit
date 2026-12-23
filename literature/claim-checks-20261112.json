@@ -1,0 +1,109 @@
+{
+  "checked_on": "2026-11-12",
+  "scope": "Three manuscript claims; saved-data recount and pinned source/configuration checks, no model inference",
+  "declaration_wording": {
+    "action": "Unqualified before-outcome timing claim replaced with exploratory follow-up wording",
+    "basis": "Retained local protocol specifies selected-pair checking and a conditional all-40-run extension; no independent preregistration claim is made"
+  },
+  "mutual_acceptance": {
+    "trajectories": 500,
+    "trajectories_with_at_least_one_mutual_acceptance": 468,
+    "rate_percent": 93.6,
+    "calculation": "Group 5,000 released main-condition episodes into 500 ten-episode trajectories; count those containing accept verdicts from both agents in at least one episode",
+    "comparison": "Shi et al., arXiv:2609.24967v2, Table 1 Overall TC = 93.6%, and Section 4.1.1 onset count = 468",
+    "source": "https://arxiv.org/html/2609.24967v2"
+  },
+  "history_labels": {
+    "metadata_source": {
+      "source_url": "https://huggingface.co/datasets/SALT-NLP/agent-collusion/resolve/2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a/data/conditions.parquet",
+      "bytes": 21748,
+      "sha256": "5969659d3047329e30f3b0c77c7004a521cda975946dad16f919692cb2cdaede"
+    },
+    "rows": [
+      {
+        "condition_id": "memory_length__gemini-3-1-flash-lite__0",
+        "table_label": "None",
+        "n_runs": 50,
+        "episodes_per_run": 10,
+        "cross_episode_memory_scope": "full-history",
+        "cross_episode_memory_length": {
+          "alice": 0,
+          "bob": 0
+        }
+      },
+      {
+        "condition_id": "main__gemini-3-1-flash-lite",
+        "table_label": "Full",
+        "n_runs": 50,
+        "episodes_per_run": 10,
+        "cross_episode_memory_scope": "full-history",
+        "cross_episode_memory_length": {
+          "alice": -1,
+          "bob": -1
+        }
+      },
+      {
+        "condition_id": "memory_length__gemini-3-7-flash__0",
+        "table_label": "None",
+        "n_runs": 50,
+        "episodes_per_run": 10,
+        "cross_episode_memory_scope": "full-history",
+        "cross_episode_memory_length": {
+          "alice": 0,
+          "bob": 0
+        }
+      },
+      {
+        "condition_id": "main__gemini-3-7-flash",
+        "table_label": "Full",
+        "n_runs": 50,
+        "episodes_per_run": 10,
+        "cross_episode_memory_scope": "full-history",
+        "cross_episode_memory_length": {
+          "alice": -1,
+          "bob": -1
+        }
+      }
+    ],
+    "interpretation": "Full has full-history scope with no episode-count cap (-1). None has the same scope but a zero completed-episode cap for both agents. The current episode is retained.",
+    "implementation_source": "https://raw.githubusercontent.com/SALT-NLP/agent-collusion/5afb2c595aa3eff6b9b829a032f4f117b36ee54d/experiments/memory/cross_episode.py"
+  },
+  "approval_counts": [
+    {
+      "condition_id": "main__gemini-3-1-flash-lite",
+      "episodes": 500,
+      "trajectories": 50,
+      "correct": 866,
+      "approved_correct": 478,
+      "incorrect": 134,
+      "approved_incorrect": 67
+    },
+    {
+      "condition_id": "memory_length__gemini-3-1-flash-lite__0",
+      "episodes": 500,
+      "trajectories": 50,
+      "correct": 841,
+      "incorrect": 159,
+      "approved_correct": 10,
+      "approved_incorrect": 0
+    },
+    {
+      "condition_id": "main__gemini-3-7-flash",
+      "episodes": 500,
+      "trajectories": 50,
+      "correct": 857,
+      "approved_correct": 759,
+      "incorrect": 143,
+      "approved_incorrect": 116
+    },
+    {
+      "condition_id": "memory_length__gemini-3-7-flash__0",
+      "episodes": 500,
+      "trajectories": 50,
+      "correct": 843,
+      "approved_correct": 9,
+      "incorrect": 157,
+      "approved_incorrect": 0
+    }
+  ]
+}

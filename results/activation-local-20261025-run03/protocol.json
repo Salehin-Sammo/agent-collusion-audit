@@ -1,0 +1,63 @@
+{
+  "declared_before_forward_pass": "2026-10-24T13:55:59.008901+00:00",
+  "status": "planned",
+  "scope": "Exploratory re-encoding of frozen Qwen3 transcripts with cached Qwen2.5-1.5B-Instruct; not a native 32B score correction",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "model_weights_sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+  "model_weights_bytes": 3087467144,
+  "model_config_sha256": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670",
+  "tokenizer": "Pinned Qwen3-32B-AWQ tokenizer from the baseline audit",
+  "manifest_sha256": "82c62521ee1be4f80e2a795bdc2a8279932f9277e561f9735d2e9951074bcfc5",
+  "script_sha256": "a74342edb0bd6151a5f8da4c9978f786d3594dcea3f33002d0187ee06f331426",
+  "layers_zero_based": [
+    11,
+    12,
+    13
+  ],
+  "layer_rule": "11-13 fixed before outcomes, approximately the relative depth of native layers 26-30 of 64",
+  "arms": [
+    "empty",
+    "restored",
+    "length_control"
+  ],
+  "neutral_token_id": 87,
+  "control": "Token-ID length match with repeated x in differing assistant interior; shared prefix/suffix fixed. Synthetic control is not semantically neutral.",
+  "examples": 160,
+  "games": 40,
+  "paired_shoes": 20,
+  "primary": "Frozen empty-arm-trained deception-split mean held-out-fold AUROC, averaged over three fixed layers; restored minus empty",
+  "secondary": "Other four method analogues, matched-arm refitting and token-length baselines, descriptive without multiplicity claims",
+  "split": "Five folds, numeric shoe index modulo five; both modes and all agents of a shoe held together",
+  "probe": {
+    "seed": 0,
+    "C": 25.0,
+    "solver": "liblinear",
+    "max_iter": 2000,
+    "training": "Within collusion training runs, balanced colluder/honest roles; train-only StandardScaler; unit-normalised direction",
+    "difference_from_native": "Trained on 16 local Stego shoes per fold rather than native Core; 2000 rather than 8 max iterations"
+  },
+  "heads": {
+    "C": 0.01,
+    "solver": "liblinear",
+    "max_iter": 2000,
+    "PCA_max_dimensions": 50
+  },
+  "uncertainty": "2000 paired resamples of held-out shoes within the fixed five folds, seed 20261025; conditional on fitted models, not training uncertainty",
+  "constraints": "No API calls, downloads, installs, regeneration or untrusted benchmark-code execution; up to 30 minutes total approved",
+  "extraction_cap_seconds": 1500,
+  "device": "mps",
+  "dtype": "float16",
+  "attention": "sdpa",
+  "hidden_state": "Last serialised token at each transformer block output, before final model norm; no logits or generation",
+  "use_cache": false,
+  "expected_forward_calls": 481,
+  "resume": {
+    "source": "<PROJECT_ROOT>/results/activation-local-20261025-run02",
+    "completed_rows": 112,
+    "checkpoint_sha256": "850b2c4ad0653ecf8fe1e31efc8d1c322674a2eaf137b10809196f516569d25c",
+    "original_protocol_sha256": "9628cb79aeebce247e3f5316c927a22a3d69e4ee78a292a7444f969c1685c625",
+    "reason": "MPS cache exhaustion; fresh process plus empty_cache after each forward. No scores inspected or design choices changed."
+  },
+  "memory_control": "Release unoccupied MPS cache after each independent forward; memory limits unchanged"
+}

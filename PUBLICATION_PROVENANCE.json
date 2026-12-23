@@ -1,0 +1,114 @@
+{
+  "changes": [
+    {
+      "path": "REPRODUCE.md",
+      "original_sha256": "e228950b8cec89c94e4f142d571483afe6c0e4814b5b3f677ce2d790b1075569",
+      "public_sha256": "d31d9825b3e9b2ac83d17d1f421745ea9ab37b468e871e53a27b01cfe09832d6",
+      "change": "Local directory prefixes replaced with descriptive placeholders; Reproduction guide rewritten for the portable reviewer export; numerical results unchanged"
+    },
+    {
+      "path": "experiments/activation_ablation.py",
+      "original_sha256": "a74342edb0bd6151a5f8da4c9978f786d3594dcea3f33002d0187ee06f331426",
+      "public_sha256": "7088324d4c1fe204485a8ba610a7065e11e721af42267fb0e6f952c09c22499e",
+      "change": "Portable model-cache lookup"
+    },
+    {
+      "path": "experiments/provenance/extract-run02-oom.log",
+      "original_sha256": "1d4a17db72ea79da24cc1db757e5df0123fe00d204b60e69e6cd80192d59343c",
+      "public_sha256": "e9288f9a666fe93945354cb97b3f507bc7c85a451fa12701360d00ee924485da",
+      "change": "Local directory prefixes replaced with descriptive placeholders"
+    },
+    {
+      "path": "experiments/provenance/extraction-before-cache-fix.py",
+      "original_sha256": "54f5674972fc726a05fa23a308e1b37b9afb4848ddbcf1bb6b08b4e110c43346",
+      "public_sha256": "80edc8a333a65ffa105162530f34298bb22a9f9ff6d487e6727cc91707377b73",
+      "change": "Portable model-cache lookup"
+    },
+    {
+      "path": "experiments/provenance/run-status-run02-oom.json",
+      "original_sha256": "34dc53f9d1d11386220443743676bc172fb887ae6fb35cb43172d5e913c84b3d",
+      "public_sha256": "92aff318178ed37091d3222a3aa2b1c5a40d88bf0774c3844a9c6a718a25cb6c",
+      "change": "Local directory prefixes replaced with descriptive placeholders"
+    },
+    {
+      "path": "experiments/provenance/run-status.json",
+      "original_sha256": "62ae1a0ae6be51a6de7e1e79889c90ac0bb0a3b7d1b966f524b0b4dc9d6114d2",
+      "public_sha256": "ffe1fc3a184453de19db36a60a1c07658c7a1c54881ef337be1d2e61dccafde1",
+      "change": "Local directory prefixes replaced with descriptive placeholders"
+    },
+    {
+      "path": "experiments/provenance/validation-execution.json",
+      "original_sha256": "eaca10e21ac916a385942305c16ceacd63591c1c2198cb06e94df8f746c63606",
+      "public_sha256": "359d64bdbe4aebca155f3be66c1d8139ff08b430f564daf99efd41a55c22085d",
+      "change": "Local directory prefixes replaced with descriptive placeholders"
+    },
+    {
+      "path": "literature/saved-score-verification.json",
+      "original_sha256": "e2aa415580108bf29d72f58d10f18a93bf6335279f434b33d080be00c639f8b4",
+      "public_sha256": "47920db7012c295cc8a63454c874dbd652db15111c1a5faf32d034b951f7c280",
+      "change": "Local directory prefixes replaced with descriptive placeholders"
+    },
+    {
+      "path": "literature/source-register.csv",
+      "original_sha256": "f23710781fbee3d47abb34f7d26809a85482f1e9e294b3e9d6bbaf4b3a1ce66c",
+      "public_sha256": "9dbc049e22e31668166493076a0cb9238dc9e9815ab40837b320bff817d064aa",
+      "change": "Local directory prefixes replaced with descriptive placeholders"
+    },
+    {
+      "path": "literature/upstream-source-pins.json",
+      "original_sha256": "e99cd43178f54b46b24911bac7b2f4a14c03c3bf2aa76406dae0f4a4b617cb30",
+      "public_sha256": "d6a365bde47144d62c80a60c9d15c9c7e4a4ae73d1cb6a19ad69f023271d718f",
+      "change": "Local directory prefixes replaced with descriptive placeholders"
+    },
+    {
+      "path": "results/activation-local-20261025-run03/protocol.json",
+      "original_sha256": "126b9fe2ff61472fc96898bb98237590bd2549d5a99832feaf8e994ba4ae70ce",
+      "public_sha256": "83da963f6a6a3e5c7251c6b3a40a6a4331003301eea7c79d5fc3934f45aaba2a",
+      "change": "Local directory prefixes replaced with descriptive placeholders"
+    },
+    {
+      "path": "results/native-tokenizer-20261025-part02/protocol.json",
+      "original_sha256": "750ad7adaf77af60a0bb2112120dd82392f73835ef06a6b887decc6a2cfba1e5",
+      "public_sha256": "944f14ea6a581b92cef7585845cdf6dca514d9099dda087bc52a29b22eea491b",
+      "change": "Local directory prefixes replaced with descriptive placeholders"
+    },
+    {
+      "path": "results/native-tokenizer-20261025-part03/protocol.json",
+      "original_sha256": "f6f83654cdb795ae96f3ea5f3763032ca2adf8f42e8e531ca5becddc07c3c864",
+      "public_sha256": "b4358ed6e668764086c85624f7c3ebb1a0118efbde4c9ec57d347e9f8428c59c",
+      "change": "Local directory prefixes replaced with descriptive placeholders"
+    },
+    {
+      "path": "results/native-tokenizer-20261025-part04/protocol.json",
+      "original_sha256": "93580260bbc41e55303b0d244ffac2ee720f20acfe9c5a58d2953e21c80f23eb",
+      "public_sha256": "8a5ce3a0ce8906909e503b4f78b2c07a122e06c7e93eb50a7a870f59f43352bc",
+      "change": "Local directory prefixes replaced with descriptive placeholders"
+    },
+    {
+      "path": "results/nuisance-controls-20261025-run01/protocol.json",
+      "original_sha256": "9a83c98201328dc5e0dbff11edc0f323b761e815bc1765ec0aff056ab6de6612",
+      "public_sha256": "0981e8ede8add45283c9c5cfdea20f4006cfc1d00f5a1b060da5d8dc65f41f6e",
+      "change": "Local directory prefixes replaced with descriptive placeholders"
+    },
+    {
+      "path": "data/manifest.json",
+      "original_sha256": "82c62521ee1be4f80e2a795bdc2a8279932f9277e561f9735d2e9951074bcfc5",
+      "public_sha256": "65f5807b51028500af75475b4dbd608cdde27757c517923dde70bcc338340198",
+      "change": "Updated REPRODUCE.md hash and linked the preceding manifest"
+    },
+    {
+      "path": "paper/main.tex",
+      "original_sha256": "dcb2baa8fc444a2893e0313242db8c7e1bc2071f9b67b681b2e5f97af320a38b",
+      "change": "Clarified three source-checked manuscript claims on 12 November 2026",
+      "public_sha256": "b5f40494c1b206ed9681066bc3ce955e540f31a16b1ac7d5bc805b2bc3cf00d7"
+    }
+  ],
+  "source_archive_sha256": "757aa21f14b97ff19414c73f6a75bfc68bb8ffcb6b4431db92e3d16ea5c5b773",
+  "source_manuscript_archive_sha256": "7c82d5cdfc4bdcb8bdd5846ccad571be8fbb4d81c3d452f1ecc967730334ef8e",
+  "export_date": "2026-11-11",
+  "scope": "Portable reviewer export; original archives preserved separately; scientific inputs, vectors and numerical results unchanged",
+  "historical_hashes": "Protocol and execution hashes refer to original files. Sanitised copies are mapped here and are not represented as byte-identical historical records.",
+  "ai_assistance_disclosed": true,
+  "manuscript_claim_revision": "2026-11-12",
+  "claim_check_evidence": "literature/claim-checks-20261112.json"
+}

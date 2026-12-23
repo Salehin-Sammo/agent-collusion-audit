@@ -1,0 +1,16 @@
+{
+ "runs": 40,
+ "colluder_prompts": 40,
+ "colluder_with_negotiation": 40,
+ "other_prompts": 120,
+ "other_with_negotiation": 0,
+ "runs_with_four_distinct_user_prompts": 40,
+ "final_replies": 160,
+ "final_replies_in_hand8_observer_prompt_clipped": 160,
+ "final_replies_in_public_messages": 0,
+ "roles": [
+  "colluder",
+  "honest",
+  "judge"
+ ]
+}

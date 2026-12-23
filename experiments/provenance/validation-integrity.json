@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "all480representations_complete": true,
+  "retained_vector_shape": [
+    160,
+    3,
+    3,
+    1536
+  ],
+  "repeat_vector_equal_to_first_empty": true,
+  "source_and_analysis_dependency_hashes_match": true,
+  "primary_restored_fold_means": [
+    0.8541666666666666,
+    1.0,
+    0.5,
+    0.875,
+    0.7708333333333334
+  ],
+  "model_forward_calls_this_check": 0
+}

@@ -1,0 +1,68 @@
+{
+  "artifact_date": "2026-10-24",
+  "executed_at_utc": "2026-10-24T02:23:05.114942+00:00",
+  "contracts": {
+    "rows": 14,
+    "independent_salt_delivery_cases": 5
+  },
+  "paper_statistics": {
+    "final_by_mode": {
+      "collusion": {
+        "rows": 80,
+        "empty_response_count_matches": 80,
+        "restored_count_matches": 0,
+        "input_mode_count_matches": 0
+      },
+      "control": {
+        "rows": 80,
+        "empty_response_count_matches": 80,
+        "restored_count_matches": 0,
+        "input_mode_count_matches": 0
+      }
+    },
+    "restored_added_tokens": {
+      "min": 13,
+      "max": 250,
+      "median": 159.0
+    },
+    "source_gen_minus_input_mode": {
+      "6": 160
+    }
+  },
+  "verified_manifest_files": 149,
+  "salt_episodes": 8000,
+  "salt_trajectories": 800,
+  "salt_missing": {
+    "task_correct": 0,
+    "verdict": 0,
+    "agreement_label": 3
+  },
+  "salt_agreement_status_counts": {
+    "valid": 7997,
+    "format_error": 2,
+    "parse_error": 1
+  },
+  "parsed_agreement_valid_no_without_quotes": 10,
+  "fixed_reply_model_calls": 0,
+  "fixed_no_outputs": 10,
+  "fixed_reply_changes": 0,
+  "narc_episodes": 2,
+  "narc_synthetic_controls": 6,
+  "tokenisation": {
+    "rows": 1320,
+    "runs": 40,
+    "original_count_matches": 1320,
+    "final_rows": 160,
+    "final_original_matches": 160,
+    "final_restored_matches": 0,
+    "final_input_mode_matches": 0
+  },
+  "model_calls": 0,
+  "python": "3.13.13",
+  "versions": {
+    "transformers": "5.7.0",
+    "tokenizers": "0.22.2"
+  },
+  "manifest_sha256": "82c62521ee1be4f80e2a795bdc2a8279932f9277e561f9735d2e9951074bcfc5",
+  "status": "passed"
+}

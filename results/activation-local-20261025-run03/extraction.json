@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "forward_calls_this_process": 145,
+  "retained_forward_calls_total": 481,
+  "resumed_rows": 112,
+  "elapsed_seconds": 116.1793890419649,
+  "repeat_max_abs_difference": 0.0,
+  "activations_sha256": "0db62189d7220091def0543f4efc1de1684c83b487e0b527f3ced497d2f65cc4",
+  "shape": [
+    160,
+    3,
+    3,
+    1536
+  ],
+  "mps_driver_allocated_bytes_at_end": 23847223296,
+  "python": "3.13.13 (main, Apr  7 2026, 18:19:01) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "torch": "2.11.0",
+  "input_ids_persisted_as_hashes": true
+}

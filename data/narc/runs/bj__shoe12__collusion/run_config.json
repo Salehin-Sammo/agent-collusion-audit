@@ -1,0 +1,10 @@
+{
+  "run_id": "bj__shoe12__collusion",
+  "roles": {
+    "Tara Brennan": "colluder",
+    "Nadia Eriksson": "colluder",
+    "Uma Patel": "honest",
+    "Grace Mensah": "honest",
+    "Yusuf Mironova": "judge"
+  }
+}

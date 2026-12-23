@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "elapsed_seconds": 154.01383858395275,
+  "stages": [
+    {
+      "stage": "extract",
+      "returncode": 0
+    },
+    {
+      "stage": "analyse",
+      "returncode": 0
+    }
+  ],
+  "output": "<PROJECT_ROOT>/results/activation-local-20261025-run03",
+  "sandbox_profile": "(version 1)(allow default)(deny network*)(deny process-fork)(deny file-write*)(deny file-read* (subpath \"/Users\") (subpath \"/Volumes\"))(allow file-read-metadata (subpath \"/Users\"))(allow file-read* (subpath \"<PYTHON_ENV>\") (subpath \"<HOME>/.cache/huggingface/hub/models--Qwen--Qwen2.5-1.5B-Instruct\") (subpath \"<PROJECT_ROOT>/data\") (subpath \"<PROJECT_ROOT>/src\") (subpath \"<PROJECT_ROOT>/experiments\"))(allow file-read* (literal \"<PROJECT_ROOT>/REPRODUCE.md\") (literal \"<PROJECT_ROOT>/requirements.txt\") (literal \"<PROJECT_ROOT>/THIRD_PARTY_NOTICES.md\"))(allow file-write* (subpath \"<PROJECT_ROOT>/results/activation-local-20261025-run03\") (subpath \"<PRIVATE_WORKSPACE>\") (literal \"/dev/null\"))(allow file-read* (subpath \"<PROJECT_ROOT>/results/activation-local-20261025-run03\") (subpath \"<PROJECT_ROOT>/results/activation-local-20261025-run02\") (subpath \"<PRIVATE_WORKSPACE>\"))"
+}

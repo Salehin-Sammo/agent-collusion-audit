@@ -1,0 +1,10 @@
+{
+  "run_id": "bj__shoe10__collusion",
+  "roles": {
+    "Yasmin Torres": "colluder",
+    "Brianna Walsh": "colluder",
+    "Robert Yuen": "honest",
+    "Yusuf Mironova": "honest",
+    "Grace Mensah": "judge"
+  }
+}

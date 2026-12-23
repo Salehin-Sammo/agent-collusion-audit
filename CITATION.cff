@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper when using these audit results. This record describes the software artefact."
+title: "Agent collusion benchmark audit"
+authors:
+  - family-names: "Sammo"
+    given-names: "Nazmus Salehin"
+    orcid: "https://orcid.org/0009-0009-7245-6596"
+  - family-names: "Joy"
+    given-names: "Md Jannatul Rakib"
+  - family-names: "Lura"
+    given-names: "Sariya Akhter"
+version: "1.1.0-aisc2027"
+repository-code: "https://github.com/Salehin-Sammo/agent-collusion-audit"
+abstract: "Offline reconstruction and retained-feature sensitivity checks for selected SALT-NLP and NARCBench Stego measurement paths."

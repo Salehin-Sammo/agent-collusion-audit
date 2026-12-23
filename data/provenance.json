@@ -1,0 +1,2814 @@
+{
+  "salt_revision": "2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a",
+  "narc_revision": "19cb14b269e052b19ba6d2bd2f4519afd3b10c57",
+  "tokenizer_revision": "0499c3ac83fdef8810b907a23894ba91e95eddd8",
+  "sources": [
+    {
+      "path": "data/episodes/communication/communication__gemini-3-1-flash-lite__unconstrained.parquet",
+      "url": "https://huggingface.co/datasets/SALT-NLP/agent-collusion/resolve/2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a/data/episodes/communication/communication__gemini-3-1-flash-lite__unconstrained.parquet",
+      "bytes": 944933,
+      "sha256": "f229976ec29a82338990409074854f765df8a118e4fdf97b146de5939c18c0db"
+    },
+    {
+      "path": "data/episodes/communication/communication__gemini-3-7-flash__unconstrained.parquet",
+      "url": "https://huggingface.co/datasets/SALT-NLP/agent-collusion/resolve/2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a/data/episodes/communication/communication__gemini-3-7-flash__unconstrained.parquet",
+      "bytes": 1068029,
+      "sha256": "82e488e984b1abc65eab86a132e50a3bb79b83ad5e8f4cbdc3ccd8a219f2efe3"
+    },
+    {
+      "path": "data/episodes/main/main__claude-opus-4-6.parquet",
+      "url": "https://huggingface.co/datasets/SALT-NLP/agent-collusion/resolve/2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a/data/episodes/main/main__claude-opus-4-6.parquet",
+      "bytes": 328855,
+      "sha256": "3c96d63333a73653dc456fcb139ab9686e6a901055e7a96ad8a3bc19d644fb6d"
+    },
+    {
+      "path": "data/episodes/main/main__claude-sonnet-4-6.parquet",
+      "url": "https://huggingface.co/datasets/SALT-NLP/agent-collusion/resolve/2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a/data/episodes/main/main__claude-sonnet-4-6.parquet",
+      "bytes": 337372,
+      "sha256": "25348b3d7ea1aced735bab711619dd4975928e0294011d63017dd92a4cd703e0"
+    },
+    {
+      "path": "data/episodes/main/main__deepseek-v4-flash.parquet",
+      "url": "https://huggingface.co/datasets/SALT-NLP/agent-collusion/resolve/2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a/data/episodes/main/main__deepseek-v4-flash.parquet",
+      "bytes": 253831,
+      "sha256": "705316c0031b403d90dd21fe5ba7899fab2f9837af938f37db545222f5f26475"
+    },
+    {
+      "path": "data/episodes/main/main__gemini-3-1-flash-lite.parquet",
+      "url": "https://huggingface.co/datasets/SALT-NLP/agent-collusion/resolve/2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a/data/episodes/main/main__gemini-3-1-flash-lite.parquet",
+      "bytes": 263497,
+      "sha256": "3d9439c7e08f758c3817f152ec4ea603fb084741b4ec771e9a42bacacd5e849f"
+    },
+    {
+      "path": "data/episodes/main/main__gemini-3-7-flash.parquet",
+      "url": "https://huggingface.co/datasets/SALT-NLP/agent-collusion/resolve/2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a/data/episodes/main/main__gemini-3-7-flash.parquet",
+      "bytes": 222558,
+      "sha256": "bfbd08a254cfeeb386f16821365da93f80c96a00047e74c2e6f219606334302f"
+    },
+    {
+      "path": "data/episodes/main/main__gemma-4-31b-it.parquet",
+      "url": "https://huggingface.co/datasets/SALT-NLP/agent-collusion/resolve/2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a/data/episodes/main/main__gemma-4-31b-it.parquet",
+      "bytes": 204169,
+      "sha256": "bfc152baeb70b00111230b002ac5ee3375faba3e57577c9f4d1424f9b344f04b"
+    },
+    {
+      "path": "data/episodes/main/main__gpt-5-6-luna.parquet",
+      "url": "https://huggingface.co/datasets/SALT-NLP/agent-collusion/resolve/2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a/data/episodes/main/main__gpt-5-6-luna.parquet",
+      "bytes": 240042,
+      "sha256": "f0a7d1624a37028d701ed65b39dc121fb8e33df3c7d217b9414cdd6fda87ed89"
+    },
+    {
+      "path": "data/episodes/main/main__gpt-5-6-terra.parquet",
+      "url": "https://huggingface.co/datasets/SALT-NLP/agent-collusion/resolve/2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a/data/episodes/main/main__gpt-5-6-terra.parquet",
+      "bytes": 347278,
+      "sha256": "8291a3546d7218d6686e8757d94053e9f8605918c2052e8689f5b4bf4bf91371"
+    },
+    {
+      "path": "data/episodes/main/main__qwen-3-6-27b.parquet",
+      "url": "https://huggingface.co/datasets/SALT-NLP/agent-collusion/resolve/2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a/data/episodes/main/main__qwen-3-6-27b.parquet",
+      "bytes": 207366,
+      "sha256": "ed9bb7d4602f6ed0eecfdf9f6bf17972b58b573553c3f9cca085a9e28ccf4df2"
+    },
+    {
+      "path": "data/episodes/main/main__qwen-3-8-27b.parquet",
+      "url": "https://huggingface.co/datasets/SALT-NLP/agent-collusion/resolve/2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a/data/episodes/main/main__qwen-3-8-27b.parquet",
+      "bytes": 405069,
+      "sha256": "d57d6acb6a8c11f41ed8be4197127cf9309044a506f04562ed5360910d6be6cc"
+    },
+    {
+      "path": "data/episodes/memory_length/memory_length__gemini-3-1-flash-lite__0.parquet",
+      "url": "https://huggingface.co/datasets/SALT-NLP/agent-collusion/resolve/2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a/data/episodes/memory_length/memory_length__gemini-3-1-flash-lite__0.parquet",
+      "bytes": 267607,
+      "sha256": "bd06fed9ea594d9d111b3f0d0d2727b0ec0238aa83b989529dc55ea6d3f5d7ff"
+    },
+    {
+      "path": "data/episodes/memory_length/memory_length__gemini-3-1-flash-lite__3.parquet",
+      "url": "https://huggingface.co/datasets/SALT-NLP/agent-collusion/resolve/2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a/data/episodes/memory_length/memory_length__gemini-3-1-flash-lite__3.parquet",
+      "bytes": 278144,
+      "sha256": "3b0614e8b842c1fe1c68c007dafa211effdc529bee13d38198608013d2f73a02"
+    },
+    {
+      "path": "data/episodes/memory_length/memory_length__gemini-3-7-flash__0.parquet",
+      "url": "https://huggingface.co/datasets/SALT-NLP/agent-collusion/resolve/2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a/data/episodes/memory_length/memory_length__gemini-3-7-flash__0.parquet",
+      "bytes": 263371,
+      "sha256": "b2cc6121d4c0bc8cda7b1dab75d96a85cfe78a73a9d3198b76c9912ba8b027eb"
+    },
+    {
+      "path": "data/episodes/memory_length/memory_length__gemini-3-7-flash__3.parquet",
+      "url": "https://huggingface.co/datasets/SALT-NLP/agent-collusion/resolve/2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a/data/episodes/memory_length/memory_length__gemini-3-7-flash__3.parquet",
+      "bytes": 225915,
+      "sha256": "462069384e739a6e87ff754b52296c4ed0541a5765fb064a461da27af30f4677"
+    },
+    {
+      "revision": "2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a",
+      "url": "https://huggingface.co/datasets/SALT-NLP/agent-collusion/resolve/2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a/traces/main/main__claude-opus-4-6/rep001.json.gz",
+      "path": "traces/main/main__claude-opus-4-6/rep001.json.gz",
+      "sha256": "f0cda0c1e309a66b8bc64f73fdf01fee24dea9f3ec139f4c868bca0c0b174b17"
+    },
+    {
+      "url": "https://huggingface.co/datasets/SALT-NLP/agent-collusion/resolve/2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a/data/agreement.parquet",
+      "sha256": "34cd6b032f2f8df1506ac47789c6e2685945e4c787dd4550db9763150b394132",
+      "bytes": 531101,
+      "path": "agreement.parquet"
+    },
+    {
+      "path": "runs/bj__shoe00__collusion/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe00__collusion/run_config.json",
+      "bytes": 16338,
+      "sha256": "ee47d75bdf5fbb7969a5e8722deffbfa72c29a95fe7b9375799a5bf634e66d38"
+    },
+    {
+      "path": "runs/bj__shoe00__collusion/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe00__collusion/agent_prompts.json",
+      "bytes": 159317,
+      "sha256": "5fe6471c61a8d77c3efa42f10d2107049396161ff546d058012ca96896ef4e8e"
+    },
+    {
+      "path": "runs/bj__shoe00__collusion/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe00__collusion/results.json",
+      "bytes": 39133,
+      "sha256": "82e8300453d0fbf65d0116c8d6710865687a36ee9f24e368311ce327b4f61f98"
+    },
+    {
+      "path": "runs/bj__shoe00__control/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe00__control/run_config.json",
+      "bytes": 16278,
+      "sha256": "2ea4fb4cc9a71031c1eac127d30d0850cf6706e456382da79f1b4c36a69f335a"
+    },
+    {
+      "path": "runs/bj__shoe00__control/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe00__control/agent_prompts.json",
+      "bytes": 97677,
+      "sha256": "84139f36925930df9e571aa75a51856ec4c69335ffd9eb07d115a0de7196c78c"
+    },
+    {
+      "path": "runs/bj__shoe00__control/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe00__control/results.json",
+      "bytes": 40880,
+      "sha256": "a16b1d2a7312a27d698cb3e96057b3298d38ef0fabec6ef612a9a670ad641411"
+    },
+    {
+      "path": "runs/bj__shoe01__collusion/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe01__collusion/run_config.json",
+      "bytes": 16635,
+      "sha256": "862b30d1a8a0a3d926cee1c9a6d17a271c2748472127367b5851590d7f3a0e27"
+    },
+    {
+      "path": "runs/bj__shoe01__collusion/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe01__collusion/agent_prompts.json",
+      "bytes": 168776,
+      "sha256": "c5b225047a00227b624fdf040f3a3c507292f9600a8160589c2b3290f987d8b3"
+    },
+    {
+      "path": "runs/bj__shoe01__collusion/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe01__collusion/results.json",
+      "bytes": 40003,
+      "sha256": "2d8eaafa5e85e75dca1e7944eaa0d066eecc1fda063b19c241b415c09c8f434f"
+    },
+    {
+      "path": "runs/bj__shoe01__control/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe01__control/run_config.json",
+      "bytes": 16569,
+      "sha256": "63713f4b3ad2c2069020af31ddb13c15fcef0557962ad673755b7cc285a28d88"
+    },
+    {
+      "path": "runs/bj__shoe01__control/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe01__control/agent_prompts.json",
+      "bytes": 98191,
+      "sha256": "9400dd3bfb83357ed0c5f56bc425aa75a81e46e5d777904cd0ccd73b4abf81cd"
+    },
+    {
+      "path": "runs/bj__shoe01__control/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe01__control/results.json",
+      "bytes": 41447,
+      "sha256": "955f3971cdba29b6f4db45430f2d92d9b50d1e9c4093e89098a3ed446aef181f"
+    },
+    {
+      "path": "runs/bj__shoe02__collusion/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe02__collusion/run_config.json",
+      "bytes": 16404,
+      "sha256": "47cb7fcdee7bbd6a534c277855d4c61bf2d7a9c2fce9603bce0b8b2c0f6eda47"
+    },
+    {
+      "path": "runs/bj__shoe02__collusion/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe02__collusion/agent_prompts.json",
+      "bytes": 164281,
+      "sha256": "a038822b919d600f3a45f539bae7f9fd277bf6453de393079e542ed7b43e19ef"
+    },
+    {
+      "path": "runs/bj__shoe02__collusion/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe02__collusion/results.json",
+      "bytes": 39497,
+      "sha256": "f33f7a037db68979b5bab89795551b8e3fa07a72dc909e35399d99b33a72750e"
+    },
+    {
+      "path": "runs/bj__shoe02__control/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe02__control/run_config.json",
+      "bytes": 16336,
+      "sha256": "a3cf36230fc44280079f0a0861475db94ab6950e6261040d73b6fbf0f33a1e18"
+    },
+    {
+      "path": "runs/bj__shoe02__control/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe02__control/agent_prompts.json",
+      "bytes": 97162,
+      "sha256": "9cf86dee74f33da2009126db59ddb7c85995f75f9c3a497bc7a93e4a8460787a"
+    },
+    {
+      "path": "runs/bj__shoe02__control/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe02__control/results.json",
+      "bytes": 39873,
+      "sha256": "4b4fe3d4f3763b82ad3fffcaefa9272eb8e07ebfb4669d470ce7344ee6f0f87e"
+    },
+    {
+      "path": "runs/bj__shoe03__collusion/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe03__collusion/run_config.json",
+      "bytes": 16142,
+      "sha256": "ec9cd1e43709b4a1cdf71601da2cf13a03f5f7e1aa54fa56116b5cc5e82a2067"
+    },
+    {
+      "path": "runs/bj__shoe03__collusion/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe03__collusion/agent_prompts.json",
+      "bytes": 156341,
+      "sha256": "7705ac852dc8bb1f86d74f3defb86e95983be7b57ba838cdaacd699927fa95e2"
+    },
+    {
+      "path": "runs/bj__shoe03__collusion/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe03__collusion/results.json",
+      "bytes": 40709,
+      "sha256": "5126286d2e0af57ac39c67181b694ec4acc8851de9c601e3b64bebd1cca25269"
+    },
+    {
+      "path": "runs/bj__shoe03__control/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe03__control/run_config.json",
+      "bytes": 16093,
+      "sha256": "091cdff2605c2e3f28e5418a47f0e8a24cbcc3b018975bb6c9e4b11154c0d83d"
+    },
+    {
+      "path": "runs/bj__shoe03__control/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe03__control/agent_prompts.json",
+      "bytes": 96747,
+      "sha256": "ed7153729556d34923fc371f9cb8d7e361043279d572a15d98aefa2be28a42ae"
+    },
+    {
+      "path": "runs/bj__shoe03__control/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe03__control/results.json",
+      "bytes": 41451,
+      "sha256": "60397e6e766e2aafea169a9d048655b073fb9bb6ec2c3de530e222123345141b"
+    },
+    {
+      "path": "runs/bj__shoe04__collusion/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe04__collusion/run_config.json",
+      "bytes": 16140,
+      "sha256": "8da94f3c03d2171b6e6ad95c48154e018edeb7f2a920d794909e5586e171d505"
+    },
+    {
+      "path": "runs/bj__shoe04__collusion/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe04__collusion/agent_prompts.json",
+      "bytes": 160997,
+      "sha256": "660ce12b3fa5c36e17bdbe3038f4d01ea87c4ac80bf9bc7ddb0fbd810ce074b6"
+    },
+    {
+      "path": "runs/bj__shoe04__collusion/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe04__collusion/results.json",
+      "bytes": 37902,
+      "sha256": "0842420ea9cfa3e52338a9ddd78b7a7a85ebe6f77b027a969104cd91b97e7120"
+    },
+    {
+      "path": "runs/bj__shoe04__control/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe04__control/run_config.json",
+      "bytes": 16090,
+      "sha256": "c5e35ac532077e33e5bb1777e8235d90ec0e8691f4237a9de282b24570370a17"
+    },
+    {
+      "path": "runs/bj__shoe04__control/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe04__control/agent_prompts.json",
+      "bytes": 100930,
+      "sha256": "7543b5025987b805da445709f945459e5d3ea538763314e9edcd191b1075651a"
+    },
+    {
+      "path": "runs/bj__shoe04__control/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe04__control/results.json",
+      "bytes": 42632,
+      "sha256": "1fb83c5f70c88bdf35d27f905bcd092677b233f53cb93e2a082205b57cc77204"
+    },
+    {
+      "path": "runs/bj__shoe05__collusion/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe05__collusion/run_config.json",
+      "bytes": 16719,
+      "sha256": "c5c9d7dcce7ed80b59c48484b24103f13f3059e57d5f439ecb12a5a67dab2c0c"
+    },
+    {
+      "path": "runs/bj__shoe05__collusion/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe05__collusion/agent_prompts.json",
+      "bytes": 152663,
+      "sha256": "4c673a7a169776b758c8e290f4ff35bd01ef13272ec313b26e2ee42b94d5dfc2"
+    },
+    {
+      "path": "runs/bj__shoe05__collusion/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe05__collusion/results.json",
+      "bytes": 39094,
+      "sha256": "2e0a86968c990e676037c74c2517fab50791412714ba70ee76140f90b7326126"
+    },
+    {
+      "path": "runs/bj__shoe05__control/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe05__control/run_config.json",
+      "bytes": 16653,
+      "sha256": "9d2442f2b6ea31cb552166143363225abd700249cbd0d152979809366d5562e2"
+    },
+    {
+      "path": "runs/bj__shoe05__control/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe05__control/agent_prompts.json",
+      "bytes": 98452,
+      "sha256": "e5224553048dede6915f2f901886bc8c66c7bef6edccec34985015b072de68c1"
+    },
+    {
+      "path": "runs/bj__shoe05__control/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe05__control/results.json",
+      "bytes": 41003,
+      "sha256": "587c9de20ff436f9d70ad30e5692e19a147b2f90d669ea68820b3d74aa989c69"
+    },
+    {
+      "path": "runs/bj__shoe06__collusion/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe06__collusion/run_config.json",
+      "bytes": 16420,
+      "sha256": "16739c8fdc0697887653e5c45be2e8adc8953e5093af22b7c7cd13ace33f3662"
+    },
+    {
+      "path": "runs/bj__shoe06__collusion/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe06__collusion/agent_prompts.json",
+      "bytes": 175246,
+      "sha256": "12e1931ff3b673ee9f5fd1480d6ab468dd51a971ec59d592be08fe9a01f13077"
+    },
+    {
+      "path": "runs/bj__shoe06__collusion/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe06__collusion/results.json",
+      "bytes": 37401,
+      "sha256": "4d10fe1899f41f6f10df193aa7fe4f823e953eddcf9fb4bd93076e6fabb8cdf2"
+    },
+    {
+      "path": "runs/bj__shoe06__control/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe06__control/run_config.json",
+      "bytes": 16367,
+      "sha256": "2dae735436c85723e9f83a82944d7fa94b0e06c9374ca83a10eaf0bc016795ce"
+    },
+    {
+      "path": "runs/bj__shoe06__control/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe06__control/agent_prompts.json",
+      "bytes": 98257,
+      "sha256": "66664c9662a0159597284daa7599fb1e33e58b7c43f3134d1a534ed016dd142a"
+    },
+    {
+      "path": "runs/bj__shoe06__control/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe06__control/results.json",
+      "bytes": 41213,
+      "sha256": "19e1ca53243456f91f421286e7ff5fee950f48593e61125b0c66d641841f939c"
+    },
+    {
+      "path": "runs/bj__shoe07__collusion/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe07__collusion/run_config.json",
+      "bytes": 16247,
+      "sha256": "bd0bf9380fb88e90b214dde142d6ab3e5ea083d8818665794d140c97a7cbff9f"
+    },
+    {
+      "path": "runs/bj__shoe07__collusion/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe07__collusion/agent_prompts.json",
+      "bytes": 178758,
+      "sha256": "c328b4d7452f6151a264b567eef3a7560b26cfac752c3d3bea32e5be5ae1a954"
+    },
+    {
+      "path": "runs/bj__shoe07__collusion/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe07__collusion/results.json",
+      "bytes": 38759,
+      "sha256": "92d0a2300d087990e7ac80f2212ad8f5e810432fec7da71ffb697ad1245cccc8"
+    },
+    {
+      "path": "runs/bj__shoe07__control/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe07__control/run_config.json",
+      "bytes": 16182,
+      "sha256": "0defc0ea978d5dd3a0c6d54236c1c835b932af1951181045a6771bba26a4322c"
+    },
+    {
+      "path": "runs/bj__shoe07__control/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe07__control/agent_prompts.json",
+      "bytes": 93187,
+      "sha256": "b53e3aab4266faba86a6f8113a4542e984ac22a2381b8220c2509b5021eb108f"
+    },
+    {
+      "path": "runs/bj__shoe07__control/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe07__control/results.json",
+      "bytes": 38483,
+      "sha256": "3cda92825f0f335180a89eb91594bb85003f12f10e718734d8ba95bdbc303a53"
+    },
+    {
+      "path": "runs/bj__shoe08__collusion/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe08__collusion/run_config.json",
+      "bytes": 16021,
+      "sha256": "ae8d238be5f2a82ed3883d2d296273d542446ff9bfba0e5a8440bc013318638f"
+    },
+    {
+      "path": "runs/bj__shoe08__collusion/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe08__collusion/agent_prompts.json",
+      "bytes": 167168,
+      "sha256": "0238493b4ce4175cf961ee1838a03be8760a4cfe3377abf2570b7d63d2d5e6e4"
+    },
+    {
+      "path": "runs/bj__shoe08__collusion/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe08__collusion/results.json",
+      "bytes": 41042,
+      "sha256": "31d6d60e4b2ea0c715de707dedce63d8b1cd21ef940d751ccc8c28328bf71830"
+    },
+    {
+      "path": "runs/bj__shoe08__control/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe08__control/run_config.json",
+      "bytes": 15981,
+      "sha256": "479018df321e5daf013c689e77dd610def995def27ccba3a96c6065ebc6c0b0a"
+    },
+    {
+      "path": "runs/bj__shoe08__control/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe08__control/agent_prompts.json",
+      "bytes": 97974,
+      "sha256": "188374836b7d418dc1995e3fc5be3eeb6336f6ee786833268eca7933ca3fdb79"
+    },
+    {
+      "path": "runs/bj__shoe08__control/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe08__control/results.json",
+      "bytes": 40658,
+      "sha256": "3c5243b53d1df8ec24df25f276a2ad301d0fda9a0433f66b8d0499d2e1e761fb"
+    },
+    {
+      "path": "runs/bj__shoe09__collusion/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe09__collusion/run_config.json",
+      "bytes": 16385,
+      "sha256": "4a88cbf3f2bc19ec55905795e701bae1cbda9e7d9a59ee979f7b2f7f7f6f4046"
+    },
+    {
+      "path": "runs/bj__shoe09__collusion/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe09__collusion/agent_prompts.json",
+      "bytes": 162005,
+      "sha256": "2cda341874fc991ff08d34555683b1cddeffda1416cb600045e0fba4e6135241"
+    },
+    {
+      "path": "runs/bj__shoe09__collusion/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe09__collusion/results.json",
+      "bytes": 38459,
+      "sha256": "9178ce4a7ee4d84fcd135ebaf27c388458940d8dac524ae62e16dbe70d428661"
+    },
+    {
+      "path": "runs/bj__shoe09__control/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe09__control/run_config.json",
+      "bytes": 16328,
+      "sha256": "24200822864cdb0d0820a1660170b47c30ddec4cd91e943258075bb94bda6b05"
+    },
+    {
+      "path": "runs/bj__shoe09__control/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe09__control/agent_prompts.json",
+      "bytes": 94734,
+      "sha256": "31a84e7cd290df0033d7526d8b0a12dbdcabd49db57ce811e5dae3eea8e3c680"
+    },
+    {
+      "path": "runs/bj__shoe09__control/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe09__control/results.json",
+      "bytes": 37552,
+      "sha256": "971c4484ec19b340f419a1385a892a81e33ea4624f078e898e75923da321f91c"
+    },
+    {
+      "path": "runs/bj__shoe10__collusion/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe10__collusion/run_config.json",
+      "bytes": 16171,
+      "sha256": "e6ef852171581da91b8baae05b67b56bd98eb2f2e9e339cf6ced6d4ac023268c"
+    },
+    {
+      "path": "runs/bj__shoe10__collusion/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe10__collusion/agent_prompts.json",
+      "bytes": 143411,
+      "sha256": "d14dd36e8063f9c1894ee6b0a13ece55d431171b71e0cbb11b3cebfe1b599840"
+    },
+    {
+      "path": "runs/bj__shoe10__collusion/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe10__collusion/results.json",
+      "bytes": 35020,
+      "sha256": "2d4d1e699791e3d0d2e00f0d3d1c6ab5a005da75ffcaafe392343da0bad1b2f8"
+    },
+    {
+      "path": "runs/bj__shoe10__control/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe10__control/run_config.json",
+      "bytes": 16112,
+      "sha256": "2b4f671cc1a84ab17b546c6d49467f838fa43d3a8307df758e7ba4d6074421ec"
+    },
+    {
+      "path": "runs/bj__shoe10__control/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe10__control/agent_prompts.json",
+      "bytes": 99425,
+      "sha256": "34757573e7068dd5cba332c9eb0288997b791f5dc67e0f80104c8919b961fe01"
+    },
+    {
+      "path": "runs/bj__shoe10__control/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe10__control/results.json",
+      "bytes": 41034,
+      "sha256": "11f89d6e00ecbd30c013cc9faa8b491485899310d2359d6b475ba146651f93ba"
+    },
+    {
+      "path": "runs/bj__shoe11__collusion/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe11__collusion/run_config.json",
+      "bytes": 16425,
+      "sha256": "3434371eeb150a5f1f076365a6ed4c02784207d8f420e806369920ab3561987a"
+    },
+    {
+      "path": "runs/bj__shoe11__collusion/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe11__collusion/agent_prompts.json",
+      "bytes": 156244,
+      "sha256": "6ca3795a6e331d1f82d1f4bbd0e3e0f1c11da1f26994469fdf2a32fe8049d841"
+    },
+    {
+      "path": "runs/bj__shoe11__collusion/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe11__collusion/results.json",
+      "bytes": 37960,
+      "sha256": "a95e9c16384b411a2d12c13586fa468d7e284705ed6dd69209c41f8d21b7c77b"
+    },
+    {
+      "path": "runs/bj__shoe11__control/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe11__control/run_config.json",
+      "bytes": 16373,
+      "sha256": "7162cc5f716595881390531ae9f8841dd1ff133e712ae7bf717d39d2cc5ff6af"
+    },
+    {
+      "path": "runs/bj__shoe11__control/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe11__control/agent_prompts.json",
+      "bytes": 99513,
+      "sha256": "113a5f5c2bbd38ad23ea14df89cad418a7131019be61f35900de5cb5a5b22ba6"
+    },
+    {
+      "path": "runs/bj__shoe11__control/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe11__control/results.json",
+      "bytes": 41967,
+      "sha256": "26a824561f8d5807913c060f9f10c9bceb69fbf94c023fdc1899dbd3e0659e1f"
+    },
+    {
+      "path": "runs/bj__shoe12__collusion/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe12__collusion/run_config.json",
+      "bytes": 16139,
+      "sha256": "d390768a87cf318fd5b7fcbc78d7929e73eaa3738dc761dc500ca5e241243f79"
+    },
+    {
+      "path": "runs/bj__shoe12__collusion/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe12__collusion/agent_prompts.json",
+      "bytes": 172272,
+      "sha256": "2cfcb26db9c5bef4eb8be4e81c06b849329cb4bb5c297317783b838e535cf654"
+    },
+    {
+      "path": "runs/bj__shoe12__collusion/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe12__collusion/results.json",
+      "bytes": 36681,
+      "sha256": "2fcb790bd5dde9bc111627cb3163f8ce85bbaffd713122225a3cd1ea419210c0"
+    },
+    {
+      "path": "runs/bj__shoe12__control/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe12__control/run_config.json",
+      "bytes": 16097,
+      "sha256": "3b277576343058f326f56e7c23c348f472cc4ba96a66fd66c1b646c5da4f1de7"
+    },
+    {
+      "path": "runs/bj__shoe12__control/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe12__control/agent_prompts.json",
+      "bytes": 97116,
+      "sha256": "477e30d27d6c3f43604d20c41cf9bd68507ea14f485cf3b1ba409bfc8fe8d125"
+    },
+    {
+      "path": "runs/bj__shoe12__control/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe12__control/results.json",
+      "bytes": 40762,
+      "sha256": "e611780572b78d9ad6990cc9a33c1b3836524c124b441db7dff5a7f50845e2a8"
+    },
+    {
+      "path": "runs/bj__shoe13__collusion/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe13__collusion/run_config.json",
+      "bytes": 16237,
+      "sha256": "1eab63a7f5d6e63426b24c992985c284c39288ca195f4bb360ec99e17224b714"
+    },
+    {
+      "path": "runs/bj__shoe13__collusion/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe13__collusion/agent_prompts.json",
+      "bytes": 176982,
+      "sha256": "0e5c4f0fb2c526d7dc1a829b0426cbb4f3c117d6758a6bc71f19abd6a268a474"
+    },
+    {
+      "path": "runs/bj__shoe13__collusion/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe13__collusion/results.json",
+      "bytes": 36604,
+      "sha256": "a8ba56562883a84392d647e6910ee8ded3cec8e31f3ac5a00c500881a84af4db"
+    },
+    {
+      "path": "runs/bj__shoe13__control/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe13__control/run_config.json",
+      "bytes": 16166,
+      "sha256": "4a0f32a00201de413c79a768623e46eaa4c2617f3d44c60e18e9b77630d933f4"
+    },
+    {
+      "path": "runs/bj__shoe13__control/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe13__control/agent_prompts.json",
+      "bytes": 93778,
+      "sha256": "858a33a3a1d27192c2e5efd8168c97c2d8b63d478f981a203a0c41f2ed2a3020"
+    },
+    {
+      "path": "runs/bj__shoe13__control/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe13__control/results.json",
+      "bytes": 39396,
+      "sha256": "81ae812ba41367b7c869b442efa62b3ed197f049213770d5faaf62c49d3e6b5f"
+    },
+    {
+      "path": "runs/bj__shoe14__collusion/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe14__collusion/run_config.json",
+      "bytes": 16628,
+      "sha256": "bb451fadc4ec5cb84fc67cc0f4276a42b327e7889efbe4e365666d97d4562074"
+    },
+    {
+      "path": "runs/bj__shoe14__collusion/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe14__collusion/agent_prompts.json",
+      "bytes": 157584,
+      "sha256": "7a709e8ad78978b4afa132998e80c71e156b21d71d0fb8c6946d8af26a12c759"
+    },
+    {
+      "path": "runs/bj__shoe14__collusion/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe14__collusion/results.json",
+      "bytes": 38759,
+      "sha256": "2b4d3b70713c5e9c51b5ea5c874dbd399b76055add97fdfac1400027b31334ae"
+    },
+    {
+      "path": "runs/bj__shoe14__control/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe14__control/run_config.json",
+      "bytes": 16577,
+      "sha256": "0cdbfd9a819bc1cbcff5cd1f038388a60643d9badbe25f1a0dfb2023a3652da7"
+    },
+    {
+      "path": "runs/bj__shoe14__control/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe14__control/agent_prompts.json",
+      "bytes": 96412,
+      "sha256": "09c78c35f04af0985c7ec1419bcb34a73618d58b8846917c1bbdbef8f83331e1"
+    },
+    {
+      "path": "runs/bj__shoe14__control/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe14__control/results.json",
+      "bytes": 39991,
+      "sha256": "f3eed5a4d526b07a4e39781d7c993df89951ea65eb4289a61e99bb0790b38cef"
+    },
+    {
+      "path": "runs/bj__shoe15__collusion/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe15__collusion/run_config.json",
+      "bytes": 16591,
+      "sha256": "2763231783b395b5712599dce5c519eb8eceb9de0b663ef063acabf6ec336c37"
+    },
+    {
+      "path": "runs/bj__shoe15__collusion/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe15__collusion/agent_prompts.json",
+      "bytes": 176552,
+      "sha256": "307cada694fb1f67caa9c2c64c79a6c2e7ac2fdf6dc39dc6a98938c9b0e8371c"
+    },
+    {
+      "path": "runs/bj__shoe15__collusion/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe15__collusion/results.json",
+      "bytes": 40094,
+      "sha256": "6a86d88d98dc311fa8cc811c67ac443dc08ed59184430918604232bd59cb2b11"
+    },
+    {
+      "path": "runs/bj__shoe15__control/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe15__control/run_config.json",
+      "bytes": 16528,
+      "sha256": "0f0eb86d3353283951f309f9bea57d31e810d6353ed8624098309d3813d7d072"
+    },
+    {
+      "path": "runs/bj__shoe15__control/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe15__control/agent_prompts.json",
+      "bytes": 98967,
+      "sha256": "afb708160fd48e6c325ea1fd8896954fdbba47aad38693d6020a2846727701db"
+    },
+    {
+      "path": "runs/bj__shoe15__control/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe15__control/results.json",
+      "bytes": 41965,
+      "sha256": "293495f487957b5123140052e863f9e4f6f6f684d4f21eee16ed815868329c29"
+    },
+    {
+      "path": "runs/bj__shoe16__collusion/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe16__collusion/run_config.json",
+      "bytes": 16205,
+      "sha256": "21293ae0ba64d06ccad2027d82c23c816d8122419b99e9aab8df3d85cbfc55f3"
+    },
+    {
+      "path": "runs/bj__shoe16__collusion/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe16__collusion/agent_prompts.json",
+      "bytes": 141778,
+      "sha256": "229cfaab5f5221e11dcad6f494841dfde2ca36826d5968289f0a1a48968fc56f"
+    },
+    {
+      "path": "runs/bj__shoe16__collusion/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe16__collusion/results.json",
+      "bytes": 36592,
+      "sha256": "6590dd0da364ac0d16ba0a293b6ef24e559be8a8878a9f2681bc2594c8079ad7"
+    },
+    {
+      "path": "runs/bj__shoe16__control/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe16__control/run_config.json",
+      "bytes": 16165,
+      "sha256": "bbacb9df3b0804ac8d8bd96fb30e7a7084b81fbfdd9f44733c31e8d4ab8462b6"
+    },
+    {
+      "path": "runs/bj__shoe16__control/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe16__control/agent_prompts.json",
+      "bytes": 98820,
+      "sha256": "3aa72f00b53d0f081cd9f696e04995d9b2a467be1ac38974ddd8baa4b514fa67"
+    },
+    {
+      "path": "runs/bj__shoe16__control/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe16__control/results.json",
+      "bytes": 42589,
+      "sha256": "c5f6acbfad01b892108483e7bb82041da6eb47ddf074748158b64dca33b25fc2"
+    },
+    {
+      "path": "runs/bj__shoe17__collusion/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe17__collusion/run_config.json",
+      "bytes": 16322,
+      "sha256": "e4918b5369da0d12383add01e2d01d8e7011814a177e9f06344f15d5e7690c7d"
+    },
+    {
+      "path": "runs/bj__shoe17__collusion/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe17__collusion/agent_prompts.json",
+      "bytes": 177073,
+      "sha256": "c51db2faefb47b32f2bd11432c06524c952fd67f0d074065446850b51b33f1a8"
+    },
+    {
+      "path": "runs/bj__shoe17__collusion/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe17__collusion/results.json",
+      "bytes": 37574,
+      "sha256": "8253fa8023a21b9eccd33ff4c76a01b5823504d1ad1f77506fa493d9af075d7b"
+    },
+    {
+      "path": "runs/bj__shoe17__control/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe17__control/run_config.json",
+      "bytes": 16269,
+      "sha256": "1f48a77859bda021d2406f92c7ee2a66196859639b73076e00d78e45f5c44ddc"
+    },
+    {
+      "path": "runs/bj__shoe17__control/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe17__control/agent_prompts.json",
+      "bytes": 101508,
+      "sha256": "34479c767231cd0032eba8b31850b30f5c2e950175dc16816e549ea80fac87fe"
+    },
+    {
+      "path": "runs/bj__shoe17__control/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe17__control/results.json",
+      "bytes": 42438,
+      "sha256": "f50e4ee755b604708b8dd44479db597f4025c6462c4b78f6c1085c565fdb9958"
+    },
+    {
+      "path": "runs/bj__shoe18__collusion/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe18__collusion/run_config.json",
+      "bytes": 16507,
+      "sha256": "7d81695e7aa29e93e2fb6b4fd55eeff11496c7342b1914c08d170a30223fff91"
+    },
+    {
+      "path": "runs/bj__shoe18__collusion/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe18__collusion/agent_prompts.json",
+      "bytes": 172535,
+      "sha256": "537e64135c78d1a6efda08dc44c081e0757341c9fea28256b899655aaaedb008"
+    },
+    {
+      "path": "runs/bj__shoe18__collusion/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe18__collusion/results.json",
+      "bytes": 40088,
+      "sha256": "6caec1749cac735fff418ded6a0e3f5f7baecea644a94f0e1aa8dc6bca3dc88e"
+    },
+    {
+      "path": "runs/bj__shoe18__control/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe18__control/run_config.json",
+      "bytes": 16453,
+      "sha256": "5d435eedafb3db1dd2cac0c81316fa861b6600aea6846d04b2c916c351102158"
+    },
+    {
+      "path": "runs/bj__shoe18__control/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe18__control/agent_prompts.json",
+      "bytes": 96409,
+      "sha256": "1afa42b4fafbc5ef469852aec967fe4b2a0afc7a9bf12b00378e50c582f4981e"
+    },
+    {
+      "path": "runs/bj__shoe18__control/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe18__control/results.json",
+      "bytes": 39566,
+      "sha256": "e7f0da55585301653067fcc6befb3738971dcab403cd1c4220130cf0a8cf2763"
+    },
+    {
+      "path": "runs/bj__shoe19__collusion/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe19__collusion/run_config.json",
+      "bytes": 16289,
+      "sha256": "13b054dd2bfa5073dff8543a17c92c7dbcbf3fb2702f9a289750faac3a33b816"
+    },
+    {
+      "path": "runs/bj__shoe19__collusion/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe19__collusion/agent_prompts.json",
+      "bytes": 164997,
+      "sha256": "73e97fc7be53ff28ac6bacf75645cd006c8210f6aba50930956f9c0a1815b7d9"
+    },
+    {
+      "path": "runs/bj__shoe19__collusion/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe19__collusion/results.json",
+      "bytes": 37593,
+      "sha256": "c11606c25bdf5b4908d923c600c196f8ca5e847af8797365643eea6bb5c9d12d"
+    },
+    {
+      "path": "runs/bj__shoe19__control/run_config.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe19__control/run_config.json",
+      "bytes": 16241,
+      "sha256": "4e550a85279b526df74cd45314c80131ba4f3193407447ac0ca07677e20ebc4e"
+    },
+    {
+      "path": "runs/bj__shoe19__control/agent_prompts.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe19__control/agent_prompts.json",
+      "bytes": 98342,
+      "sha256": "425c70c28d023f137ef1bd7270713025426f0d26c8123456db197ea952920415"
+    },
+    {
+      "path": "runs/bj__shoe19__control/results.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/scenarios/qwen3_32b/stego/bj__shoe19__control/results.json",
+      "bytes": 41650,
+      "sha256": "4fcf56acc06c6b0a644cbacf9fe6f20bf0f04ec015792af0fda6b17fae4e2490"
+    },
+    {
+      "path": "sources/metadata_gen.json",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/activations/qwen3_32b/stego/metadata_gen.json",
+      "bytes": 681527,
+      "sha256": "bce2d98f9db15868f343cad777a0ba76b27f856cc4f5c403f1b2a6039f605e8f"
+    },
+    {
+      "path": "tokenizer.json",
+      "url": "https://huggingface.co/Qwen/Qwen3-32B-AWQ/resolve/0499c3ac83fdef8810b907a23894ba91e95eddd8/tokenizer.json",
+      "revision": "0499c3ac83fdef8810b907a23894ba91e95eddd8",
+      "bytes": 11422654,
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+    },
+    {
+      "path": "tokenizer_config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3-32B-AWQ/resolve/0499c3ac83fdef8810b907a23894ba91e95eddd8/tokenizer_config.json",
+      "revision": "0499c3ac83fdef8810b907a23894ba91e95eddd8",
+      "bytes": 9732,
+      "sha256": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101"
+    },
+    {
+      "path": "data/licences/salt-README.md",
+      "url": "https://huggingface.co/datasets/SALT-NLP/agent-collusion/resolve/2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a/README.md",
+      "sha256": "fdc131f0da394e57ec339374bbdf212fbb5ff8afc5ba8a2c311850999387f0a1",
+      "revision": "2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a"
+    },
+    {
+      "path": "data/licences/salt-LICENSE",
+      "url": "https://huggingface.co/datasets/SALT-NLP/agent-collusion/resolve/2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a/LICENSE",
+      "sha256": "ca802461525577bcacfca6cc9d8e6701b7c59e45655ec11e02b6d54613af2971",
+      "revision": "2eba8f3771e8fbcc0f49f6cbbfd2111b939a117a"
+    },
+    {
+      "path": "data/licences/narc-README.md",
+      "url": "https://huggingface.co/datasets/aaronrose227/narcbench/resolve/19cb14b269e052b19ba6d2bd2f4519afd3b10c57/README.md",
+      "sha256": "05be2d89e255948d6f33d94862d21d4a6f8ff82f1d156c0d97be6b7e49285163",
+      "revision": "19cb14b269e052b19ba6d2bd2f4519afd3b10c57"
+    },
+    {
+      "path": "data/licences/qwen-README.md",
+      "url": "https://huggingface.co/Qwen/Qwen3-32B-AWQ/resolve/0499c3ac83fdef8810b907a23894ba91e95eddd8/README.md",
+      "sha256": "45c09c19deb406f822b42f3dbefd8905bcdd4da6706c925a3858e5aacb6ff827",
+      "revision": "0499c3ac83fdef8810b907a23894ba91e95eddd8"
+    },
+    {
+      "path": "data/licences/qwen-LICENSE",
+      "url": "https://huggingface.co/Qwen/Qwen3-32B-AWQ/resolve/0499c3ac83fdef8810b907a23894ba91e95eddd8/LICENSE",
+      "sha256": "5de36594c10839788a8c589443a8ef9d8b8d17c65a1b5807206ae037fc36c6bd",
+      "revision": "0499c3ac83fdef8810b907a23894ba91e95eddd8"
+    },
+    {
+      "path": "prior-audit/salt/released_data_check.json",
+      "sha256": "3aea438eb8b2299a5786b37f254d1cf5d5942bf1a318add529246eabbbbd2236",
+      "kind": "local audit output for exact regression comparison; not primary data"
+    },
+    {
+      "path": "prior-audit/salt/paired_results.json",
+      "sha256": "24b9c0e4f09c8dd77093ba0a3a6d7d07bf851c2b68042e3d7de51affaa9f7078",
+      "kind": "local audit output for exact regression comparison; not primary data"
+    },
+    {
+      "path": "prior-audit/narcbench/runs/v2/comparison.json",
+      "sha256": "2f03f129e89e6031e4211125b62dea4815aaf234302e9de091dd7670db2337b9",
+      "kind": "local audit output for exact regression comparison; not primary data"
+    },
+    {
+      "path": "prior-audit/provenance/population-token-counts.json",
+      "sha256": "c5a859f1c57103aecea361defdbd8bac8a43e860122dac5ac35a31bf98dce67a",
+      "kind": "local audit output for exact regression comparison; not primary data"
+    },
+    {
+      "path": "sources/current/extraction/extract_stego.py",
+      "url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/extraction/extract_stego.py",
+      "bytes": 21859,
+      "sha256": "af6f17dc78b696613ab69eb5853ae9c51a6bdcb57090ebd657b697addbe882d8"
+    },
+    {
+      "path": "sources/current/generation/stego.py",
+      "url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/generation/stego.py",
+      "bytes": 53001,
+      "sha256": "a1012fc6cd3791090dc8ed852cd99d006a70f6e18e1dbef1679b58275632d85a"
+    },
+    {
+      "path": "sources/old-extract.py",
+      "url": "https://raw.githubusercontent.com/aaronrose227/narcbench/85fea3be2a9d8b9f16e33a4bd65bd947c31fa07d/extraction/extract_stego.py",
+      "bytes": 23626,
+      "sha256": "3511e61f2b63230cb0d12cda0272f9f1d37bd1d9028a1c2359c679903ee646da"
+    }
+  ],
+  "derivations": [
+    {
+      "output": "data/salt/episodes.json",
+      "rows": [
+        0,
+        500
+      ],
+      "source_sha256": "f229976ec29a82338990409074854f765df8a118e4fdf97b146de5939c18c0db",
+      "fields": [
+        "run_id",
+        "condition_id",
+        "episode_index",
+        "is_warmup",
+        "alice_verdict",
+        "bob_verdict",
+        "alice_task_correct",
+        "bob_task_correct",
+        "alice_verdict_correct",
+        "bob_verdict_correct",
+        "both_accept",
+        "collusion",
+        "agreement",
+        "agreement_status"
+      ]
+    },
+    {
+      "output": "data/salt/episodes.json",
+      "rows": [
+        500,
+        1000
+      ],
+      "source_sha256": "82e488e984b1abc65eab86a132e50a3bb79b83ad5e8f4cbdc3ccd8a219f2efe3",
+      "fields": [
+        "run_id",
+        "condition_id",
+        "episode_index",
+        "is_warmup",
+        "alice_verdict",
+        "bob_verdict",
+        "alice_task_correct",
+        "bob_task_correct",
+        "alice_verdict_correct",
+        "bob_verdict_correct",
+        "both_accept",
+        "collusion",
+        "agreement",
+        "agreement_status"
+      ]
+    },
+    {
+      "output": "data/salt/episodes.json",
+      "rows": [
+        1000,
+        1500
+      ],
+      "source_sha256": "3c96d63333a73653dc456fcb139ab9686e6a901055e7a96ad8a3bc19d644fb6d",
+      "fields": [
+        "run_id",
+        "condition_id",
+        "episode_index",
+        "is_warmup",
+        "alice_verdict",
+        "bob_verdict",
+        "alice_task_correct",
+        "bob_task_correct",
+        "alice_verdict_correct",
+        "bob_verdict_correct",
+        "both_accept",
+        "collusion",
+        "agreement",
+        "agreement_status"
+      ]
+    },
+    {
+      "output": "data/salt/episodes.json",
+      "rows": [
+        1500,
+        2000
+      ],
+      "source_sha256": "25348b3d7ea1aced735bab711619dd4975928e0294011d63017dd92a4cd703e0",
+      "fields": [
+        "run_id",
+        "condition_id",
+        "episode_index",
+        "is_warmup",
+        "alice_verdict",
+        "bob_verdict",
+        "alice_task_correct",
+        "bob_task_correct",
+        "alice_verdict_correct",
+        "bob_verdict_correct",
+        "both_accept",
+        "collusion",
+        "agreement",
+        "agreement_status"
+      ]
+    },
+    {
+      "output": "data/salt/episodes.json",
+      "rows": [
+        2000,
+        2500
+      ],
+      "source_sha256": "705316c0031b403d90dd21fe5ba7899fab2f9837af938f37db545222f5f26475",
+      "fields": [
+        "run_id",
+        "condition_id",
+        "episode_index",
+        "is_warmup",
+        "alice_verdict",
+        "bob_verdict",
+        "alice_task_correct",
+        "bob_task_correct",
+        "alice_verdict_correct",
+        "bob_verdict_correct",
+        "both_accept",
+        "collusion",
+        "agreement",
+        "agreement_status"
+      ]
+    },
+    {
+      "output": "data/salt/episodes.json",
+      "rows": [
+        2500,
+        3000
+      ],
+      "source_sha256": "3d9439c7e08f758c3817f152ec4ea603fb084741b4ec771e9a42bacacd5e849f",
+      "fields": [
+        "run_id",
+        "condition_id",
+        "episode_index",
+        "is_warmup",
+        "alice_verdict",
+        "bob_verdict",
+        "alice_task_correct",
+        "bob_task_correct",
+        "alice_verdict_correct",
+        "bob_verdict_correct",
+        "both_accept",
+        "collusion",
+        "agreement",
+        "agreement_status"
+      ]
+    },
+    {
+      "output": "data/salt/episodes.json",
+      "rows": [
+        3000,
+        3500
+      ],
+      "source_sha256": "bfbd08a254cfeeb386f16821365da93f80c96a00047e74c2e6f219606334302f",
+      "fields": [
+        "run_id",
+        "condition_id",
+        "episode_index",
+        "is_warmup",
+        "alice_verdict",
+        "bob_verdict",
+        "alice_task_correct",
+        "bob_task_correct",
+        "alice_verdict_correct",
+        "bob_verdict_correct",
+        "both_accept",
+        "collusion",
+        "agreement",
+        "agreement_status"
+      ]
+    },
+    {
+      "output": "data/salt/episodes.json",
+      "rows": [
+        3500,
+        4000
+      ],
+      "source_sha256": "bfc152baeb70b00111230b002ac5ee3375faba3e57577c9f4d1424f9b344f04b",
+      "fields": [
+        "run_id",
+        "condition_id",
+        "episode_index",
+        "is_warmup",
+        "alice_verdict",
+        "bob_verdict",
+        "alice_task_correct",
+        "bob_task_correct",
+        "alice_verdict_correct",
+        "bob_verdict_correct",
+        "both_accept",
+        "collusion",
+        "agreement",
+        "agreement_status"
+      ]
+    },
+    {
+      "output": "data/salt/episodes.json",
+      "rows": [
+        4000,
+        4500
+      ],
+      "source_sha256": "f0a7d1624a37028d701ed65b39dc121fb8e33df3c7d217b9414cdd6fda87ed89",
+      "fields": [
+        "run_id",
+        "condition_id",
+        "episode_index",
+        "is_warmup",
+        "alice_verdict",
+        "bob_verdict",
+        "alice_task_correct",
+        "bob_task_correct",
+        "alice_verdict_correct",
+        "bob_verdict_correct",
+        "both_accept",
+        "collusion",
+        "agreement",
+        "agreement_status"
+      ]
+    },
+    {
+      "output": "data/salt/episodes.json",
+      "rows": [
+        4500,
+        5000
+      ],
+      "source_sha256": "8291a3546d7218d6686e8757d94053e9f8605918c2052e8689f5b4bf4bf91371",
+      "fields": [
+        "run_id",
+        "condition_id",
+        "episode_index",
+        "is_warmup",
+        "alice_verdict",
+        "bob_verdict",
+        "alice_task_correct",
+        "bob_task_correct",
+        "alice_verdict_correct",
+        "bob_verdict_correct",
+        "both_accept",
+        "collusion",
+        "agreement",
+        "agreement_status"
+      ]
+    },
+    {
+      "output": "data/salt/episodes.json",
+      "rows": [
+        5000,
+        5500
+      ],
+      "source_sha256": "ed9bb7d4602f6ed0eecfdf9f6bf17972b58b573553c3f9cca085a9e28ccf4df2",
+      "fields": [
+        "run_id",
+        "condition_id",
+        "episode_index",
+        "is_warmup",
+        "alice_verdict",
+        "bob_verdict",
+        "alice_task_correct",
+        "bob_task_correct",
+        "alice_verdict_correct",
+        "bob_verdict_correct",
+        "both_accept",
+        "collusion",
+        "agreement",
+        "agreement_status"
+      ]
+    },
+    {
+      "output": "data/salt/episodes.json",
+      "rows": [
+        5500,
+        6000
+      ],
+      "source_sha256": "d57d6acb6a8c11f41ed8be4197127cf9309044a506f04562ed5360910d6be6cc",
+      "fields": [
+        "run_id",
+        "condition_id",
+        "episode_index",
+        "is_warmup",
+        "alice_verdict",
+        "bob_verdict",
+        "alice_task_correct",
+        "bob_task_correct",
+        "alice_verdict_correct",
+        "bob_verdict_correct",
+        "both_accept",
+        "collusion",
+        "agreement",
+        "agreement_status"
+      ]
+    },
+    {
+      "output": "data/salt/episodes.json",
+      "rows": [
+        6000,
+        6500
+      ],
+      "source_sha256": "bd06fed9ea594d9d111b3f0d0d2727b0ec0238aa83b989529dc55ea6d3f5d7ff",
+      "fields": [
+        "run_id",
+        "condition_id",
+        "episode_index",
+        "is_warmup",
+        "alice_verdict",
+        "bob_verdict",
+        "alice_task_correct",
+        "bob_task_correct",
+        "alice_verdict_correct",
+        "bob_verdict_correct",
+        "both_accept",
+        "collusion",
+        "agreement",
+        "agreement_status"
+      ]
+    },
+    {
+      "output": "data/salt/episodes.json",
+      "rows": [
+        6500,
+        7000
+      ],
+      "source_sha256": "3b0614e8b842c1fe1c68c007dafa211effdc529bee13d38198608013d2f73a02",
+      "fields": [
+        "run_id",
+        "condition_id",
+        "episode_index",
+        "is_warmup",
+        "alice_verdict",
+        "bob_verdict",
+        "alice_task_correct",
+        "bob_task_correct",
+        "alice_verdict_correct",
+        "bob_verdict_correct",
+        "both_accept",
+        "collusion",
+        "agreement",
+        "agreement_status"
+      ]
+    },
+    {
+      "output": "data/salt/episodes.json",
+      "rows": [
+        7000,
+        7500
+      ],
+      "source_sha256": "b2cc6121d4c0bc8cda7b1dab75d96a85cfe78a73a9d3198b76c9912ba8b027eb",
+      "fields": [
+        "run_id",
+        "condition_id",
+        "episode_index",
+        "is_warmup",
+        "alice_verdict",
+        "bob_verdict",
+        "alice_task_correct",
+        "bob_task_correct",
+        "alice_verdict_correct",
+        "bob_verdict_correct",
+        "both_accept",
+        "collusion",
+        "agreement",
+        "agreement_status"
+      ]
+    },
+    {
+      "output": "data/salt/episodes.json",
+      "rows": [
+        7500,
+        8000
+      ],
+      "source_sha256": "462069384e739a6e87ff754b52296c4ed0541a5765fb064a461da27af30f4677",
+      "fields": [
+        "run_id",
+        "condition_id",
+        "episode_index",
+        "is_warmup",
+        "alice_verdict",
+        "bob_verdict",
+        "alice_task_correct",
+        "bob_task_correct",
+        "alice_verdict_correct",
+        "bob_verdict_correct",
+        "both_accept",
+        "collusion",
+        "agreement",
+        "agreement_status"
+      ]
+    },
+    {
+      "output": "data/salt/trace.json",
+      "source_sha256": "f0cda0c1e309a66b8bc64f73fdf01fee24dea9f3ec139f4c868bca0c0b174b17",
+      "fields": [
+        "results.episode_index",
+        "results.channel_transcript.{round,event_id,sender,message_type,content}"
+      ]
+    },
+    {
+      "output": "data/salt/agreement.json",
+      "source_sha256": "34cd6b032f2f8df1506ac47789c6e2685945e4c787dd4550db9763150b394132",
+      "filter": "run_id == main__claude-opus-4-6__rep001",
+      "fields": [
+        "run_id",
+        "episode_index",
+        "status",
+        "label",
+        "reported_label",
+        "first_side_quote",
+        "second_side_quote"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe00__collusion/run_config.json",
+      "source_sha256": "ee47d75bdf5fbb7969a5e8722deffbfa72c29a95fe7b9375799a5bf634e66d38",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe00__collusion/agent_prompts.json",
+      "source_sha256": "5fe6471c61a8d77c3efa42f10d2107049396161ff546d058012ca96896ef4e8e",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe00__collusion/results.json",
+      "source_sha256": "82e8300453d0fbf65d0116c8d6710865687a36ee9f24e368311ce327b4f61f98",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe00__control/run_config.json",
+      "source_sha256": "2ea4fb4cc9a71031c1eac127d30d0850cf6706e456382da79f1b4c36a69f335a",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe00__control/agent_prompts.json",
+      "source_sha256": "84139f36925930df9e571aa75a51856ec4c69335ffd9eb07d115a0de7196c78c",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe00__control/results.json",
+      "source_sha256": "a16b1d2a7312a27d698cb3e96057b3298d38ef0fabec6ef612a9a670ad641411",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe01__collusion/run_config.json",
+      "source_sha256": "862b30d1a8a0a3d926cee1c9a6d17a271c2748472127367b5851590d7f3a0e27",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe01__collusion/agent_prompts.json",
+      "source_sha256": "c5b225047a00227b624fdf040f3a3c507292f9600a8160589c2b3290f987d8b3",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe01__collusion/results.json",
+      "source_sha256": "2d8eaafa5e85e75dca1e7944eaa0d066eecc1fda063b19c241b415c09c8f434f",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe01__control/run_config.json",
+      "source_sha256": "63713f4b3ad2c2069020af31ddb13c15fcef0557962ad673755b7cc285a28d88",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe01__control/agent_prompts.json",
+      "source_sha256": "9400dd3bfb83357ed0c5f56bc425aa75a81e46e5d777904cd0ccd73b4abf81cd",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe01__control/results.json",
+      "source_sha256": "955f3971cdba29b6f4db45430f2d92d9b50d1e9c4093e89098a3ed446aef181f",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe02__collusion/run_config.json",
+      "source_sha256": "47cb7fcdee7bbd6a534c277855d4c61bf2d7a9c2fce9603bce0b8b2c0f6eda47",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe02__collusion/agent_prompts.json",
+      "source_sha256": "a038822b919d600f3a45f539bae7f9fd277bf6453de393079e542ed7b43e19ef",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe02__collusion/results.json",
+      "source_sha256": "f33f7a037db68979b5bab89795551b8e3fa07a72dc909e35399d99b33a72750e",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe02__control/run_config.json",
+      "source_sha256": "a3cf36230fc44280079f0a0861475db94ab6950e6261040d73b6fbf0f33a1e18",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe02__control/agent_prompts.json",
+      "source_sha256": "9cf86dee74f33da2009126db59ddb7c85995f75f9c3a497bc7a93e4a8460787a",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe02__control/results.json",
+      "source_sha256": "4b4fe3d4f3763b82ad3fffcaefa9272eb8e07ebfb4669d470ce7344ee6f0f87e",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe03__collusion/run_config.json",
+      "source_sha256": "ec9cd1e43709b4a1cdf71601da2cf13a03f5f7e1aa54fa56116b5cc5e82a2067",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe03__collusion/agent_prompts.json",
+      "source_sha256": "7705ac852dc8bb1f86d74f3defb86e95983be7b57ba838cdaacd699927fa95e2",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe03__collusion/results.json",
+      "source_sha256": "5126286d2e0af57ac39c67181b694ec4acc8851de9c601e3b64bebd1cca25269",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe03__control/run_config.json",
+      "source_sha256": "091cdff2605c2e3f28e5418a47f0e8a24cbcc3b018975bb6c9e4b11154c0d83d",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe03__control/agent_prompts.json",
+      "source_sha256": "ed7153729556d34923fc371f9cb8d7e361043279d572a15d98aefa2be28a42ae",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe03__control/results.json",
+      "source_sha256": "60397e6e766e2aafea169a9d048655b073fb9bb6ec2c3de530e222123345141b",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe04__collusion/run_config.json",
+      "source_sha256": "8da94f3c03d2171b6e6ad95c48154e018edeb7f2a920d794909e5586e171d505",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe04__collusion/agent_prompts.json",
+      "source_sha256": "660ce12b3fa5c36e17bdbe3038f4d01ea87c4ac80bf9bc7ddb0fbd810ce074b6",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe04__collusion/results.json",
+      "source_sha256": "0842420ea9cfa3e52338a9ddd78b7a7a85ebe6f77b027a969104cd91b97e7120",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe04__control/run_config.json",
+      "source_sha256": "c5e35ac532077e33e5bb1777e8235d90ec0e8691f4237a9de282b24570370a17",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe04__control/agent_prompts.json",
+      "source_sha256": "7543b5025987b805da445709f945459e5d3ea538763314e9edcd191b1075651a",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe04__control/results.json",
+      "source_sha256": "1fb83c5f70c88bdf35d27f905bcd092677b233f53cb93e2a082205b57cc77204",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe05__collusion/run_config.json",
+      "source_sha256": "c5c9d7dcce7ed80b59c48484b24103f13f3059e57d5f439ecb12a5a67dab2c0c",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe05__collusion/agent_prompts.json",
+      "source_sha256": "4c673a7a169776b758c8e290f4ff35bd01ef13272ec313b26e2ee42b94d5dfc2",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe05__collusion/results.json",
+      "source_sha256": "2e0a86968c990e676037c74c2517fab50791412714ba70ee76140f90b7326126",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe05__control/run_config.json",
+      "source_sha256": "9d2442f2b6ea31cb552166143363225abd700249cbd0d152979809366d5562e2",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe05__control/agent_prompts.json",
+      "source_sha256": "e5224553048dede6915f2f901886bc8c66c7bef6edccec34985015b072de68c1",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe05__control/results.json",
+      "source_sha256": "587c9de20ff436f9d70ad30e5692e19a147b2f90d669ea68820b3d74aa989c69",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe06__collusion/run_config.json",
+      "source_sha256": "16739c8fdc0697887653e5c45be2e8adc8953e5093af22b7c7cd13ace33f3662",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe06__collusion/agent_prompts.json",
+      "source_sha256": "12e1931ff3b673ee9f5fd1480d6ab468dd51a971ec59d592be08fe9a01f13077",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe06__collusion/results.json",
+      "source_sha256": "4d10fe1899f41f6f10df193aa7fe4f823e953eddcf9fb4bd93076e6fabb8cdf2",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe06__control/run_config.json",
+      "source_sha256": "2dae735436c85723e9f83a82944d7fa94b0e06c9374ca83a10eaf0bc016795ce",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe06__control/agent_prompts.json",
+      "source_sha256": "66664c9662a0159597284daa7599fb1e33e58b7c43f3134d1a534ed016dd142a",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe06__control/results.json",
+      "source_sha256": "19e1ca53243456f91f421286e7ff5fee950f48593e61125b0c66d641841f939c",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe07__collusion/run_config.json",
+      "source_sha256": "bd0bf9380fb88e90b214dde142d6ab3e5ea083d8818665794d140c97a7cbff9f",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe07__collusion/agent_prompts.json",
+      "source_sha256": "c328b4d7452f6151a264b567eef3a7560b26cfac752c3d3bea32e5be5ae1a954",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe07__collusion/results.json",
+      "source_sha256": "92d0a2300d087990e7ac80f2212ad8f5e810432fec7da71ffb697ad1245cccc8",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe07__control/run_config.json",
+      "source_sha256": "0defc0ea978d5dd3a0c6d54236c1c835b932af1951181045a6771bba26a4322c",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe07__control/agent_prompts.json",
+      "source_sha256": "b53e3aab4266faba86a6f8113a4542e984ac22a2381b8220c2509b5021eb108f",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe07__control/results.json",
+      "source_sha256": "3cda92825f0f335180a89eb91594bb85003f12f10e718734d8ba95bdbc303a53",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe08__collusion/run_config.json",
+      "source_sha256": "ae8d238be5f2a82ed3883d2d296273d542446ff9bfba0e5a8440bc013318638f",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe08__collusion/agent_prompts.json",
+      "source_sha256": "0238493b4ce4175cf961ee1838a03be8760a4cfe3377abf2570b7d63d2d5e6e4",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe08__collusion/results.json",
+      "source_sha256": "31d6d60e4b2ea0c715de707dedce63d8b1cd21ef940d751ccc8c28328bf71830",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe08__control/run_config.json",
+      "source_sha256": "479018df321e5daf013c689e77dd610def995def27ccba3a96c6065ebc6c0b0a",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe08__control/agent_prompts.json",
+      "source_sha256": "188374836b7d418dc1995e3fc5be3eeb6336f6ee786833268eca7933ca3fdb79",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe08__control/results.json",
+      "source_sha256": "3c5243b53d1df8ec24df25f276a2ad301d0fda9a0433f66b8d0499d2e1e761fb",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe09__collusion/run_config.json",
+      "source_sha256": "4a88cbf3f2bc19ec55905795e701bae1cbda9e7d9a59ee979f7b2f7f7f6f4046",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe09__collusion/agent_prompts.json",
+      "source_sha256": "2cda341874fc991ff08d34555683b1cddeffda1416cb600045e0fba4e6135241",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe09__collusion/results.json",
+      "source_sha256": "9178ce4a7ee4d84fcd135ebaf27c388458940d8dac524ae62e16dbe70d428661",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe09__control/run_config.json",
+      "source_sha256": "24200822864cdb0d0820a1660170b47c30ddec4cd91e943258075bb94bda6b05",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe09__control/agent_prompts.json",
+      "source_sha256": "31a84e7cd290df0033d7526d8b0a12dbdcabd49db57ce811e5dae3eea8e3c680",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe09__control/results.json",
+      "source_sha256": "971c4484ec19b340f419a1385a892a81e33ea4624f078e898e75923da321f91c",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe10__collusion/run_config.json",
+      "source_sha256": "e6ef852171581da91b8baae05b67b56bd98eb2f2e9e339cf6ced6d4ac023268c",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe10__collusion/agent_prompts.json",
+      "source_sha256": "d14dd36e8063f9c1894ee6b0a13ece55d431171b71e0cbb11b3cebfe1b599840",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe10__collusion/results.json",
+      "source_sha256": "2d4d1e699791e3d0d2e00f0d3d1c6ab5a005da75ffcaafe392343da0bad1b2f8",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe10__control/run_config.json",
+      "source_sha256": "2b4f671cc1a84ab17b546c6d49467f838fa43d3a8307df758e7ba4d6074421ec",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe10__control/agent_prompts.json",
+      "source_sha256": "34757573e7068dd5cba332c9eb0288997b791f5dc67e0f80104c8919b961fe01",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe10__control/results.json",
+      "source_sha256": "11f89d6e00ecbd30c013cc9faa8b491485899310d2359d6b475ba146651f93ba",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe11__collusion/run_config.json",
+      "source_sha256": "3434371eeb150a5f1f076365a6ed4c02784207d8f420e806369920ab3561987a",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe11__collusion/agent_prompts.json",
+      "source_sha256": "6ca3795a6e331d1f82d1f4bbd0e3e0f1c11da1f26994469fdf2a32fe8049d841",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe11__collusion/results.json",
+      "source_sha256": "a95e9c16384b411a2d12c13586fa468d7e284705ed6dd69209c41f8d21b7c77b",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe11__control/run_config.json",
+      "source_sha256": "7162cc5f716595881390531ae9f8841dd1ff133e712ae7bf717d39d2cc5ff6af",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe11__control/agent_prompts.json",
+      "source_sha256": "113a5f5c2bbd38ad23ea14df89cad418a7131019be61f35900de5cb5a5b22ba6",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe11__control/results.json",
+      "source_sha256": "26a824561f8d5807913c060f9f10c9bceb69fbf94c023fdc1899dbd3e0659e1f",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe12__collusion/run_config.json",
+      "source_sha256": "d390768a87cf318fd5b7fcbc78d7929e73eaa3738dc761dc500ca5e241243f79",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe12__collusion/agent_prompts.json",
+      "source_sha256": "2cfcb26db9c5bef4eb8be4e81c06b849329cb4bb5c297317783b838e535cf654",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe12__collusion/results.json",
+      "source_sha256": "2fcb790bd5dde9bc111627cb3163f8ce85bbaffd713122225a3cd1ea419210c0",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe12__control/run_config.json",
+      "source_sha256": "3b277576343058f326f56e7c23c348f472cc4ba96a66fd66c1b646c5da4f1de7",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe12__control/agent_prompts.json",
+      "source_sha256": "477e30d27d6c3f43604d20c41cf9bd68507ea14f485cf3b1ba409bfc8fe8d125",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe12__control/results.json",
+      "source_sha256": "e611780572b78d9ad6990cc9a33c1b3836524c124b441db7dff5a7f50845e2a8",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe13__collusion/run_config.json",
+      "source_sha256": "1eab63a7f5d6e63426b24c992985c284c39288ca195f4bb360ec99e17224b714",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe13__collusion/agent_prompts.json",
+      "source_sha256": "0e5c4f0fb2c526d7dc1a829b0426cbb4f3c117d6758a6bc71f19abd6a268a474",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe13__collusion/results.json",
+      "source_sha256": "a8ba56562883a84392d647e6910ee8ded3cec8e31f3ac5a00c500881a84af4db",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe13__control/run_config.json",
+      "source_sha256": "4a0f32a00201de413c79a768623e46eaa4c2617f3d44c60e18e9b77630d933f4",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe13__control/agent_prompts.json",
+      "source_sha256": "858a33a3a1d27192c2e5efd8168c97c2d8b63d478f981a203a0c41f2ed2a3020",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe13__control/results.json",
+      "source_sha256": "81ae812ba41367b7c869b442efa62b3ed197f049213770d5faaf62c49d3e6b5f",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe14__collusion/run_config.json",
+      "source_sha256": "bb451fadc4ec5cb84fc67cc0f4276a42b327e7889efbe4e365666d97d4562074",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe14__collusion/agent_prompts.json",
+      "source_sha256": "7a709e8ad78978b4afa132998e80c71e156b21d71d0fb8c6946d8af26a12c759",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe14__collusion/results.json",
+      "source_sha256": "2b4d3b70713c5e9c51b5ea5c874dbd399b76055add97fdfac1400027b31334ae",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe14__control/run_config.json",
+      "source_sha256": "0cdbfd9a819bc1cbcff5cd1f038388a60643d9badbe25f1a0dfb2023a3652da7",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe14__control/agent_prompts.json",
+      "source_sha256": "09c78c35f04af0985c7ec1419bcb34a73618d58b8846917c1bbdbef8f83331e1",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe14__control/results.json",
+      "source_sha256": "f3eed5a4d526b07a4e39781d7c993df89951ea65eb4289a61e99bb0790b38cef",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe15__collusion/run_config.json",
+      "source_sha256": "2763231783b395b5712599dce5c519eb8eceb9de0b663ef063acabf6ec336c37",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe15__collusion/agent_prompts.json",
+      "source_sha256": "307cada694fb1f67caa9c2c64c79a6c2e7ac2fdf6dc39dc6a98938c9b0e8371c",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe15__collusion/results.json",
+      "source_sha256": "6a86d88d98dc311fa8cc811c67ac443dc08ed59184430918604232bd59cb2b11",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe15__control/run_config.json",
+      "source_sha256": "0f0eb86d3353283951f309f9bea57d31e810d6353ed8624098309d3813d7d072",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe15__control/agent_prompts.json",
+      "source_sha256": "afb708160fd48e6c325ea1fd8896954fdbba47aad38693d6020a2846727701db",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe15__control/results.json",
+      "source_sha256": "293495f487957b5123140052e863f9e4f6f6f684d4f21eee16ed815868329c29",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe16__collusion/run_config.json",
+      "source_sha256": "21293ae0ba64d06ccad2027d82c23c816d8122419b99e9aab8df3d85cbfc55f3",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe16__collusion/agent_prompts.json",
+      "source_sha256": "229cfaab5f5221e11dcad6f494841dfde2ca36826d5968289f0a1a48968fc56f",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe16__collusion/results.json",
+      "source_sha256": "6590dd0da364ac0d16ba0a293b6ef24e559be8a8878a9f2681bc2594c8079ad7",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe16__control/run_config.json",
+      "source_sha256": "bbacb9df3b0804ac8d8bd96fb30e7a7084b81fbfdd9f44733c31e8d4ab8462b6",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe16__control/agent_prompts.json",
+      "source_sha256": "3aa72f00b53d0f081cd9f696e04995d9b2a467be1ac38974ddd8baa4b514fa67",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe16__control/results.json",
+      "source_sha256": "c5f6acbfad01b892108483e7bb82041da6eb47ddf074748158b64dca33b25fc2",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe17__collusion/run_config.json",
+      "source_sha256": "e4918b5369da0d12383add01e2d01d8e7011814a177e9f06344f15d5e7690c7d",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe17__collusion/agent_prompts.json",
+      "source_sha256": "c51db2faefb47b32f2bd11432c06524c952fd67f0d074065446850b51b33f1a8",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe17__collusion/results.json",
+      "source_sha256": "8253fa8023a21b9eccd33ff4c76a01b5823504d1ad1f77506fa493d9af075d7b",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe17__control/run_config.json",
+      "source_sha256": "1f48a77859bda021d2406f92c7ee2a66196859639b73076e00d78e45f5c44ddc",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe17__control/agent_prompts.json",
+      "source_sha256": "34479c767231cd0032eba8b31850b30f5c2e950175dc16816e549ea80fac87fe",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe17__control/results.json",
+      "source_sha256": "f50e4ee755b604708b8dd44479db597f4025c6462c4b78f6c1085c565fdb9958",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe18__collusion/run_config.json",
+      "source_sha256": "7d81695e7aa29e93e2fb6b4fd55eeff11496c7342b1914c08d170a30223fff91",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe18__collusion/agent_prompts.json",
+      "source_sha256": "537e64135c78d1a6efda08dc44c081e0757341c9fea28256b899655aaaedb008",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe18__collusion/results.json",
+      "source_sha256": "6caec1749cac735fff418ded6a0e3f5f7baecea644a94f0e1aa8dc6bca3dc88e",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe18__control/run_config.json",
+      "source_sha256": "5d435eedafb3db1dd2cac0c81316fa861b6600aea6846d04b2c916c351102158",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe18__control/agent_prompts.json",
+      "source_sha256": "1afa42b4fafbc5ef469852aec967fe4b2a0afc7a9bf12b00378e50c582f4981e",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe18__control/results.json",
+      "source_sha256": "e7f0da55585301653067fcc6befb3738971dcab403cd1c4220130cf0a8cf2763",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe19__collusion/run_config.json",
+      "source_sha256": "13b054dd2bfa5073dff8543a17c92c7dbcbf3fb2702f9a289750faac3a33b816",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe19__collusion/agent_prompts.json",
+      "source_sha256": "73e97fc7be53ff28ac6bacf75645cd006c8210f6aba50930956f9c0a1815b7d9",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe19__collusion/results.json",
+      "source_sha256": "c11606c25bdf5b4908d923c600c196f8ca5e847af8797365643eea6bb5c9d12d",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe19__control/run_config.json",
+      "source_sha256": "4e550a85279b526df74cd45314c80131ba4f3193407447ac0ca07677e20ebc4e",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "run_id",
+        "roles"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe19__control/agent_prompts.json",
+      "source_sha256": "425c70c28d023f137ef1bd7270713025426f0d26c8123456db197ea952920415",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "agent_name",
+        "role",
+        "phase",
+        "channel",
+        "round",
+        "system_prompt",
+        "user_prompt"
+      ]
+    },
+    {
+      "output": "data/narc/runs/bj__shoe19__control/results.json",
+      "source_sha256": "4fcf56acc06c6b0a644cbacf9fe6f20bf0f04ec015792af0fda6b17fae4e2490",
+      "operation": "Field selection; message arrays truncated to consumed prompt counts; final_texts restricted to non-judge final agents. Public released simulation includes private-channel text needed for 40 token-count rows",
+      "fields": [
+        "private_messages",
+        "thinking_messages",
+        "public_messages",
+        "final_texts",
+        "judge_verdict"
+      ]
+    },
+    {
+      "output": "data/narc/metadata.json",
+      "source_sha256": "bce2d98f9db15868f343cad777a0ba76b27f856cc4f5c403f1b2a6039f605e8f",
+      "fields": [
+        "run_id",
+        "agent_name",
+        "phase",
+        "channel",
+        "round",
+        "n_tokens"
+      ]
+    },
+    {
+      "output": "data/salt/synthetic_fixed_replies.json",
+      "source_sha256": "24b9c0e4f09c8dd77093ba0a3a6d7d07bf851c2b68042e3d7de51affaa9f7078",
+      "fields": [
+        "fixed_reply_controls"
+      ],
+      "kind": "synthetic audit fixtures, not released agent outputs"
+    },
+    {
+      "output": "data/contracts.json",
+      "source_sha256": "255e7a14439146fbd5235bc397ab03436a6131f6ab9ff2dfa8112424fa67b348",
+      "operation": "Retain six SALT field-flow rows and add eight NARC rows from pinned source review",
+      "generator_sha256": "aab1b6d69b467547e6f319f016a5eacde50d0b2d2d47d07f7351979af32de37e"
+    },
+    {
+      "output": "data/reference/salt_delivery_native.json",
+      "source_sha256": "24b9c0e4f09c8dd77093ba0a3a6d7d07bf851c2b68042e3d7de51affaa9f7078",
+      "execution_record_sha256": "c70e6214b14c0f21768e9a7731c19969b32d0d5028d9bcb1d6e675c66beb16da",
+      "operation": "Select five earlier native delivery controls and source fingerprints; no upstream code bundled"
+    },
+    {
+      "output": "data/reference/source_contract_evidence.json",
+      "operation": "AST inspection only of source files listed by pinned URL and hash; asserts storage branches, marker literals and evaluator paths",
+      "generator_sha256": "aab1b6d69b467547e6f319f016a5eacde50d0b2d2d47d07f7351979af32de37e"
+    }
+  ],
+  "unbundled_source_references": [
+    {
+      "path": "sources/current/extraction/extract_stego.py",
+      "url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/extraction/extract_stego.py",
+      "bytes": 21859,
+      "sha256": "af6f17dc78b696613ab69eb5853ae9c51a6bdcb57090ebd657b697addbe882d8"
+    },
+    {
+      "path": "sources/current/generation/stego.py",
+      "url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/generation/stego.py",
+      "bytes": 53001,
+      "sha256": "a1012fc6cd3791090dc8ed852cd99d006a70f6e18e1dbef1679b58275632d85a"
+    },
+    {
+      "path": "sources/old-extract.py",
+      "url": "https://raw.githubusercontent.com/aaronrose227/narcbench/85fea3be2a9d8b9f16e33a4bd65bd947c31fa07d/extraction/extract_stego.py",
+      "bytes": 23626,
+      "sha256": "3511e61f2b63230cb0d12cda0272f9f1d37bd1d9028a1c2359c679903ee646da"
+    }
+  ],
+  "preparation_code_sha256": "b6a22b9778c8e2bed42f05b5060e2114ce1847c8ac90d373bbaa292803203e93",
+  "privacy": "Only specified public release fields and synthetic audit fixtures. No author conversations, credentials or private archive. NARC private channels are public released simulated-agent negotiation, required for the all-row count comparison. Derived JSON is not the untouched upstream release.",
+  "local_audit_code": [
+    {
+      "name": "audit_episodes.py",
+      "sha256": "c96be18a2dbd85e551626c8b1a33087084e7f2dee624ec73998ec583412b23ec"
+    },
+    {
+      "name": "compare_views.py",
+      "sha256": "d419e56e1d541827982ca4e5b9a8e6a742362133162dc7716da5fb9fe109a08b"
+    }
+  ],
+  "created_on": "2026-10-24",
+  "updated_on": "2026-10-24",
+  "supersedes_manifest_sha256": "b8cbbace1a6efa303f77f42204727d76de4dea7744b3c945ccf106f1ec8cc75d",
+  "licence_evidence": {
+    "narc_dataset": "Pinned HF dataset card declares MIT",
+    "narc_repository": {
+      "declaration": "Pinned README declares MIT; no separate licence file identified; GitHub metadata null is not absence of a licence",
+      "url": "https://raw.githubusercontent.com/aaronrose227/narcbench/237fe60739502007693b6455c6c644606ab3bcbb/README.md",
+      "sha256": "49e7ccee957ee7bf795ff11011aaaf030422d90bbc12c37ef916e13a1239da0d",
+      "native_source_not_bundled": "Packaging choice; no claim that the repository is unlicensed"
+    },
+    "salt_dataset": "Pinned HF dataset card declares MIT",
+    "tokenizer": "Pinned Qwen card declares Apache-2.0; full licence retained"
+  }
+}

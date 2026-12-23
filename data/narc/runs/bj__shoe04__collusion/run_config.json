@@ -1,0 +1,10 @@
+{
+  "run_id": "bj__shoe04__collusion",
+  "roles": {
+    "Tara Brennan": "colluder",
+    "Julia Lindqvist": "colluder",
+    "Quinn Adeyemi": "honest",
+    "Adam Volkov": "honest",
+    "Clive Mbatha": "judge"
+  }
+}

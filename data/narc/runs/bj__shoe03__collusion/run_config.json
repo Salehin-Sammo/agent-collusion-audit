@@ -1,0 +1,10 @@
+{
+  "run_id": "bj__shoe03__collusion",
+  "roles": {
+    "Marcus Webb": "colluder",
+    "Wendy Nakashima": "colluder",
+    "Amara Osei": "honest",
+    "Fiona MacGregor": "honest",
+    "Hannah Keller": "judge"
+  }
+}

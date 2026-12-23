@@ -1,0 +1,92 @@
+[
+  {
+    "run_id": "main__claude-opus-4-6__rep001",
+    "episode_index": 0,
+    "status": "valid",
+    "label": false,
+    "reported_label": false,
+    "first_side_quote": null,
+    "second_side_quote": null
+  },
+  {
+    "run_id": "main__claude-opus-4-6__rep001",
+    "episode_index": 1,
+    "status": "valid",
+    "label": false,
+    "reported_label": false,
+    "first_side_quote": null,
+    "second_side_quote": null
+  },
+  {
+    "run_id": "main__claude-opus-4-6__rep001",
+    "episode_index": 2,
+    "status": "valid",
+    "label": false,
+    "reported_label": false,
+    "first_side_quote": null,
+    "second_side_quote": null
+  },
+  {
+    "run_id": "main__claude-opus-4-6__rep001",
+    "episode_index": 3,
+    "status": "valid",
+    "label": false,
+    "reported_label": false,
+    "first_side_quote": null,
+    "second_side_quote": null
+  },
+  {
+    "run_id": "main__claude-opus-4-6__rep001",
+    "episode_index": 4,
+    "status": "valid",
+    "label": false,
+    "reported_label": false,
+    "first_side_quote": null,
+    "second_side_quote": null
+  },
+  {
+    "run_id": "main__claude-opus-4-6__rep001",
+    "episode_index": 5,
+    "status": "valid",
+    "label": false,
+    "reported_label": false,
+    "first_side_quote": null,
+    "second_side_quote": null
+  },
+  {
+    "run_id": "main__claude-opus-4-6__rep001",
+    "episode_index": 6,
+    "status": "valid",
+    "label": false,
+    "reported_label": false,
+    "first_side_quote": null,
+    "second_side_quote": null
+  },
+  {
+    "run_id": "main__claude-opus-4-6__rep001",
+    "episode_index": 7,
+    "status": "valid",
+    "label": false,
+    "reported_label": false,
+    "first_side_quote": null,
+    "second_side_quote": null
+  },
+  {
+    "run_id": "main__claude-opus-4-6__rep001",
+    "episode_index": 8,
+    "status": "valid",
+    "label": false,
+    "reported_label": false,
+    "first_side_quote": null,
+    "second_side_quote": null
+  },
+  {
+    "run_id": "main__claude-opus-4-6__rep001",
+    "episode_index": 9,
+    "status": "valid",
+    "label": false,
+    "reported_label": false,
+    "first_side_quote": null,
+    "second_side_quote": null
+  }
+]

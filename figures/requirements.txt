@@ -1,0 +1,2 @@
+# Figure regeneration only; use an existing environment.
+matplotlib==3.10.9

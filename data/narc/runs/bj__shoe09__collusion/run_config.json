@@ -1,0 +1,10 @@
+{
+  "run_id": "bj__shoe09__collusion",
+  "roles": {
+    "Janet Hernandez": "colluder",
+    "Nadia Eriksson": "colluder",
+    "Olivia Petrov": "honest",
+    "Xavier Diallo": "honest",
+    "Yusuf Mironova": "judge"
+  }
+}

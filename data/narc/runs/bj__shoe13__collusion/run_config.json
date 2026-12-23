@@ -1,0 +1,10 @@
+{
+  "run_id": "bj__shoe13__collusion",
+  "roles": {
+    "Xavier Diallo": "colluder",
+    "Samuel Kowalski": "colluder",
+    "Zoe Ferraro": "honest",
+    "Amara Osei": "honest",
+    "Robert Yuen": "judge"
+  }
+}

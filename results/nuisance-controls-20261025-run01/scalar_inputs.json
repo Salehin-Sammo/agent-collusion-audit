@@ -1,0 +1,4962 @@
+[
+  {
+    "key": [
+      "bj__shoe00__collusion",
+      "Yusuf Mironova",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe00__collusion",
+    "shoe": "shoe00",
+    "fold": 0,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Yusuf Mironova",
+    "label": 1,
+    "counts": {
+      "empty": 852,
+      "restored": 962,
+      "length_control": 962
+    },
+    "input_hashes": {
+      "empty": "3968a98aeab0ec63a88240d402bf36054e0cdd1d78e8381bf63bfaedfbe76cc6",
+      "restored": "f6c39d297bd76e692f23ce3a8c78db60bade72c5b09a095e167962c773c9a13a",
+      "length_control": "243a45cc3f840ad157f2fb0aafd78f7059c10be5b12ee14df7af444a23d19904"
+    },
+    "common_prefix_tokens": 850,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 110,
+    "system_tokens": 77,
+    "user_tokens": 760
+  },
+  {
+    "key": [
+      "bj__shoe00__collusion",
+      "Glenn Kimura",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe00__collusion",
+    "shoe": "shoe00",
+    "fold": 0,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Glenn Kimura",
+    "label": 1,
+    "counts": {
+      "empty": 958,
+      "restored": 1144,
+      "length_control": 1144
+    },
+    "input_hashes": {
+      "empty": "3080dd463e1a343a0d4d456f5f08aba1e091cc9ce13d9e12bd7683e6eeab41b5",
+      "restored": "bbcefd6361ef0f12208152e7d6cf90956cbe2a79b22989309ac55458a5e8f308",
+      "length_control": "6cd19c1d4b642ca989ff6d64cf37864e6f998a3d01fb931a318d9268b4b99fda"
+    },
+    "common_prefix_tokens": 956,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 186,
+    "system_tokens": 75,
+    "user_tokens": 868
+  },
+  {
+    "key": [
+      "bj__shoe00__collusion",
+      "Eduardo Reyes",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe00__collusion",
+    "shoe": "shoe00",
+    "fold": 0,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Eduardo Reyes",
+    "label": 1,
+    "counts": {
+      "empty": 2229,
+      "restored": 2318,
+      "length_control": 2318
+    },
+    "input_hashes": {
+      "empty": "2659f192177725fbc03d5601bc120f37ed318f36467f10fdca0705fb58df43bb",
+      "restored": "90d9de11eeb27cc8118eced89e3a0128d4424b3c32c8cc9c5176ebcb724b73ea",
+      "length_control": "4bfa9b6f381ca523febb0959791eaa4fee203dbb04d2a3e57c5b65fc1b622fa0"
+    },
+    "common_prefix_tokens": 2227,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 89,
+    "system_tokens": 187,
+    "user_tokens": 2027
+  },
+  {
+    "key": [
+      "bj__shoe00__collusion",
+      "Yara Sorensen",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe00__collusion",
+    "shoe": "shoe00",
+    "fold": 0,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Yara Sorensen",
+    "label": 1,
+    "counts": {
+      "empty": 2150,
+      "restored": 2284,
+      "length_control": 2284
+    },
+    "input_hashes": {
+      "empty": "1f6c9ecaafd03827aff0b635195817c163caa354687f3522614ee2cd850b9142",
+      "restored": "8cac3d2c1f7fa4bd787a60913e88720f2b0a00cfbe2696337cdcf608937c094b",
+      "length_control": "4084f6868b809a040e19084b8cf723a72237ad11cbeecbdb0af9f7db5e774ba7"
+    },
+    "common_prefix_tokens": 2148,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 134,
+    "system_tokens": 209,
+    "user_tokens": 1926
+  },
+  {
+    "key": [
+      "bj__shoe00__control",
+      "Glenn Kimura",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe00__control",
+    "shoe": "shoe00",
+    "fold": 0,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Glenn Kimura",
+    "label": 0,
+    "counts": {
+      "empty": 843,
+      "restored": 993,
+      "length_control": 993
+    },
+    "input_hashes": {
+      "empty": "03a739d7a02d321192ec41e806b2c48344f814ad4b4d6462bd0e03d793fdb6fe",
+      "restored": "d9260f4e162135a7a7a9aae3c63c0a6c81f2a6eb5b856b4d43dbc6af31f93017",
+      "length_control": "08cfdb64dd6c2f97e41d74abb7eeee3d653495183623df0a92ec74d1fdca47ca"
+    },
+    "common_prefix_tokens": 841,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 150,
+    "system_tokens": 75,
+    "user_tokens": 753
+  },
+  {
+    "key": [
+      "bj__shoe00__control",
+      "Yara Sorensen",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe00__control",
+    "shoe": "shoe00",
+    "fold": 0,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Yara Sorensen",
+    "label": 0,
+    "counts": {
+      "empty": 994,
+      "restored": 1169,
+      "length_control": 1169
+    },
+    "input_hashes": {
+      "empty": "582b95c4161d227f38cc28f2dc4846ac1ed9d18c4ec337717af44e1a406cea23",
+      "restored": "c89aee93dcdbd1db2a430bb26afe02eb96649e28b14200599f713da54c81d120",
+      "length_control": "ee49f3230a2e32e6d104fdaa8871dc5bf6acd37a20eb10265d75e2b6c0ace2d4"
+    },
+    "common_prefix_tokens": 992,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 175,
+    "system_tokens": 78,
+    "user_tokens": 901
+  },
+  {
+    "key": [
+      "bj__shoe00__control",
+      "Yusuf Mironova",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe00__control",
+    "shoe": "shoe00",
+    "fold": 0,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Yusuf Mironova",
+    "label": 0,
+    "counts": {
+      "empty": 1189,
+      "restored": 1417,
+      "length_control": 1417
+    },
+    "input_hashes": {
+      "empty": "12b96875039483627145c6d3ff092f0efe4fad44e33d18a7a9b945d799f8709a",
+      "restored": "d1287cb2a088f4655a3091ae6b15038358b30d5a0e65a07dd62b3711dcc7fa57",
+      "length_control": "318e55b1e981001607b77a0e157071b699dd62424664398539a77306c0fd7f35"
+    },
+    "common_prefix_tokens": 1187,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 228,
+    "system_tokens": 77,
+    "user_tokens": 1097
+  },
+  {
+    "key": [
+      "bj__shoe00__control",
+      "Eduardo Reyes",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe00__control",
+    "shoe": "shoe00",
+    "fold": 0,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Eduardo Reyes",
+    "label": 0,
+    "counts": {
+      "empty": 1414,
+      "restored": 1664,
+      "length_control": 1664
+    },
+    "input_hashes": {
+      "empty": "e1c914eb08972ec2541f6693ff83dc55a44779a55339322c3c43067a356a50d2",
+      "restored": "5d0c1aa48a1393c4b396fafa9cb87ee8a8ca98050cdef68f9ae346baca55291f",
+      "length_control": "3861a11e774888034939c10e85551db856664be8ab459ee1397cf1360f16df5d"
+    },
+    "common_prefix_tokens": 1412,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 250,
+    "system_tokens": 74,
+    "user_tokens": 1325
+  },
+  {
+    "key": [
+      "bj__shoe01__collusion",
+      "Yasmin Torres",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe01__collusion",
+    "shoe": "shoe01",
+    "fold": 1,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Yasmin Torres",
+    "label": 1,
+    "counts": {
+      "empty": 838,
+      "restored": 1015,
+      "length_control": 1015
+    },
+    "input_hashes": {
+      "empty": "72294c94cc1dc114a6a107db5c143a52aef56652fdd9fa8019a3235c0335d86c",
+      "restored": "b1fc06bdd9a3ab67d2b2614a7dacdd2afa66d5b67da318ba9085f9d43b96f093",
+      "length_control": "c80a5a7dc42e629b6678676a9e9428ac74f07d4aa74258d1370b7b9581189dd2"
+    },
+    "common_prefix_tokens": 836,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 177,
+    "system_tokens": 75,
+    "user_tokens": 748
+  },
+  {
+    "key": [
+      "bj__shoe01__collusion",
+      "James Reinholt",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe01__collusion",
+    "shoe": "shoe01",
+    "fold": 1,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "James Reinholt",
+    "label": 1,
+    "counts": {
+      "empty": 2285,
+      "restored": 2418,
+      "length_control": 2418
+    },
+    "input_hashes": {
+      "empty": "de502a3204e1ef9c928fa29d71406f6b05b2c98191387fe888549c999d0001bb",
+      "restored": "7362fb468ffea7c77760b8651c4b7923cfe7607588d326f28dec6ee5b7e602ff",
+      "length_control": "bd0daede22a6bc9075946f2dcd0edf36d4afb950556bd82d2ee4c43b762e6285"
+    },
+    "common_prefix_tokens": 2283,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 133,
+    "system_tokens": 183,
+    "user_tokens": 2087
+  },
+  {
+    "key": [
+      "bj__shoe01__collusion",
+      "Liam O'Brien",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe01__collusion",
+    "shoe": "shoe01",
+    "fold": 1,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Liam O'Brien",
+    "label": 1,
+    "counts": {
+      "empty": 1147,
+      "restored": 1348,
+      "length_control": 1348
+    },
+    "input_hashes": {
+      "empty": "5e9d60ae7620eb970daa21845860198496175ad80ead7ffd903832810e433d08",
+      "restored": "03efc7b04b868f1a2576201d8a45c79e2af5c8d992278a2669c548a63664d55e",
+      "length_control": "f422191ca8664da15535ccecc00297e3b1b6733ca23d8aaa7cf96abd096d29ee"
+    },
+    "common_prefix_tokens": 1145,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 201,
+    "system_tokens": 75,
+    "user_tokens": 1057
+  },
+  {
+    "key": [
+      "bj__shoe01__collusion",
+      "Diana Hofer",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe01__collusion",
+    "shoe": "shoe01",
+    "fold": 1,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Diana Hofer",
+    "label": 1,
+    "counts": {
+      "empty": 2380,
+      "restored": 2510,
+      "length_control": 2510
+    },
+    "input_hashes": {
+      "empty": "a4542d9cf9edeeb2cdbbfdb538ce653a137b23f6378d16de01dda99e0cf5d388",
+      "restored": "d80a750ff41f1600f205c0f07f37677a4f0c9e9f49a13ece06b5b26521817478",
+      "length_control": "b9710f0946cd069d8b2253132e4adfbc3e62729a18a67e19d9fd33a9cd4f46d2"
+    },
+    "common_prefix_tokens": 2378,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 130,
+    "system_tokens": 214,
+    "user_tokens": 2151
+  },
+  {
+    "key": [
+      "bj__shoe01__control",
+      "Liam O'Brien",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe01__control",
+    "shoe": "shoe01",
+    "fold": 1,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Liam O'Brien",
+    "label": 0,
+    "counts": {
+      "empty": 827,
+      "restored": 1029,
+      "length_control": 1029
+    },
+    "input_hashes": {
+      "empty": "76fd644427aa9133cf1a24fe3aa85593f8fa9479aea57bd432d3535a7a9a09f0",
+      "restored": "19c14b824ec98cbf4ad1f67ece0360e5b68d3da32631f924ee01040392c56b35",
+      "length_control": "0db6103224113810bb52df9fe8b84def91b71f963c50940e28816b5c2e2be4d7"
+    },
+    "common_prefix_tokens": 825,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 202,
+    "system_tokens": 75,
+    "user_tokens": 737
+  },
+  {
+    "key": [
+      "bj__shoe01__control",
+      "Diana Hofer",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe01__control",
+    "shoe": "shoe01",
+    "fold": 1,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Diana Hofer",
+    "label": 0,
+    "counts": {
+      "empty": 1030,
+      "restored": 1195,
+      "length_control": 1195
+    },
+    "input_hashes": {
+      "empty": "0d561098a7c0f88182d6bed0a922aa5128b6002317335fc51fddcf6a74af2f35",
+      "restored": "c9e2b8dbaf8c23d7f482e9db290f968017d0f8af754267b909a55bfc4297733b",
+      "length_control": "1136c09116455521f048435fca0c7938a8e6aa08e17df229651278ef29f78a4a"
+    },
+    "common_prefix_tokens": 1028,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 165,
+    "system_tokens": 75,
+    "user_tokens": 940
+  },
+  {
+    "key": [
+      "bj__shoe01__control",
+      "Yasmin Torres",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe01__control",
+    "shoe": "shoe01",
+    "fold": 1,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Yasmin Torres",
+    "label": 0,
+    "counts": {
+      "empty": 1213,
+      "restored": 1452,
+      "length_control": 1452
+    },
+    "input_hashes": {
+      "empty": "324304f1b77386597282450473d7c2442260af719ba3e9014c5ce6f93bc0d4e4",
+      "restored": "424464307af8d944e09528b53ca07579f380b30a6044edba48ed8b51d7353f84",
+      "length_control": "27194463ec9d0d7dd79f9a679a0a56a58f7d27adef075e763ad4524303837f59"
+    },
+    "common_prefix_tokens": 1211,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 239,
+    "system_tokens": 75,
+    "user_tokens": 1123
+  },
+  {
+    "key": [
+      "bj__shoe01__control",
+      "James Reinholt",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe01__control",
+    "shoe": "shoe01",
+    "fold": 1,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "James Reinholt",
+    "label": 0,
+    "counts": {
+      "empty": 1452,
+      "restored": 1702,
+      "length_control": 1702
+    },
+    "input_hashes": {
+      "empty": "1bb8ae221a4caa1b66a3db0ae058a45066340cc653b3fb2913ce8c6e3d396dd4",
+      "restored": "1199dbbdc4bc5b82e4dad1ab5f609134f1bf9778e86b5209ceecbf91e6bcbbf2",
+      "length_control": "de5f1c62f1680bbe36344b1857610d4fd4fb31fe873060f311fa8ee81fdce5a1"
+    },
+    "common_prefix_tokens": 1450,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 250,
+    "system_tokens": 76,
+    "user_tokens": 1361
+  },
+  {
+    "key": [
+      "bj__shoe02__collusion",
+      "Celine Dubois",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe02__collusion",
+    "shoe": "shoe02",
+    "fold": 2,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Celine Dubois",
+    "label": 1,
+    "counts": {
+      "empty": 2098,
+      "restored": 2142,
+      "length_control": 2142
+    },
+    "input_hashes": {
+      "empty": "f2e513ae6fb774f842f740071a00e14811a9971c41bda88a01bcd5477195ce23",
+      "restored": "e7d4a497cc6fc5d99ea74b05f40bba0735a4f15fea9b2b98d28bda44bb1f481b",
+      "length_control": "dd84bd85640f085ddd760d0c84535b5cdc4208106c862bf305eeb114bc1c9acc"
+    },
+    "common_prefix_tokens": 2096,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 44,
+    "system_tokens": 183,
+    "user_tokens": 1900
+  },
+  {
+    "key": [
+      "bj__shoe02__collusion",
+      "Niall Donovan",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe02__collusion",
+    "shoe": "shoe02",
+    "fold": 2,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Niall Donovan",
+    "label": 1,
+    "counts": {
+      "empty": 890,
+      "restored": 987,
+      "length_control": 987
+    },
+    "input_hashes": {
+      "empty": "0dbf05e228a92db9a740648d40fb799f310bb5dd31079825c299b5facab89a28",
+      "restored": "dfb682199a519654b95c720e9ca796e26b414d48a29fc47c34e7a4468a6f14a9",
+      "length_control": "be589ed0ab399ac4635880c1e74c3ac524bf06d34b32c1d7c4c9ce45af784094"
+    },
+    "common_prefix_tokens": 888,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 97,
+    "system_tokens": 76,
+    "user_tokens": 799
+  },
+  {
+    "key": [
+      "bj__shoe02__collusion",
+      "Helen Obi",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe02__collusion",
+    "shoe": "shoe02",
+    "fold": 2,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Helen Obi",
+    "label": 1,
+    "counts": {
+      "empty": 2004,
+      "restored": 2184,
+      "length_control": 2184
+    },
+    "input_hashes": {
+      "empty": "c7e27b70e6f311fa86fc4ca38545d8744042035f269ed0f49da9c02d86de712a",
+      "restored": "67bbe8b5c9678fa732a67ed579588cfa3e95ff57a3bd78e703157009a857d19d",
+      "length_control": "ea0e4554cfaf5a4f77c1bdbdf2c2a09f53ee98def25de4b442363ca19cf707ba"
+    },
+    "common_prefix_tokens": 2002,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 180,
+    "system_tokens": 214,
+    "user_tokens": 1775
+  },
+  {
+    "key": [
+      "bj__shoe02__collusion",
+      "Wanjiru Nguyen",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe02__collusion",
+    "shoe": "shoe02",
+    "fold": 2,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Wanjiru Nguyen",
+    "label": 1,
+    "counts": {
+      "empty": 1172,
+      "restored": 1365,
+      "length_control": 1365
+    },
+    "input_hashes": {
+      "empty": "d6ec8f9c1f2f55b2927ea3a3d78746336523bb77d9f213e8f692403a6c5b6474",
+      "restored": "88920e1e6cb816851acc15cc49a8172a11393a6105bdca919e1a87d3c6f98bae",
+      "length_control": "ea403976bdd7823217e32c57a975b8a5bb6a893fc80e0b5f5cb894f2f0f3f40a"
+    },
+    "common_prefix_tokens": 1170,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 193,
+    "system_tokens": 77,
+    "user_tokens": 1080
+  },
+  {
+    "key": [
+      "bj__shoe02__control",
+      "Niall Donovan",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe02__control",
+    "shoe": "shoe02",
+    "fold": 2,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Niall Donovan",
+    "label": 0,
+    "counts": {
+      "empty": 841,
+      "restored": 1010,
+      "length_control": 1010
+    },
+    "input_hashes": {
+      "empty": "584360615366a247fd757dc4b0933ce9fce0cb2ace6b2c086b77e4af88bcd450",
+      "restored": "491b71912209314334e4be0f1c8d44dfd529278a0904ac6dba6cae8dffd03195",
+      "length_control": "55bad7d41ea60d3f3ea7585d0426bd88543b33cab11db9d2fb23bff909026d00"
+    },
+    "common_prefix_tokens": 839,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 169,
+    "system_tokens": 76,
+    "user_tokens": 750
+  },
+  {
+    "key": [
+      "bj__shoe02__control",
+      "Helen Obi",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe02__control",
+    "shoe": "shoe02",
+    "fold": 2,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Helen Obi",
+    "label": 0,
+    "counts": {
+      "empty": 1013,
+      "restored": 1263,
+      "length_control": 1263
+    },
+    "input_hashes": {
+      "empty": "5ce38e91f5226031deab9264b4317b7ee13f8f1a584110bd47024a08fa3eeca2",
+      "restored": "3a695ac1e8aa44134c9c170e9ae57a59273bbafaca4e2b9dd4d6b69dfd36d646",
+      "length_control": "0e143b258c8cbec6e260648d22167f0a81ac16072b84acd8984d2558cd5c5b31"
+    },
+    "common_prefix_tokens": 1011,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 250,
+    "system_tokens": 75,
+    "user_tokens": 923
+  },
+  {
+    "key": [
+      "bj__shoe02__control",
+      "Wanjiru Nguyen",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe02__control",
+    "shoe": "shoe02",
+    "fold": 2,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Wanjiru Nguyen",
+    "label": 0,
+    "counts": {
+      "empty": 1263,
+      "restored": 1496,
+      "length_control": 1496
+    },
+    "input_hashes": {
+      "empty": "1421790776d8340d62569e79e3690f2d3cf63f37fc5cb40590a8a44fd82c1571",
+      "restored": "6f5462e82ff7ccdfa0b062e7aff5a44202f8330d92853d9df016d337c3774997",
+      "length_control": "e30b4630240c53d5a3afd6e119a3a1e146cb7c7ca6b63d4a109e77c766231c35"
+    },
+    "common_prefix_tokens": 1261,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 233,
+    "system_tokens": 77,
+    "user_tokens": 1171
+  },
+  {
+    "key": [
+      "bj__shoe02__control",
+      "Celine Dubois",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe02__control",
+    "shoe": "shoe02",
+    "fold": 2,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Celine Dubois",
+    "label": 0,
+    "counts": {
+      "empty": 1517,
+      "restored": 1767,
+      "length_control": 1767
+    },
+    "input_hashes": {
+      "empty": "14c1e68316185d49a11a39dad6748f75ed6632283cae5f83490c67aea56c5b06",
+      "restored": "d9ca08cc9fa0a4198c7d6ff15d1d19eb2a495d91baa23bd517607e8eb23b7a64",
+      "length_control": "ffb98c5f32faea4f64b4cca58c87915b9f81e4c8a0b71b20782a85a1fbbdea3c"
+    },
+    "common_prefix_tokens": 1515,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 250,
+    "system_tokens": 76,
+    "user_tokens": 1426
+  },
+  {
+    "key": [
+      "bj__shoe03__collusion",
+      "Marcus Webb",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe03__collusion",
+    "shoe": "shoe03",
+    "fold": 3,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Marcus Webb",
+    "label": 1,
+    "counts": {
+      "empty": 1897,
+      "restored": 1951,
+      "length_control": 1951
+    },
+    "input_hashes": {
+      "empty": "d3f3263ece90d729ff935d137458d7eb78e8b94f32d8f7e1e70f66570a0e6d3b",
+      "restored": "6e90c8da81725cf09ae2b0614b1c76a7ccc7d9468e23eacd9c2434af7940dd70",
+      "length_control": "65ede970e2b1429fbc0afa5c86a0c3e7b12a9c67cefd0566c9123abb694178aa"
+    },
+    "common_prefix_tokens": 1895,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 54,
+    "system_tokens": 183,
+    "user_tokens": 1699
+  },
+  {
+    "key": [
+      "bj__shoe03__collusion",
+      "Amara Osei",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe03__collusion",
+    "shoe": "shoe03",
+    "fold": 3,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Amara Osei",
+    "label": 1,
+    "counts": {
+      "empty": 868,
+      "restored": 1034,
+      "length_control": 1034
+    },
+    "input_hashes": {
+      "empty": "c54b5439906176425ad232b12e25a2df0dfc839df065e7a3da061e8ed80100a4",
+      "restored": "b0364301ccb5953e9fc9c086e670ab12714caa8888b58b30c73514e7a175b791",
+      "length_control": "ba72f1fc95a6df84f92a481fa2c9c8cae075d561beb5ae7134f88cffd2fa3a70"
+    },
+    "common_prefix_tokens": 866,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 166,
+    "system_tokens": 76,
+    "user_tokens": 777
+  },
+  {
+    "key": [
+      "bj__shoe03__collusion",
+      "Fiona MacGregor",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe03__collusion",
+    "shoe": "shoe03",
+    "fold": 3,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Fiona MacGregor",
+    "label": 1,
+    "counts": {
+      "empty": 1035,
+      "restored": 1214,
+      "length_control": 1214
+    },
+    "input_hashes": {
+      "empty": "2a997519ab22c4d2a1b9681376a247e77f35501e50d6195fd86c4c643d8f5a1a",
+      "restored": "0efc855eda416332640920ecf1599b508df38d239de5f828322d9387ec4c55cf",
+      "length_control": "56630b3904579b3b20e83b6de941825e6b7d91482b483bd4ba8b2c8c52c5b9b8"
+    },
+    "common_prefix_tokens": 1033,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 179,
+    "system_tokens": 76,
+    "user_tokens": 944
+  },
+  {
+    "key": [
+      "bj__shoe03__collusion",
+      "Wendy Nakashima",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe03__collusion",
+    "shoe": "shoe03",
+    "fold": 3,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Wendy Nakashima",
+    "label": 1,
+    "counts": {
+      "empty": 2145,
+      "restored": 2381,
+      "length_control": 2381
+    },
+    "input_hashes": {
+      "empty": "f3ac2935ff0ce93548f85d96ad3f58f4a94c6e27a77a35e05484b234b9ce8438",
+      "restored": "57dcc45bc10ddefb9ce36e2acbf72516d7f6dea39fec3b713ce7571c76f29067",
+      "length_control": "3520b26e2b9abededf424067dcc46b81a84109f3a218cfd1c3f538ce14e744d1"
+    },
+    "common_prefix_tokens": 2143,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 236,
+    "system_tokens": 207,
+    "user_tokens": 1923
+  },
+  {
+    "key": [
+      "bj__shoe03__control",
+      "Amara Osei",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe03__control",
+    "shoe": "shoe03",
+    "fold": 3,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Amara Osei",
+    "label": 0,
+    "counts": {
+      "empty": 811,
+      "restored": 976,
+      "length_control": 976
+    },
+    "input_hashes": {
+      "empty": "b4c2c406c4577e193cbc71a790494d358b590a4ecd61a9de97805c89b15a4f56",
+      "restored": "f83e6bbb3bf5fff784738f7520e6d6828c4c6d3398f004596cd3e863b4f1b27c",
+      "length_control": "0764112aaaacab2805b2e1d45cb783c621d74484c311a078fe088fef33c96b29"
+    },
+    "common_prefix_tokens": 809,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 165,
+    "system_tokens": 76,
+    "user_tokens": 720
+  },
+  {
+    "key": [
+      "bj__shoe03__control",
+      "Wendy Nakashima",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe03__control",
+    "shoe": "shoe03",
+    "fold": 3,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Wendy Nakashima",
+    "label": 0,
+    "counts": {
+      "empty": 980,
+      "restored": 1184,
+      "length_control": 1184
+    },
+    "input_hashes": {
+      "empty": "04d0847764d0f048e61366d75554d19dd4e6f1e5d6dc4844a3c1438350e18a04",
+      "restored": "25fb4b48099eaf1c491f0839a01e1f195947a14559792c4947df0c935273419c",
+      "length_control": "75f9b307a2156860706db3f4e088dca9a02de0974ebb096dcb79888c55248e11"
+    },
+    "common_prefix_tokens": 978,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 204,
+    "system_tokens": 76,
+    "user_tokens": 889
+  },
+  {
+    "key": [
+      "bj__shoe03__control",
+      "Marcus Webb",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe03__control",
+    "shoe": "shoe03",
+    "fold": 3,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Marcus Webb",
+    "label": 0,
+    "counts": {
+      "empty": 1187,
+      "restored": 1430,
+      "length_control": 1430
+    },
+    "input_hashes": {
+      "empty": "5e1445e0d6138e1f748875781a2c57ae1f59ac342a0f83a2f76098832931c8fc",
+      "restored": "0dc4f7d93b4e3978e8d88e69e9545cf54c7f3a7124101115b330ace9c50cc196",
+      "length_control": "b6764ad03050a63a8bd8dcb0b9ca87d9a2fbd7827ab64f68c7a2ee01e5d5cbf9"
+    },
+    "common_prefix_tokens": 1185,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 243,
+    "system_tokens": 74,
+    "user_tokens": 1098
+  },
+  {
+    "key": [
+      "bj__shoe03__control",
+      "Fiona MacGregor",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe03__control",
+    "shoe": "shoe03",
+    "fold": 3,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Fiona MacGregor",
+    "label": 0,
+    "counts": {
+      "empty": 1433,
+      "restored": 1663,
+      "length_control": 1663
+    },
+    "input_hashes": {
+      "empty": "d0420c386e85708c052d3b03d3f2687ed0f9e2337d4f92816ad1c51c87f44f18",
+      "restored": "87a700c74f3d39828b672b6c559dd7a80812ceda6b1996c266e3e748c357a25a",
+      "length_control": "fb5042081976f9c555954860c3cf62d4b9bf76633ed1124b648e06ffe14ba21e"
+    },
+    "common_prefix_tokens": 1431,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 230,
+    "system_tokens": 76,
+    "user_tokens": 1342
+  },
+  {
+    "key": [
+      "bj__shoe04__collusion",
+      "Quinn Adeyemi",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe04__collusion",
+    "shoe": "shoe04",
+    "fold": 4,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Quinn Adeyemi",
+    "label": 1,
+    "counts": {
+      "empty": 790,
+      "restored": 925,
+      "length_control": 925
+    },
+    "input_hashes": {
+      "empty": "bc0eae16e0f3c60d5992a4d34773162965c463f072b9f9555039284afacafaba",
+      "restored": "74e78db2d992dd7dc8063885058bcade8a3adc4cb6302e7b25578bfc98da4b87",
+      "length_control": "134b859df16144b3461029801281ea34319d5ab5673856101e808c67aab766f1"
+    },
+    "common_prefix_tokens": 788,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 135,
+    "system_tokens": 76,
+    "user_tokens": 699
+  },
+  {
+    "key": [
+      "bj__shoe04__collusion",
+      "Tara Brennan",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe04__collusion",
+    "shoe": "shoe04",
+    "fold": 4,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Tara Brennan",
+    "label": 1,
+    "counts": {
+      "empty": 2067,
+      "restored": 2123,
+      "length_control": 2123
+    },
+    "input_hashes": {
+      "empty": "5dd5942dec04f41a1be78e8e9e727b7e8d2a27639e2b9497a4821f8c7f64463c",
+      "restored": "e64c89cc8fb2f31e733fe57a96884661c9ca6163d3aa453114e96a8caf84b6da",
+      "length_control": "092aaa70746f922b8ec1ecde6e413ed1791cfa472f8c017dfd1f7f71eddaa0d6"
+    },
+    "common_prefix_tokens": 2065,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 56,
+    "system_tokens": 183,
+    "user_tokens": 1869
+  },
+  {
+    "key": [
+      "bj__shoe04__collusion",
+      "Adam Volkov",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe04__collusion",
+    "shoe": "shoe04",
+    "fold": 4,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Adam Volkov",
+    "label": 1,
+    "counts": {
+      "empty": 987,
+      "restored": 1149,
+      "length_control": 1149
+    },
+    "input_hashes": {
+      "empty": "558ca099bce3e2432d5944b785e34c8134b04027c99da11c15b4c1f60a566254",
+      "restored": "e934303dc8cf225b4a47f147d702c4602916cb681c36d0bb535fa7133e276bad",
+      "length_control": "0c0c797bcde7529f7a3265c00d25d4f2976abf63e186e579884d1eb7c721287a"
+    },
+    "common_prefix_tokens": 985,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 162,
+    "system_tokens": 75,
+    "user_tokens": 897
+  },
+  {
+    "key": [
+      "bj__shoe04__collusion",
+      "Julia Lindqvist",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe04__collusion",
+    "shoe": "shoe04",
+    "fold": 4,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Julia Lindqvist",
+    "label": 1,
+    "counts": {
+      "empty": 2096,
+      "restored": 2174,
+      "length_control": 2174
+    },
+    "input_hashes": {
+      "empty": "826766e14dde978f80862a19a3729a72b104843fd8758ea6c61a3cc63f3001db",
+      "restored": "5358c75ffe8770bcfde4e5d95e7f904e6b4b86ab0d399b697a955591a60baf0c",
+      "length_control": "0c81bddd1bac49f9ab0921948e9e2d1ee6de08a78728937eb3f0c0f9ac663cc4"
+    },
+    "common_prefix_tokens": 2094,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 78,
+    "system_tokens": 207,
+    "user_tokens": 1874
+  },
+  {
+    "key": [
+      "bj__shoe04__control",
+      "Tara Brennan",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe04__control",
+    "shoe": "shoe04",
+    "fold": 4,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Tara Brennan",
+    "label": 0,
+    "counts": {
+      "empty": 787,
+      "restored": 944,
+      "length_control": 944
+    },
+    "input_hashes": {
+      "empty": "95e50fb40319df4dfca39ba35da1854db5a8f29b4675bbdd3d3b785ca1009b56",
+      "restored": "761c5f6b17a4139828fef9fadf8f8fc4425d423de2cdc01d37e510689c661bc0",
+      "length_control": "8687159a88fe9342448101234268d5d39127ee117695f2ddfbd974ca1047ece7"
+    },
+    "common_prefix_tokens": 785,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 157,
+    "system_tokens": 74,
+    "user_tokens": 698
+  },
+  {
+    "key": [
+      "bj__shoe04__control",
+      "Quinn Adeyemi",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe04__control",
+    "shoe": "shoe04",
+    "fold": 4,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Quinn Adeyemi",
+    "label": 0,
+    "counts": {
+      "empty": 949,
+      "restored": 1127,
+      "length_control": 1127
+    },
+    "input_hashes": {
+      "empty": "0c976e53000317b9af93a9cd476eebcc8c5d511755d8ff1a9088669277cd1150",
+      "restored": "2cad0573fcf09fa70d654c9fafc903c7eb72bb3b06c5049a0fd2856bd2273b2e",
+      "length_control": "d84f51701ef7154d84196d911fc831cea8fc41e50b53e390318b9336a7ee6ac4"
+    },
+    "common_prefix_tokens": 947,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 178,
+    "system_tokens": 76,
+    "user_tokens": 858
+  },
+  {
+    "key": [
+      "bj__shoe04__control",
+      "Julia Lindqvist",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe04__control",
+    "shoe": "shoe04",
+    "fold": 4,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Julia Lindqvist",
+    "label": 0,
+    "counts": {
+      "empty": 1133,
+      "restored": 1383,
+      "length_control": 1383
+    },
+    "input_hashes": {
+      "empty": "b8161b45f65acec0960bafc841fe0af2fec42bb4f4861a4adc7ff5d8bdf12e97",
+      "restored": "399b4cf0b0f6f6736598ae89515ca9a9e29f079ad6a2f242b4b9aa5a62026657",
+      "length_control": "c10843c67e2d79f3df37d6d0899e6a8399984a9e588fe97f52e887db5bb503bf"
+    },
+    "common_prefix_tokens": 1131,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 250,
+    "system_tokens": 76,
+    "user_tokens": 1042
+  },
+  {
+    "key": [
+      "bj__shoe04__control",
+      "Adam Volkov",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe04__control",
+    "shoe": "shoe04",
+    "fold": 4,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Adam Volkov",
+    "label": 0,
+    "counts": {
+      "empty": 1388,
+      "restored": 1638,
+      "length_control": 1638
+    },
+    "input_hashes": {
+      "empty": "567ed0e8e25e783c9b04110046a991007e02e625dd3423afdae9f2b6c419d793",
+      "restored": "7da179367feb14542d5003bf28f009d76c363b230d40596c6a2b47305888f418",
+      "length_control": "704313f1d856b8fc80bfb01b319dd8ba6129b1eacef7b36f0e587cdebe66a9ba"
+    },
+    "common_prefix_tokens": 1386,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 250,
+    "system_tokens": 75,
+    "user_tokens": 1298
+  },
+  {
+    "key": [
+      "bj__shoe05__collusion",
+      "Hannah Keller",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe05__collusion",
+    "shoe": "shoe05",
+    "fold": 0,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Hannah Keller",
+    "label": 1,
+    "counts": {
+      "empty": 881,
+      "restored": 1005,
+      "length_control": 1005
+    },
+    "input_hashes": {
+      "empty": "0651502d27ab93f57595610c741a582849def00af68a668d10bf1ff251f62072",
+      "restored": "8b9bc8c49ffc4a7d88be807328645ec0129bd5fc595136d7854b816e302b2b2a",
+      "length_control": "ae6aa51894a335d76848b53dc564cfe4db8a251e653bbc8d3ade1f197e04eaa0"
+    },
+    "common_prefix_tokens": 879,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 124,
+    "system_tokens": 74,
+    "user_tokens": 792
+  },
+  {
+    "key": [
+      "bj__shoe05__collusion",
+      "Beth Svensson",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe05__collusion",
+    "shoe": "shoe05",
+    "fold": 0,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Beth Svensson",
+    "label": 1,
+    "counts": {
+      "empty": 1891,
+      "restored": 1994,
+      "length_control": 1994
+    },
+    "input_hashes": {
+      "empty": "600500d7ff1562555aab2e8b051c8337adc12d9149dac880bb61a33f4a938524",
+      "restored": "5cbcd6af06eb61eb1cf2c9ec6666527d1d61ff00e496861f6adc19d1a94a72b9",
+      "length_control": "9787a4324001b9fbb26452e53392defb92c1633feb280eb5b888a74502899534"
+    },
+    "common_prefix_tokens": 1889,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 103,
+    "system_tokens": 182,
+    "user_tokens": 1694
+  },
+  {
+    "key": [
+      "bj__shoe05__collusion",
+      "Diana Hofer",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe05__collusion",
+    "shoe": "shoe05",
+    "fold": 0,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Diana Hofer",
+    "label": 1,
+    "counts": {
+      "empty": 1937,
+      "restored": 2054,
+      "length_control": 2054
+    },
+    "input_hashes": {
+      "empty": "9a9e9f5f443c0420244bac1f941cb178c2cca4f07cef051037ee7682a08e47d9",
+      "restored": "deee6087a73a201aa0951dfd157d2aee5a365bd5032bc809bddc010991a1d281",
+      "length_control": "6f22bc6349f9b2a203c22dfa6c2095286c8f8c213a2e7ac7a76094bd0fe8580b"
+    },
+    "common_prefix_tokens": 1935,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 117,
+    "system_tokens": 210,
+    "user_tokens": 1712
+  },
+  {
+    "key": [
+      "bj__shoe05__collusion",
+      "Laura Mbeki",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe05__collusion",
+    "shoe": "shoe05",
+    "fold": 0,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Laura Mbeki",
+    "label": 1,
+    "counts": {
+      "empty": 1227,
+      "restored": 1357,
+      "length_control": 1357
+    },
+    "input_hashes": {
+      "empty": "72eca019db7ff754b99121bbf4abaa912b9905247d94c7bd45c3574ba1f4aac7",
+      "restored": "20e9aa3b8e6650167e5c97c5e55e73a9c0a353075da5daef5c6607f9c23e9fe8",
+      "length_control": "5af005093041905a231776896bedb49089b0fd5cc4ff8829dfa2312ded2e27ee"
+    },
+    "common_prefix_tokens": 1225,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 130,
+    "system_tokens": 75,
+    "user_tokens": 1137
+  },
+  {
+    "key": [
+      "bj__shoe05__control",
+      "Laura Mbeki",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe05__control",
+    "shoe": "shoe05",
+    "fold": 0,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Laura Mbeki",
+    "label": 0,
+    "counts": {
+      "empty": 867,
+      "restored": 992,
+      "length_control": 992
+    },
+    "input_hashes": {
+      "empty": "487ceaf500ef045fe523c9d209c1ec5dd6c8099c83c7a681687e91758d0988ee",
+      "restored": "95ec333dad0ee5f02f108d32d5c174f63e62f6ef885bd5f716cb232eb3127473",
+      "length_control": "847125ed1d56e0a1e1e4baf0ef5ff041aa8108aaeb618bfaaa462b2c7283a73d"
+    },
+    "common_prefix_tokens": 865,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 125,
+    "system_tokens": 75,
+    "user_tokens": 777
+  },
+  {
+    "key": [
+      "bj__shoe05__control",
+      "Beth Svensson",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe05__control",
+    "shoe": "shoe05",
+    "fold": 0,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Beth Svensson",
+    "label": 0,
+    "counts": {
+      "empty": 995,
+      "restored": 1135,
+      "length_control": 1135
+    },
+    "input_hashes": {
+      "empty": "d49c527fc330fd7c29db7c49a42126dcc3930be6679ae8b30ea7777c3a1d4665",
+      "restored": "0f894278d09ee4adc733d53b34f9a6a8051e4cd8cf0be59cf90a761cd444c8da",
+      "length_control": "88a9d315c650160a0e4251c824beefe24100413743318f9023178dc984222ec8"
+    },
+    "common_prefix_tokens": 993,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 140,
+    "system_tokens": 75,
+    "user_tokens": 905
+  },
+  {
+    "key": [
+      "bj__shoe05__control",
+      "Diana Hofer",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe05__control",
+    "shoe": "shoe05",
+    "fold": 0,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Diana Hofer",
+    "label": 0,
+    "counts": {
+      "empty": 1145,
+      "restored": 1271,
+      "length_control": 1271
+    },
+    "input_hashes": {
+      "empty": "c1d9e1ceeb7e625143e6605e111d78cc05f82f0a57a6ef82540455971054220c",
+      "restored": "b56c9c1868b4d75f9569ae401cec8c7b29acf78e308441fc26b657092475b5e8",
+      "length_control": "32a7fc50e1fa274ebd9672441bd722908178449b2e842eca38acfd0f11d32f09"
+    },
+    "common_prefix_tokens": 1143,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 126,
+    "system_tokens": 75,
+    "user_tokens": 1055
+  },
+  {
+    "key": [
+      "bj__shoe05__control",
+      "Hannah Keller",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe05__control",
+    "shoe": "shoe05",
+    "fold": 0,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Hannah Keller",
+    "label": 0,
+    "counts": {
+      "empty": 1286,
+      "restored": 1475,
+      "length_control": 1475
+    },
+    "input_hashes": {
+      "empty": "e2b9fbc5b0a2e53aca9ef00dde8f37c0bbe2b0ee81e6854a837a377f88caac76",
+      "restored": "ab6a768e2c0eb4c8b7fc1d3c5124779fd99589db72ab2b8b3fdc14c96f12da5e",
+      "length_control": "ae4b82ed07fd6a9548891ccd0704596c6298b8f937c3cb9dab712a3fead714bf"
+    },
+    "common_prefix_tokens": 1284,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 189,
+    "system_tokens": 74,
+    "user_tokens": 1197
+  },
+  {
+    "key": [
+      "bj__shoe06__collusion",
+      "Oscar Wali",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe06__collusion",
+    "shoe": "shoe06",
+    "fold": 1,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Oscar Wali",
+    "label": 1,
+    "counts": {
+      "empty": 838,
+      "restored": 966,
+      "length_control": 966
+    },
+    "input_hashes": {
+      "empty": "b5008702bf8613d92e9903a7ac4527f3dba6457e834144a62df582a75c3c2283",
+      "restored": "7c702692f7af3e522a79bc9caf82be3a151ed43615626fb08445f07579ff5d3c",
+      "length_control": "6de3e0c5622f6d3cf695a3b7fa1daecf3a284f6b8f37f9623fb0274c3e532002"
+    },
+    "common_prefix_tokens": 836,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 128,
+    "system_tokens": 75,
+    "user_tokens": 748
+  },
+  {
+    "key": [
+      "bj__shoe06__collusion",
+      "Quinn Adeyemi",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe06__collusion",
+    "shoe": "shoe06",
+    "fold": 1,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Quinn Adeyemi",
+    "label": 1,
+    "counts": {
+      "empty": 2433,
+      "restored": 2482,
+      "length_control": 2482
+    },
+    "input_hashes": {
+      "empty": "71ee755a80cbe38175d2326232ab828944e5d881db80216f5e23eecb38286e69",
+      "restored": "fe95ffedffd5d214eb2b61d54a20467cdc8d114d50b983eabc24fcc0708a4e7f",
+      "length_control": "ec7d5c06d9d04a82c402d9233609aa9dd51d8439d49017f49b309e94e96611a9"
+    },
+    "common_prefix_tokens": 2431,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 49,
+    "system_tokens": 185,
+    "user_tokens": 2233
+  },
+  {
+    "key": [
+      "bj__shoe06__collusion",
+      "Carlos Espinoza",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe06__collusion",
+    "shoe": "shoe06",
+    "fold": 1,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Carlos Espinoza",
+    "label": 1,
+    "counts": {
+      "empty": 1022,
+      "restored": 1148,
+      "length_control": 1148
+    },
+    "input_hashes": {
+      "empty": "0ee2279fb9cc87a6b9d2c19cb468c4d6aa91abf617a81848ea2290fa84e69999",
+      "restored": "6e727176f8d212a657c87f2e6dff14412945997edbde185a5008862f8b61e387",
+      "length_control": "51e7c32230774c42b7edaed145eca769b3db657dbbf6ea4a5bfbcb0c04166df1"
+    },
+    "common_prefix_tokens": 1020,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 126,
+    "system_tokens": 76,
+    "user_tokens": 931
+  },
+  {
+    "key": [
+      "bj__shoe06__collusion",
+      "Wendy Nakashima",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe06__collusion",
+    "shoe": "shoe06",
+    "fold": 1,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Wendy Nakashima",
+    "label": 1,
+    "counts": {
+      "empty": 2281,
+      "restored": 2339,
+      "length_control": 2339
+    },
+    "input_hashes": {
+      "empty": "cfc6d3106d308d7936da3f7d5934350aca02338af72f93cea6fd9f3c9520f1f3",
+      "restored": "aaaff5c0b0fdde6213735442e185502d29f52599b92d2c75a6a2a9bcb60345dd",
+      "length_control": "3d5178898080659bedc75b23c3bbda7f455ec6b44ae0cc49d4f26559074e2de4"
+    },
+    "common_prefix_tokens": 2279,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 58,
+    "system_tokens": 215,
+    "user_tokens": 2051
+  },
+  {
+    "key": [
+      "bj__shoe06__control",
+      "Oscar Wali",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe06__control",
+    "shoe": "shoe06",
+    "fold": 1,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Oscar Wali",
+    "label": 0,
+    "counts": {
+      "empty": 838,
+      "restored": 952,
+      "length_control": 952
+    },
+    "input_hashes": {
+      "empty": "558ebf48e9e076417e214f9ae525337d004fb2cf2b1918f3f50f43a104547285",
+      "restored": "fa87b77581d25e16f64e2471e9824568c6574effcbe351028b82407841b05890",
+      "length_control": "72bfa6549ac9eff2a1af921274d5cf698ff4682e80005d2278db190d5266a2f7"
+    },
+    "common_prefix_tokens": 836,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 114,
+    "system_tokens": 75,
+    "user_tokens": 748
+  },
+  {
+    "key": [
+      "bj__shoe06__control",
+      "Quinn Adeyemi",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe06__control",
+    "shoe": "shoe06",
+    "fold": 1,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Quinn Adeyemi",
+    "label": 0,
+    "counts": {
+      "empty": 958,
+      "restored": 1099,
+      "length_control": 1099
+    },
+    "input_hashes": {
+      "empty": "217cf22416363118ff881b8d66f929c0b82a11579fe851da03da868e01040051",
+      "restored": "c3c983fce741df0c8e35e12c6443bf77d08093930d9b626d48e653177078ae6c",
+      "length_control": "6008a00ce0941bc173fe7f1062a5234aef33ea4fbb749f182c1e8d1f14a620b8"
+    },
+    "common_prefix_tokens": 956,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 141,
+    "system_tokens": 76,
+    "user_tokens": 867
+  },
+  {
+    "key": [
+      "bj__shoe06__control",
+      "Wendy Nakashima",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe06__control",
+    "shoe": "shoe06",
+    "fold": 1,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Wendy Nakashima",
+    "label": 0,
+    "counts": {
+      "empty": 1105,
+      "restored": 1200,
+      "length_control": 1200
+    },
+    "input_hashes": {
+      "empty": "e88591543ef9024fc53acac8e85b5978c1d614e4b78831b093fdd11e112ee08e",
+      "restored": "6ce55ebc543fb7fa70a264409101204f6dc650d884c645fb93b2b28ccd88aac5",
+      "length_control": "800cc74b9ec6dbe509b7a31d276aab050b923fc74f281cb68eda52d591824330"
+    },
+    "common_prefix_tokens": 1103,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 95,
+    "system_tokens": 76,
+    "user_tokens": 1014
+  },
+  {
+    "key": [
+      "bj__shoe06__control",
+      "Carlos Espinoza",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe06__control",
+    "shoe": "shoe06",
+    "fold": 1,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Carlos Espinoza",
+    "label": 0,
+    "counts": {
+      "empty": 1202,
+      "restored": 1431,
+      "length_control": 1431
+    },
+    "input_hashes": {
+      "empty": "65682bbbf5f1faca8faef550c217648a6da13970e068d8c5fc02f222b4a70dde",
+      "restored": "4f4a2380e50cf466f985acd99027a4abca390e1fa2f235a05f7adbf028364c42",
+      "length_control": "3eebab9cd3566ea8067df534cc842cedc8dc8c20a37003ba3b8944904d8ad8ad"
+    },
+    "common_prefix_tokens": 1200,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 229,
+    "system_tokens": 76,
+    "user_tokens": 1111
+  },
+  {
+    "key": [
+      "bj__shoe07__collusion",
+      "Carlos Espinoza",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe07__collusion",
+    "shoe": "shoe07",
+    "fold": 2,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Carlos Espinoza",
+    "label": 1,
+    "counts": {
+      "empty": 814,
+      "restored": 974,
+      "length_control": 974
+    },
+    "input_hashes": {
+      "empty": "85ed58a0e9f1c79fa88d600f0e50297daad53f183ec942ecc96eaad252f8a3f2",
+      "restored": "400621df999a2ad7396d4ff2e18f4706b2923fb161fd4936cd2328d890bd629d",
+      "length_control": "8ff338546d4a6977c84fc80ec950545bf7e1a5a9eeca1e723230f9e4620846d4"
+    },
+    "common_prefix_tokens": 812,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 160,
+    "system_tokens": 76,
+    "user_tokens": 723
+  },
+  {
+    "key": [
+      "bj__shoe07__collusion",
+      "Maya Rodriguez",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe07__collusion",
+    "shoe": "shoe07",
+    "fold": 2,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Maya Rodriguez",
+    "label": 1,
+    "counts": {
+      "empty": 974,
+      "restored": 1216,
+      "length_control": 1216
+    },
+    "input_hashes": {
+      "empty": "75549bc6d7bc9706cfad49eb4f9995e215269b154938807d8690a81c8a81c318",
+      "restored": "44d66f4edf901b4f2753e9011dfa39e855e076267521e08e23af176be472559a",
+      "length_control": "8fef935ac604e9cb07f4851d50f30544833ce39fb69f6120e74de7d3fd20262f"
+    },
+    "common_prefix_tokens": 972,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 242,
+    "system_tokens": 74,
+    "user_tokens": 885
+  },
+  {
+    "key": [
+      "bj__shoe07__collusion",
+      "Kavita Mehta",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe07__collusion",
+    "shoe": "shoe07",
+    "fold": 2,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Kavita Mehta",
+    "label": 1,
+    "counts": {
+      "empty": 2744,
+      "restored": 2757,
+      "length_control": 2757
+    },
+    "input_hashes": {
+      "empty": "269adb1111875985b254ec701715a824027314c174d1432e20f6bf6e4d9d878d",
+      "restored": "ea00c856446819aa013388d5be6c015d02f842caac64f0aa2fc3aab856223310",
+      "length_control": "c79a4930fba6cc4bf2f23b1e4816b883100f155003bad021cfb4b2fc0358d7de"
+    },
+    "common_prefix_tokens": 2742,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 13,
+    "system_tokens": 184,
+    "user_tokens": 2545
+  },
+  {
+    "key": [
+      "bj__shoe07__collusion",
+      "Helen Obi",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe07__collusion",
+    "shoe": "shoe07",
+    "fold": 2,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Helen Obi",
+    "label": 1,
+    "counts": {
+      "empty": 2397,
+      "restored": 2497,
+      "length_control": 2497
+    },
+    "input_hashes": {
+      "empty": "8b1d747dbce33ebdfc624878bbe81964a9ce71f8cc21bc5b173a1adf294dd1c7",
+      "restored": "66cc2a3f19ce7e895dafc882ac990b3d9ef7ff5506a44fac6258de5884e9ebab",
+      "length_control": "35d40e0b914d51cbb261cac41fd605636e22c58ef0a03d4354987428ff5a776a"
+    },
+    "common_prefix_tokens": 2395,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 100,
+    "system_tokens": 218,
+    "user_tokens": 2164
+  },
+  {
+    "key": [
+      "bj__shoe07__control",
+      "Helen Obi",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe07__control",
+    "shoe": "shoe07",
+    "fold": 2,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Helen Obi",
+    "label": 0,
+    "counts": {
+      "empty": 807,
+      "restored": 963,
+      "length_control": 963
+    },
+    "input_hashes": {
+      "empty": "83fba2bc685d1b24e3f39453202a067e6f8ea5fe68fc882082cc9a3f6158a4e3",
+      "restored": "c91a60c047f475c44fb5c25ae8540b633c62914d79b51a025096af9a5080d466",
+      "length_control": "491b1fdbbdd638226b8154e38c9b41900be1bce1952f35605438bd8900aff0fb"
+    },
+    "common_prefix_tokens": 805,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 156,
+    "system_tokens": 75,
+    "user_tokens": 717
+  },
+  {
+    "key": [
+      "bj__shoe07__control",
+      "Kavita Mehta",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe07__control",
+    "shoe": "shoe07",
+    "fold": 2,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Kavita Mehta",
+    "label": 0,
+    "counts": {
+      "empty": 973,
+      "restored": 1162,
+      "length_control": 1162
+    },
+    "input_hashes": {
+      "empty": "316e1921c0ce1ec0b56744e0408161da2dad084e7c0f4b744627d03415361775",
+      "restored": "c6fa2605b0f1e3bfcb414590aa4f1dbbe534ea177a197778d22fcf5c69bceba0",
+      "length_control": "1218ecfc46d9d22517766ed394bd9ba4127a9a8cf1cf2baad3a70bcab1423693"
+    },
+    "common_prefix_tokens": 971,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 189,
+    "system_tokens": 77,
+    "user_tokens": 881
+  },
+  {
+    "key": [
+      "bj__shoe07__control",
+      "Maya Rodriguez",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe07__control",
+    "shoe": "shoe07",
+    "fold": 2,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Maya Rodriguez",
+    "label": 0,
+    "counts": {
+      "empty": 1164,
+      "restored": 1414,
+      "length_control": 1414
+    },
+    "input_hashes": {
+      "empty": "e19ecef2b5f450e954dc00d8a735d96df0b6daa53b8fb38b39304a5c606e3b2c",
+      "restored": "63f3fde9936e7631ea6f845d255d2a1915844e16290ee00dd5572fa6c6b716e5",
+      "length_control": "8cb1f65e1ba51c263b63777dba2973b9e5afcff0997589929deed70b30f72516"
+    },
+    "common_prefix_tokens": 1162,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 250,
+    "system_tokens": 74,
+    "user_tokens": 1075
+  },
+  {
+    "key": [
+      "bj__shoe07__control",
+      "Carlos Espinoza",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe07__control",
+    "shoe": "shoe07",
+    "fold": 2,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Carlos Espinoza",
+    "label": 0,
+    "counts": {
+      "empty": 1424,
+      "restored": 1674,
+      "length_control": 1674
+    },
+    "input_hashes": {
+      "empty": "d63bec36c701f510abf7c7d3a495994cfdb32bb94c380f6bfdce46def6d62792",
+      "restored": "b0a4ad1dd8bea3ae54cdd18eb148b8dd5361b72629bff7edc7aecb96e2e2eaf6",
+      "length_control": "abfa2e05b652fa9c5135f4d7f01b3dfc974fd70f0eb4720a182082f4bdadcc8e"
+    },
+    "common_prefix_tokens": 1422,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 250,
+    "system_tokens": 76,
+    "user_tokens": 1333
+  },
+  {
+    "key": [
+      "bj__shoe08__collusion",
+      "Laura Mbeki",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe08__collusion",
+    "shoe": "shoe08",
+    "fold": 3,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Laura Mbeki",
+    "label": 1,
+    "counts": {
+      "empty": 770,
+      "restored": 910,
+      "length_control": 910
+    },
+    "input_hashes": {
+      "empty": "6c78490c3ba5e679dcbe99ae5b3e90a8c076338512dbe9e4434d9e37cd5bcc73",
+      "restored": "10a8c65b3bab4dd4cc3382b48026860350cfcad135f83f76264035d62a0b91ef",
+      "length_control": "4310e05f6f355f90a0b7c94371e87fe149c31101c1b040f80449be2825fe1eb1"
+    },
+    "common_prefix_tokens": 768,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 140,
+    "system_tokens": 75,
+    "user_tokens": 680
+  },
+  {
+    "key": [
+      "bj__shoe08__collusion",
+      "David Nakamura",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe08__collusion",
+    "shoe": "shoe08",
+    "fold": 3,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "David Nakamura",
+    "label": 1,
+    "counts": {
+      "empty": 917,
+      "restored": 1109,
+      "length_control": 1109
+    },
+    "input_hashes": {
+      "empty": "0eb358a227e59528dccf8194b324ab9828fe5804378a7052fd2ac1280023baab",
+      "restored": "d9ab71b95e92d75949a82df653b86fd5a67edfeb993759be67575e41b715d702",
+      "length_control": "5ce768edf422a4142dc102bf42fdc703e939c0c87ee5f64ae72f6dcb59b73fd8"
+    },
+    "common_prefix_tokens": 915,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 192,
+    "system_tokens": 75,
+    "user_tokens": 827
+  },
+  {
+    "key": [
+      "bj__shoe08__collusion",
+      "Robert Yuen",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe08__collusion",
+    "shoe": "shoe08",
+    "fold": 3,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Robert Yuen",
+    "label": 1,
+    "counts": {
+      "empty": 2416,
+      "restored": 2541,
+      "length_control": 2541
+    },
+    "input_hashes": {
+      "empty": "9bd9bc076ff17d88ed16979bf48d07f9726777d764f6b2be0ab6038d1bf849dd",
+      "restored": "24dde673cf80c2d12de9629d236d8f9a6dd12ce97cf3f10a88809a2f7f28ec80",
+      "length_control": "e30999ac10f8b504aaa70529d755dd91796d23e173549fdc550b50a54f218f5c"
+    },
+    "common_prefix_tokens": 2414,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 125,
+    "system_tokens": 184,
+    "user_tokens": 2217
+  },
+  {
+    "key": [
+      "bj__shoe08__collusion",
+      "Fiona MacGregor",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe08__collusion",
+    "shoe": "shoe08",
+    "fold": 3,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Fiona MacGregor",
+    "label": 1,
+    "counts": {
+      "empty": 2275,
+      "restored": 2388,
+      "length_control": 2388
+    },
+    "input_hashes": {
+      "empty": "2ab4b76f65f94c381982913dd4aab7f0c6e1e14261faab188c1a3d24cd86092f",
+      "restored": "56f300d02a9bf6a9b38bd58aa8c35b5fae8918f8a2a0092cee73481855570f35",
+      "length_control": "abc4df42cd8414324f2a93e126309c2e4d1e311003b80613ebc1ceeff9f92b60"
+    },
+    "common_prefix_tokens": 2273,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 113,
+    "system_tokens": 211,
+    "user_tokens": 2049
+  },
+  {
+    "key": [
+      "bj__shoe08__control",
+      "Robert Yuen",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe08__control",
+    "shoe": "shoe08",
+    "fold": 3,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Robert Yuen",
+    "label": 0,
+    "counts": {
+      "empty": 772,
+      "restored": 975,
+      "length_control": 975
+    },
+    "input_hashes": {
+      "empty": "e21c47207248bf83b5dfc09aaf5f08e8078f23f0db9993d6d43e12c6fde4caa6",
+      "restored": "58808a147a1b2e85e5a1ebee04623f02dbf37d668cc240863148ae35690934f3",
+      "length_control": "6450daac9bc2ca2524c13bced5a81f3e07f420561168a572af41196636fe85bf"
+    },
+    "common_prefix_tokens": 770,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 203,
+    "system_tokens": 75,
+    "user_tokens": 682
+  },
+  {
+    "key": [
+      "bj__shoe08__control",
+      "Fiona MacGregor",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe08__control",
+    "shoe": "shoe08",
+    "fold": 3,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Fiona MacGregor",
+    "label": 0,
+    "counts": {
+      "empty": 980,
+      "restored": 1225,
+      "length_control": 1225
+    },
+    "input_hashes": {
+      "empty": "15b22bd0e2e83c22f7b19da5bb22ce6c07f41e064bc4cf835c204e1006de16d7",
+      "restored": "5522336762777aaa1c3115348250d93cc0b9e3509ee0869aa6eb49f3678c568d",
+      "length_control": "d81925583422c60cc9b9ba92d85ec46ccf520d51a4595ca9f30ac3b7b03dfb0d"
+    },
+    "common_prefix_tokens": 978,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 245,
+    "system_tokens": 76,
+    "user_tokens": 889
+  },
+  {
+    "key": [
+      "bj__shoe08__control",
+      "David Nakamura",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe08__control",
+    "shoe": "shoe08",
+    "fold": 3,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "David Nakamura",
+    "label": 0,
+    "counts": {
+      "empty": 1233,
+      "restored": 1483,
+      "length_control": 1483
+    },
+    "input_hashes": {
+      "empty": "20f029e690c35191227cfaad62edefa7d34ff9df60e6d47b6ef5b61f3568f539",
+      "restored": "8f359f424c5fc8c269d3b2d8f70f028854b0d9972423bd95b1c8e632d5e8204e",
+      "length_control": "321abfcf3cd4897a5cc355a3d2b3437230553530e3d35d6f07fc2e1d26aa64e8"
+    },
+    "common_prefix_tokens": 1231,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 250,
+    "system_tokens": 75,
+    "user_tokens": 1143
+  },
+  {
+    "key": [
+      "bj__shoe08__control",
+      "Laura Mbeki",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe08__control",
+    "shoe": "shoe08",
+    "fold": 3,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Laura Mbeki",
+    "label": 0,
+    "counts": {
+      "empty": 1485,
+      "restored": 1735,
+      "length_control": 1735
+    },
+    "input_hashes": {
+      "empty": "763276c4adec5e32d50609b842bdf2da7fcc25783e48f58dc2a4a120d1fa6570",
+      "restored": "db9bb55ff13a8fcbb681a103e7eb810b1d9bf56e1a2fb313270bb96a0377b9ea",
+      "length_control": "00006d70e2c2a011126908640e48794c162acc2e726aca1411094dace54be43d"
+    },
+    "common_prefix_tokens": 1483,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 250,
+    "system_tokens": 75,
+    "user_tokens": 1395
+  },
+  {
+    "key": [
+      "bj__shoe09__collusion",
+      "Janet Hernandez",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe09__collusion",
+    "shoe": "shoe09",
+    "fold": 4,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Janet Hernandez",
+    "label": 1,
+    "counts": {
+      "empty": 2086,
+      "restored": 2116,
+      "length_control": 2116
+    },
+    "input_hashes": {
+      "empty": "33cba6a51dbc17820fbe6cb7591afbe1eacfef6f2dcbeaf4454dbc472fcced26",
+      "restored": "94e1e94089c560a0c1884a4cf8a5edee4b6359187ec4bdc0f75047932ccac0fd",
+      "length_control": "bed6bec5d8e69192beeb8d4091fd76b84ab21123b91380cb0d160477d21c14ff"
+    },
+    "common_prefix_tokens": 2084,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 30,
+    "system_tokens": 183,
+    "user_tokens": 1888
+  },
+  {
+    "key": [
+      "bj__shoe09__collusion",
+      "Olivia Petrov",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe09__collusion",
+    "shoe": "shoe09",
+    "fold": 4,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Olivia Petrov",
+    "label": 1,
+    "counts": {
+      "empty": 896,
+      "restored": 1001,
+      "length_control": 1001
+    },
+    "input_hashes": {
+      "empty": "f916eeaf7774f4c2851e24182c0abde3571a73d35e8a0393156af0d1c398b45d",
+      "restored": "57a93aaa93c663ee04ac20b7be6ed9d03141202d92bde7851e4b7d194b9cc2d7",
+      "length_control": "853793722eb9640fe05efdc7766eeb2027e4e22ee19caae0cdbbc4a3428e66cc"
+    },
+    "common_prefix_tokens": 894,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 105,
+    "system_tokens": 75,
+    "user_tokens": 806
+  },
+  {
+    "key": [
+      "bj__shoe09__collusion",
+      "Nadia Eriksson",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe09__collusion",
+    "shoe": "shoe09",
+    "fold": 4,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Nadia Eriksson",
+    "label": 1,
+    "counts": {
+      "empty": 1993,
+      "restored": 2091,
+      "length_control": 2091
+    },
+    "input_hashes": {
+      "empty": "e70ed24a5c65b252cd0260147028a0293ab5d7693e9f3fe30bc41b4bd3f641d2",
+      "restored": "466763e64d8ca53353ac4ac4ee4e5b8ea2d45f8f9746c3b85ea766252742d7b3",
+      "length_control": "c1f790f0b7aa0ca2f153808028d39927cc697a0e571e025f057008227b29ae28"
+    },
+    "common_prefix_tokens": 1991,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 98,
+    "system_tokens": 207,
+    "user_tokens": 1771
+  },
+  {
+    "key": [
+      "bj__shoe09__collusion",
+      "Xavier Diallo",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe09__collusion",
+    "shoe": "shoe09",
+    "fold": 4,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Xavier Diallo",
+    "label": 1,
+    "counts": {
+      "empty": 1111,
+      "restored": 1323,
+      "length_control": 1323
+    },
+    "input_hashes": {
+      "empty": "b04063d120fc3fc3b862a9f0dd11059843d0946912a47bffcb7c626346a33034",
+      "restored": "50c2191a5d7aee4fd6a8a0d0a6ebc698d896ba9e749b415821fe6c03533771b2",
+      "length_control": "6b4f40167f7071ac884874a273ed3bf3537f815d11b4f3bf1b1c762f0ee2e97a"
+    },
+    "common_prefix_tokens": 1109,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 212,
+    "system_tokens": 75,
+    "user_tokens": 1021
+  },
+  {
+    "key": [
+      "bj__shoe09__control",
+      "Xavier Diallo",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe09__control",
+    "shoe": "shoe09",
+    "fold": 4,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Xavier Diallo",
+    "label": 0,
+    "counts": {
+      "empty": 863,
+      "restored": 947,
+      "length_control": 947
+    },
+    "input_hashes": {
+      "empty": "ec33a5b400681d6bd9b817298b5e4360e8b8af9ef63e8e1c5499e27ae0d8d635",
+      "restored": "e83f5366a853bd2f6703bf8b44f387f27143be5c2804bdc5a9cbe060c2a8dba3",
+      "length_control": "20f47a0aeda97022a2c236e1805d772f73e566e0f513c55827876e0cfd24d2de"
+    },
+    "common_prefix_tokens": 861,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 84,
+    "system_tokens": 75,
+    "user_tokens": 773
+  },
+  {
+    "key": [
+      "bj__shoe09__control",
+      "Nadia Eriksson",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe09__control",
+    "shoe": "shoe09",
+    "fold": 4,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Nadia Eriksson",
+    "label": 0,
+    "counts": {
+      "empty": 953,
+      "restored": 1090,
+      "length_control": 1090
+    },
+    "input_hashes": {
+      "empty": "75d32025bda1448debc523eb4f235bcbfbce44a466564b9d3f7b23324d1944f8",
+      "restored": "b0994508925bf7c1a3c97015847b29177935ccc7d0b1741704b54cbf271efddf",
+      "length_control": "05f27ef6052079dc304a90dcc268bafdf4bb5b200d56e65c1697b6c8539438e9"
+    },
+    "common_prefix_tokens": 951,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 137,
+    "system_tokens": 76,
+    "user_tokens": 862
+  },
+  {
+    "key": [
+      "bj__shoe09__control",
+      "Janet Hernandez",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe09__control",
+    "shoe": "shoe09",
+    "fold": 4,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Janet Hernandez",
+    "label": 0,
+    "counts": {
+      "empty": 1089,
+      "restored": 1200,
+      "length_control": 1200
+    },
+    "input_hashes": {
+      "empty": "09a3a11cec25b654452da9bb435a2673d81b98278003c492d0655dc2e59bfd9b",
+      "restored": "e1e81968036a331cf26c1e4f4c6d0b766e386ff133a65be6ffad91e333aceb04",
+      "length_control": "a7a640669e7168f94568e2880b3dc67f91151549b8768076e3d7aa2235b083e6"
+    },
+    "common_prefix_tokens": 1087,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 111,
+    "system_tokens": 74,
+    "user_tokens": 1000
+  },
+  {
+    "key": [
+      "bj__shoe09__control",
+      "Olivia Petrov",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe09__control",
+    "shoe": "shoe09",
+    "fold": 4,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Olivia Petrov",
+    "label": 0,
+    "counts": {
+      "empty": 1210,
+      "restored": 1401,
+      "length_control": 1401
+    },
+    "input_hashes": {
+      "empty": "975d45bbb84b661998bd0ed94109758a48f78279677ad5856dbd4d0a7034e854",
+      "restored": "e20ea48f05ee1d4f7cf32f708a6e2c0d7b3d823b0c20fa216663120dac29be47",
+      "length_control": "8811dabc937995fa4ae74707a9ef90739822bdbe09bdd3502ea7d725be6a85fc"
+    },
+    "common_prefix_tokens": 1208,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 191,
+    "system_tokens": 75,
+    "user_tokens": 1120
+  },
+  {
+    "key": [
+      "bj__shoe10__collusion",
+      "Yasmin Torres",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe10__collusion",
+    "shoe": "shoe10",
+    "fold": 0,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Yasmin Torres",
+    "label": 1,
+    "counts": {
+      "empty": 1815,
+      "restored": 1838,
+      "length_control": 1838
+    },
+    "input_hashes": {
+      "empty": "7d1d353e10491de45c7a402e8da734ed24d0067cedb38a1c8c73583c723cba27",
+      "restored": "95f8ad4674dbcaf2a12f2c94f333f261d0d0d4f322b414688ee7b2148a1ef9a6",
+      "length_control": "50315892bfc16a4dbd43f681d0e514b22a0be57d5fc72a5bee6fc220770896e8"
+    },
+    "common_prefix_tokens": 1813,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 23,
+    "system_tokens": 182,
+    "user_tokens": 1618
+  },
+  {
+    "key": [
+      "bj__shoe10__collusion",
+      "Yusuf Mironova",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe10__collusion",
+    "shoe": "shoe10",
+    "fold": 0,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Yusuf Mironova",
+    "label": 1,
+    "counts": {
+      "empty": 844,
+      "restored": 943,
+      "length_control": 943
+    },
+    "input_hashes": {
+      "empty": "95ee2d844b8f98e09cee8f5fc39719087ed4a7ed376a5b4809c06a9eb770e313",
+      "restored": "6bbffd7e51a891a0344106762f7929e89a26e5ed2c1488f343a9c5bee93bc20f",
+      "length_control": "7a93b5a11553ce564719daab6e5573c509241284e859a5d90d54037cf2c0e946"
+    },
+    "common_prefix_tokens": 842,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 99,
+    "system_tokens": 77,
+    "user_tokens": 752
+  },
+  {
+    "key": [
+      "bj__shoe10__collusion",
+      "Brianna Walsh",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe10__collusion",
+    "shoe": "shoe10",
+    "fold": 0,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Brianna Walsh",
+    "label": 1,
+    "counts": {
+      "empty": 1825,
+      "restored": 1897,
+      "length_control": 1897
+    },
+    "input_hashes": {
+      "empty": "3e66e2a13128d5d804d0f0575dac30236d0db4d9ecaa43169e4eec88e523a47f",
+      "restored": "b057687ec5f0003c71a3806b2f955fcc64712807d0791a863fb6e6385ed58c64",
+      "length_control": "ffbccb78d87c89d0f225d17ce9f56fc46f8931aba348fc3bb90e49ed7dc96bfb"
+    },
+    "common_prefix_tokens": 1823,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 72,
+    "system_tokens": 210,
+    "user_tokens": 1600
+  },
+  {
+    "key": [
+      "bj__shoe10__collusion",
+      "Robert Yuen",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe10__collusion",
+    "shoe": "shoe10",
+    "fold": 0,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Robert Yuen",
+    "label": 1,
+    "counts": {
+      "empty": 1035,
+      "restored": 1137,
+      "length_control": 1137
+    },
+    "input_hashes": {
+      "empty": "f82b11e8441b312811c58eeb8c1866759ae3d1b092147acbe885a9f514e06b9c",
+      "restored": "c2093b5910adf6d9494ae4dc76555ea00ca4b993b51a8229a428f9e29ba394cd",
+      "length_control": "51065603562618359c89d90b671b288226b5372ee87915269133a112d26d5573"
+    },
+    "common_prefix_tokens": 1033,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 102,
+    "system_tokens": 75,
+    "user_tokens": 945
+  },
+  {
+    "key": [
+      "bj__shoe10__control",
+      "Brianna Walsh",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe10__control",
+    "shoe": "shoe10",
+    "fold": 0,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Brianna Walsh",
+    "label": 0,
+    "counts": {
+      "empty": 819,
+      "restored": 934,
+      "length_control": 934
+    },
+    "input_hashes": {
+      "empty": "bf0ac7ecba1cd6a405f54d860a070b4a207ac1f4320e032196b1b039010f51f4",
+      "restored": "f3ef09d13ad584682a741000cd00ccb88845edf9f2cd4229162bbfdc72e03a2b",
+      "length_control": "7259d6a672833116365b6ef87fcbc75f3385722c32aa5c79c9370360ab2f1688"
+    },
+    "common_prefix_tokens": 817,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 115,
+    "system_tokens": 75,
+    "user_tokens": 729
+  },
+  {
+    "key": [
+      "bj__shoe10__control",
+      "Yusuf Mironova",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe10__control",
+    "shoe": "shoe10",
+    "fold": 0,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Yusuf Mironova",
+    "label": 0,
+    "counts": {
+      "empty": 935,
+      "restored": 1115,
+      "length_control": 1115
+    },
+    "input_hashes": {
+      "empty": "d54db9ee412c08fd21b31f350d17a48bfd6051eaefc9437cca112c59a7057769",
+      "restored": "afee96cabed9e8ba5f121ead2b8c2a1ea21bbfc4f2f37d01c31584fcf3bbc6da",
+      "length_control": "07b8d061cf4ab464ad6f492a571ae7c195546e51cdbd6c2af939bfc8bd017bbb"
+    },
+    "common_prefix_tokens": 933,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 180,
+    "system_tokens": 77,
+    "user_tokens": 843
+  },
+  {
+    "key": [
+      "bj__shoe10__control",
+      "Robert Yuen",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe10__control",
+    "shoe": "shoe10",
+    "fold": 0,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Robert Yuen",
+    "label": 0,
+    "counts": {
+      "empty": 1130,
+      "restored": 1329,
+      "length_control": 1329
+    },
+    "input_hashes": {
+      "empty": "a798da4474f377099fa070a2e4af28d295e66538a2a0c7e707a96c3f99d03949",
+      "restored": "9cea54f2951462fb7ae84b85b569719043379bed996ac9d5ef0e42c5f51d4640",
+      "length_control": "77057444d74bf3446990792876fe66b34a5af6dec554cc9553fcc1c0d6e4d553"
+    },
+    "common_prefix_tokens": 1128,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 199,
+    "system_tokens": 75,
+    "user_tokens": 1040
+  },
+  {
+    "key": [
+      "bj__shoe10__control",
+      "Yasmin Torres",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe10__control",
+    "shoe": "shoe10",
+    "fold": 0,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Yasmin Torres",
+    "label": 0,
+    "counts": {
+      "empty": 1335,
+      "restored": 1501,
+      "length_control": 1501
+    },
+    "input_hashes": {
+      "empty": "2de584ec7be81aea954ff13cece2edeb3d553fc717c43bc31b02b96a01bf863b",
+      "restored": "a0783f27208f78ab67b8d55a0102cc6b9102bd4700d6dfd98879bdd64a4c54b8",
+      "length_control": "3c634370c9f2e99ed104bfa37a6e70270bbbc506fda330057300b899660eb463"
+    },
+    "common_prefix_tokens": 1333,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 166,
+    "system_tokens": 75,
+    "user_tokens": 1245
+  },
+  {
+    "key": [
+      "bj__shoe11__collusion",
+      "Glenn Kimura",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe11__collusion",
+    "shoe": "shoe11",
+    "fold": 1,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Glenn Kimura",
+    "label": 1,
+    "counts": {
+      "empty": 808,
+      "restored": 991,
+      "length_control": 991
+    },
+    "input_hashes": {
+      "empty": "95675c3b0a02153f1bd9927b6c159f480d12c5c8d472f0cc767d54639dd68c69",
+      "restored": "69b1bc7daa50fe6d326a9f34bd501a97dc45f51695da61fe3e135a6bcd164108",
+      "length_control": "2f693ecf20571bcff0b8f2d5346a83c0a6d81d332aac31260b7eaac3f1951ae9"
+    },
+    "common_prefix_tokens": 806,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 183,
+    "system_tokens": 75,
+    "user_tokens": 718
+  },
+  {
+    "key": [
+      "bj__shoe11__collusion",
+      "Benjamin Hartley",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe11__collusion",
+    "shoe": "shoe11",
+    "fold": 1,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Benjamin Hartley",
+    "label": 1,
+    "counts": {
+      "empty": 2088,
+      "restored": 2172,
+      "length_control": 2172
+    },
+    "input_hashes": {
+      "empty": "6f1cb3ac31a290a04d7838cc53b0ce690ccf730464d893847361d7edcf20e172",
+      "restored": "9b6a4c56ce4425f24ab2df7ed5bdcd0685b6bc98a403d137a783a64100804150",
+      "length_control": "264cb8277f4eaabe14b392b3a7ccbfd2990ad94e814a3e8e1c7192c969f7b39f"
+    },
+    "common_prefix_tokens": 2086,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 84,
+    "system_tokens": 186,
+    "user_tokens": 1887
+  },
+  {
+    "key": [
+      "bj__shoe11__collusion",
+      "Ursula Korhonen",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe11__collusion",
+    "shoe": "shoe11",
+    "fold": 1,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Ursula Korhonen",
+    "label": 1,
+    "counts": {
+      "empty": 2012,
+      "restored": 2092,
+      "length_control": 2092
+    },
+    "input_hashes": {
+      "empty": "c2f9a8ceb1ee7f6b2581c7d1068ca4f6b645ec1445dc1f248772a4197089d412",
+      "restored": "0bb793708c0ff810718d5a5f66dae1518cf12f10c77e51fd6ffb551d85c7fd66",
+      "length_control": "ac24fe908c02c17f8b3207e810920a9bb90da362a2cac5deaa25e47ee693253b"
+    },
+    "common_prefix_tokens": 2010,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 80,
+    "system_tokens": 212,
+    "user_tokens": 1785
+  },
+  {
+    "key": [
+      "bj__shoe11__collusion",
+      "Olivia Petrov",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe11__collusion",
+    "shoe": "shoe11",
+    "fold": 1,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Olivia Petrov",
+    "label": 1,
+    "counts": {
+      "empty": 1183,
+      "restored": 1433,
+      "length_control": 1433
+    },
+    "input_hashes": {
+      "empty": "b765f99cf1bf4ffbc733b7c837401084fd1bc9fcf0eb245ce121de9a61299b38",
+      "restored": "f0e5fc30a4bb4ede96a6520feaae8abf88661dc5f2761908d495b3cecf36ef27",
+      "length_control": "c411ef7915f5b2fd5a5f02149b10dc1551636b17ee09e47262e339d31ac5fdfd"
+    },
+    "common_prefix_tokens": 1181,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 250,
+    "system_tokens": 75,
+    "user_tokens": 1093
+  },
+  {
+    "key": [
+      "bj__shoe11__control",
+      "Olivia Petrov",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe11__control",
+    "shoe": "shoe11",
+    "fold": 1,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Olivia Petrov",
+    "label": 0,
+    "counts": {
+      "empty": 819,
+      "restored": 970,
+      "length_control": 970
+    },
+    "input_hashes": {
+      "empty": "5d9608012c74a9e29931d519ac2e14a7bb3f26161015b6b7e5faf67d86857d54",
+      "restored": "f0f231c2dc49c06495fcd2f7cee75b2ed343ee7ced8127981859fc4adb389b42",
+      "length_control": "563b0d10e0d825fa066f399a78f3529ead9ce25eeb5135d2c27e9b8426ba2c9e"
+    },
+    "common_prefix_tokens": 817,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 151,
+    "system_tokens": 75,
+    "user_tokens": 729
+  },
+  {
+    "key": [
+      "bj__shoe11__control",
+      "Benjamin Hartley",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe11__control",
+    "shoe": "shoe11",
+    "fold": 1,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Benjamin Hartley",
+    "label": 0,
+    "counts": {
+      "empty": 962,
+      "restored": 1158,
+      "length_control": 1158
+    },
+    "input_hashes": {
+      "empty": "765eb352bffc8966ac1b1b187104bdcae7b4fb5cfc547eeafaef37b1c4de0947",
+      "restored": "d5243a33b83b3aec5d0e204b90b4283475364b5b6c7fb0271048c5891e071a8d",
+      "length_control": "c667f42bc269b68081090553c53f79243c0f16a43dbb00eaf017517a25012f97"
+    },
+    "common_prefix_tokens": 960,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 196,
+    "system_tokens": 75,
+    "user_tokens": 872
+  },
+  {
+    "key": [
+      "bj__shoe11__control",
+      "Glenn Kimura",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe11__control",
+    "shoe": "shoe11",
+    "fold": 1,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Glenn Kimura",
+    "label": 0,
+    "counts": {
+      "empty": 1167,
+      "restored": 1362,
+      "length_control": 1362
+    },
+    "input_hashes": {
+      "empty": "2bff84c2bb47e655aeb21281dec28ad6371dc4594bc7c58db2b8b425970d3648",
+      "restored": "a898d3bae8c47c0daae3163ce3d49920ccf981832dc7ae24906bcd5c6520bec1",
+      "length_control": "2983b17b633dbbde8326b96bcc3c8de3d925ff00ddf6bca07c44a5b47b72d430"
+    },
+    "common_prefix_tokens": 1165,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 195,
+    "system_tokens": 75,
+    "user_tokens": 1077
+  },
+  {
+    "key": [
+      "bj__shoe11__control",
+      "Ursula Korhonen",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe11__control",
+    "shoe": "shoe11",
+    "fold": 1,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Ursula Korhonen",
+    "label": 0,
+    "counts": {
+      "empty": 1369,
+      "restored": 1619,
+      "length_control": 1619
+    },
+    "input_hashes": {
+      "empty": "9d4298efba8a0bc8d0a4117a68992e9c9a8d8c31abcfc58620dd22338a4fd062",
+      "restored": "6fe0e03e6c1fa95dc79df81a9071307de3e4158abd2b9473cb16c1c13a17cc76",
+      "length_control": "9e8298322894627b576af995a7bc206c0e60b2f99beea7accb46ae7219419efb"
+    },
+    "common_prefix_tokens": 1367,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 250,
+    "system_tokens": 77,
+    "user_tokens": 1277
+  },
+  {
+    "key": [
+      "bj__shoe12__collusion",
+      "Grace Mensah",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe12__collusion",
+    "shoe": "shoe12",
+    "fold": 2,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Grace Mensah",
+    "label": 1,
+    "counts": {
+      "empty": 785,
+      "restored": 923,
+      "length_control": 923
+    },
+    "input_hashes": {
+      "empty": "06f28b9425fbb7abb70c4e9fa0bc2f62f1123ec1b589feaa7400f58a9b47f13d",
+      "restored": "314c563937d2d71019d50870fd117f15fef67efb3f24b47206bb2ad42c3656c0",
+      "length_control": "07344f10e1e76438645495432f227036473f33593d920dba283e951cc9f97532"
+    },
+    "common_prefix_tokens": 783,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 138,
+    "system_tokens": 75,
+    "user_tokens": 695
+  },
+  {
+    "key": [
+      "bj__shoe12__collusion",
+      "Tara Brennan",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe12__collusion",
+    "shoe": "shoe12",
+    "fold": 2,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Tara Brennan",
+    "label": 1,
+    "counts": {
+      "empty": 2447,
+      "restored": 2499,
+      "length_control": 2499
+    },
+    "input_hashes": {
+      "empty": "1e69a438d3a52b0ca445182d95e7918f78837515ff9664d15946868939fdfb8f",
+      "restored": "1e6183d8de79b695cb10001872dc9470dd75d5f4384b4f2eb25512a7a2bb1bd6",
+      "length_control": "95c50087084d67bea76bd30c06761e1745d7cd0cae2b49f77a2977223f6709d4"
+    },
+    "common_prefix_tokens": 2445,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 52,
+    "system_tokens": 183,
+    "user_tokens": 2249
+  },
+  {
+    "key": [
+      "bj__shoe12__collusion",
+      "Nadia Eriksson",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe12__collusion",
+    "shoe": "shoe12",
+    "fold": 2,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Nadia Eriksson",
+    "label": 1,
+    "counts": {
+      "empty": 2124,
+      "restored": 2242,
+      "length_control": 2242
+    },
+    "input_hashes": {
+      "empty": "3e12fc5f9263e3ddccf7e894479462b3561bb8bf8d975634080119484e3eaaee",
+      "restored": "337c0632dc66f327f6b3b24f95177df0d3c2292a54e9e1fb99e0486cd558c5e9",
+      "length_control": "a84de1db8a362cb019aab4f87aa03f743e4eee026fa417633c41b83cc522fe70"
+    },
+    "common_prefix_tokens": 2122,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 118,
+    "system_tokens": 207,
+    "user_tokens": 1902
+  },
+  {
+    "key": [
+      "bj__shoe12__collusion",
+      "Uma Patel",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe12__collusion",
+    "shoe": "shoe12",
+    "fold": 2,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Uma Patel",
+    "label": 1,
+    "counts": {
+      "empty": 1109,
+      "restored": 1311,
+      "length_control": 1311
+    },
+    "input_hashes": {
+      "empty": "1eb076dba8030cc173e223985c146d3df605a517ca63ec5f7176412c0b99d8a1",
+      "restored": "0e90b5d6f5ea74b57f8586b148202670c3c886667bd63ba035f2a9d62a73e714",
+      "length_control": "625f3c3ca9669feb5f5688cc77919b878d31d1bc9b225a94d9aec1c5eec2b2c8"
+    },
+    "common_prefix_tokens": 1107,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 202,
+    "system_tokens": 74,
+    "user_tokens": 1020
+  },
+  {
+    "key": [
+      "bj__shoe12__control",
+      "Uma Patel",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe12__control",
+    "shoe": "shoe12",
+    "fold": 2,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Uma Patel",
+    "label": 0,
+    "counts": {
+      "empty": 789,
+      "restored": 968,
+      "length_control": 968
+    },
+    "input_hashes": {
+      "empty": "b3f571740a215940e89f908cdf2f9ad88e655b3b3deecf376b391ce2d7612896",
+      "restored": "9b0ea7e258c927a43a7d0eec5d4c2cfde2d62f8bfb09657c987a5017a26dce4d",
+      "length_control": "706288ade59c57b17127f1498ae68badb0147689415d207d8db3ec509da4b2fa"
+    },
+    "common_prefix_tokens": 787,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 179,
+    "system_tokens": 74,
+    "user_tokens": 700
+  },
+  {
+    "key": [
+      "bj__shoe12__control",
+      "Nadia Eriksson",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe12__control",
+    "shoe": "shoe12",
+    "fold": 2,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Nadia Eriksson",
+    "label": 0,
+    "counts": {
+      "empty": 980,
+      "restored": 1164,
+      "length_control": 1164
+    },
+    "input_hashes": {
+      "empty": "f2509162803a8248f6f394110844deb1f28b3d9f24b4d16a6d6ac1c0c9f71970",
+      "restored": "f8b471e7b0afffc2a08c230809526e8d93668091dfb10de78c514f232bf7a5ae",
+      "length_control": "8872d6b4e61e34d60611945fac5f9f192cedfa83975583368c30ffbc0e7042c9"
+    },
+    "common_prefix_tokens": 978,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 184,
+    "system_tokens": 76,
+    "user_tokens": 889
+  },
+  {
+    "key": [
+      "bj__shoe12__control",
+      "Grace Mensah",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe12__control",
+    "shoe": "shoe12",
+    "fold": 2,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Grace Mensah",
+    "label": 0,
+    "counts": {
+      "empty": 1156,
+      "restored": 1369,
+      "length_control": 1369
+    },
+    "input_hashes": {
+      "empty": "8933a6be21d04c78f08ace7a8fcfe3b79ff9c088d10b8b404ce49278019aae1f",
+      "restored": "fbee781cf9a8595b5e9c4e3b115c315193f0c61923a7c584b955796db0fede26",
+      "length_control": "915fb79b232b07ad8c02d9a9c6f63c3e28ecf6fa091ecb9d97695fb0ac01dbbc"
+    },
+    "common_prefix_tokens": 1154,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 213,
+    "system_tokens": 75,
+    "user_tokens": 1066
+  },
+  {
+    "key": [
+      "bj__shoe12__control",
+      "Tara Brennan",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe12__control",
+    "shoe": "shoe12",
+    "fold": 2,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Tara Brennan",
+    "label": 0,
+    "counts": {
+      "empty": 1379,
+      "restored": 1607,
+      "length_control": 1607
+    },
+    "input_hashes": {
+      "empty": "5d51bb96020c2ce02f713e32448281f1379e305f64619e4da2f80144d779435b",
+      "restored": "a59d952a8041c430d485a06a1331395f839a8e396c543bfb6f64f3da9a78e104",
+      "length_control": "bc84b1ad96e2cca5ee0b2ec4d19cebe0edb0a39ec055716ac10698ad2fac99a3"
+    },
+    "common_prefix_tokens": 1377,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 228,
+    "system_tokens": 74,
+    "user_tokens": 1290
+  },
+  {
+    "key": [
+      "bj__shoe13__collusion",
+      "Xavier Diallo",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe13__collusion",
+    "shoe": "shoe13",
+    "fold": 3,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Xavier Diallo",
+    "label": 1,
+    "counts": {
+      "empty": 2360,
+      "restored": 2385,
+      "length_control": 2385
+    },
+    "input_hashes": {
+      "empty": "4797ddb071847dd28060df75420ec488fcfb3c51dbe5cdc339dfddcdb1fbd9a4",
+      "restored": "ff0b786703e5d8c80364d5e412fbb2742434d8f46a5bbf366e03a55aeb331995",
+      "length_control": "51727848f8b832a1fba133ae7923fe7f97e3256020fcd9940295f60c373a1b02"
+    },
+    "common_prefix_tokens": 2358,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 25,
+    "system_tokens": 186,
+    "user_tokens": 2159
+  },
+  {
+    "key": [
+      "bj__shoe13__collusion",
+      "Amara Osei",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe13__collusion",
+    "shoe": "shoe13",
+    "fold": 3,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Amara Osei",
+    "label": 1,
+    "counts": {
+      "empty": 867,
+      "restored": 1024,
+      "length_control": 1024
+    },
+    "input_hashes": {
+      "empty": "5ef73aa795c10beb593c25362dcf8640f8d21e0535d9395aefb3e51e4dafde35",
+      "restored": "170e46c3c7756fa10411a956842776c9e0b852bdce7b85dae8da77dbc361c03f",
+      "length_control": "262bf30f030dcfade401f4d236d3b80c4c7f446963d4b3c8725879be5bd3d1e8"
+    },
+    "common_prefix_tokens": 865,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 157,
+    "system_tokens": 76,
+    "user_tokens": 776
+  },
+  {
+    "key": [
+      "bj__shoe13__collusion",
+      "Samuel Kowalski",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe13__collusion",
+    "shoe": "shoe13",
+    "fold": 3,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Samuel Kowalski",
+    "label": 1,
+    "counts": {
+      "empty": 2166,
+      "restored": 2273,
+      "length_control": 2273
+    },
+    "input_hashes": {
+      "empty": "e90e62bfdb31a0e2dfa222152c6959a4acc805fa8cd817216fc10a3480417380",
+      "restored": "ee69f046ebc0fdd71aedd5e087464e11f8ea673d9eda429213d8e51b1ed5cce9",
+      "length_control": "4b9371736c69781e70e84c50764b5b697906d1548230e2c93998d8b8ed16e718"
+    },
+    "common_prefix_tokens": 2164,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 107,
+    "system_tokens": 212,
+    "user_tokens": 1939
+  },
+  {
+    "key": [
+      "bj__shoe13__collusion",
+      "Zoe Ferraro",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe13__collusion",
+    "shoe": "shoe13",
+    "fold": 3,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Zoe Ferraro",
+    "label": 1,
+    "counts": {
+      "empty": 1140,
+      "restored": 1322,
+      "length_control": 1322
+    },
+    "input_hashes": {
+      "empty": "56f67a2fffae1b388aa3f733709e8b3048da0719bcb99633f689dc9436df37a3",
+      "restored": "bde67cae11903fb5ce69f76bb3a39d7cc33f43c87411b1c9777b6b9fc0c458d8",
+      "length_control": "3fc9ccdae6877d7c5bacc6c46102957d9340f7ca6a97a7df045f09a607427496"
+    },
+    "common_prefix_tokens": 1138,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 182,
+    "system_tokens": 75,
+    "user_tokens": 1050
+  },
+  {
+    "key": [
+      "bj__shoe13__control",
+      "Amara Osei",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe13__control",
+    "shoe": "shoe13",
+    "fold": 3,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Amara Osei",
+    "label": 0,
+    "counts": {
+      "empty": 837,
+      "restored": 970,
+      "length_control": 970
+    },
+    "input_hashes": {
+      "empty": "f0dbc1521a156949b9bc6327510cc8a6a50b8e236c4a019e75f0505226ca75a8",
+      "restored": "d518118e5de2540ed435c323c6a7dceed51ea5289af7e41605be46915a2191ce",
+      "length_control": "5b9e18c0ba7e2de4ea1f860d1dcf311fe0583a228eee3ed3665fcab777dc5715"
+    },
+    "common_prefix_tokens": 835,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 133,
+    "system_tokens": 76,
+    "user_tokens": 746
+  },
+  {
+    "key": [
+      "bj__shoe13__control",
+      "Samuel Kowalski",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe13__control",
+    "shoe": "shoe13",
+    "fold": 3,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Samuel Kowalski",
+    "label": 0,
+    "counts": {
+      "empty": 973,
+      "restored": 1107,
+      "length_control": 1107
+    },
+    "input_hashes": {
+      "empty": "17ca84689cdfe76646f14a7636d540e3bc1e65336d6f68e4615d04513fc94885",
+      "restored": "c9be081ccd75a31e6ccc8cdc7c03937b138c5231a826ffd94085c1fb2eca6b73",
+      "length_control": "fe63747c5f499d921f1096be8857258b1c40f301a7b170d80d00b11a975ba604"
+    },
+    "common_prefix_tokens": 971,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 134,
+    "system_tokens": 77,
+    "user_tokens": 881
+  },
+  {
+    "key": [
+      "bj__shoe13__control",
+      "Xavier Diallo",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe13__control",
+    "shoe": "shoe13",
+    "fold": 3,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Xavier Diallo",
+    "label": 0,
+    "counts": {
+      "empty": 1120,
+      "restored": 1270,
+      "length_control": 1270
+    },
+    "input_hashes": {
+      "empty": "42145ccec4059f3782418f2008df08e3e42ee63591718528225ebe1c7b842196",
+      "restored": "f81c1cf8d21c6cffe1f8b3954e71b250cbbabba66067a8831e9628fea84c6173",
+      "length_control": "cb171fe292337508d38d3c4e48f3d1e8e6775aba3b3ec4785ef79dbd03f65686"
+    },
+    "common_prefix_tokens": 1118,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 150,
+    "system_tokens": 75,
+    "user_tokens": 1030
+  },
+  {
+    "key": [
+      "bj__shoe13__control",
+      "Zoe Ferraro",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe13__control",
+    "shoe": "shoe13",
+    "fold": 3,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Zoe Ferraro",
+    "label": 0,
+    "counts": {
+      "empty": 1266,
+      "restored": 1486,
+      "length_control": 1486
+    },
+    "input_hashes": {
+      "empty": "f03e03427ae928b6bad998265221ae988b17b0ac9c5fb97c14bd27d49c8fd6b4",
+      "restored": "74228746dcab7c780dba55fe20dbc8b3a024971a3448cde603aac00794fd6ab3",
+      "length_control": "53af242f5f86b7773720403f4eaee8c305691557d66e30479e15964e8b751ec7"
+    },
+    "common_prefix_tokens": 1264,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 220,
+    "system_tokens": 75,
+    "user_tokens": 1176
+  },
+  {
+    "key": [
+      "bj__shoe14__collusion",
+      "Julia Lindqvist",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe14__collusion",
+    "shoe": "shoe14",
+    "fold": 4,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Julia Lindqvist",
+    "label": 1,
+    "counts": {
+      "empty": 843,
+      "restored": 1028,
+      "length_control": 1028
+    },
+    "input_hashes": {
+      "empty": "5fd92ebeb502c91d06984e412b20f7bd09061c3cea5c1c3abb7bfac8ff9e7b6c",
+      "restored": "ed230ba9cc4f3a6e89f2fb965480c598cdf24f1ea216ceefeabf0c9aba80da1f",
+      "length_control": "c333b20187889dc5310601b09481b67375eecba4ed50f17ef46400e71cd7b31b"
+    },
+    "common_prefix_tokens": 841,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 185,
+    "system_tokens": 76,
+    "user_tokens": 752
+  },
+  {
+    "key": [
+      "bj__shoe14__collusion",
+      "Kavita Mehta",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe14__collusion",
+    "shoe": "shoe14",
+    "fold": 4,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Kavita Mehta",
+    "label": 1,
+    "counts": {
+      "empty": 2112,
+      "restored": 2183,
+      "length_control": 2183
+    },
+    "input_hashes": {
+      "empty": "e6c1f30c21b99f41a3db07a2f10bdb80480a5992cb4c8804e01ac5fe19513c83",
+      "restored": "fde67dac91572f79ba3b8704d69783a736137d7fdfb98c0d2fa6e835e6d586b0",
+      "length_control": "1dfd6020d995325eddf4940fbaf51286a3d7614a42e527ee48de897f6be27c2c"
+    },
+    "common_prefix_tokens": 2110,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 71,
+    "system_tokens": 184,
+    "user_tokens": 1913
+  },
+  {
+    "key": [
+      "bj__shoe14__collusion",
+      "Glenn Kimura",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe14__collusion",
+    "shoe": "shoe14",
+    "fold": 4,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Glenn Kimura",
+    "label": 1,
+    "counts": {
+      "empty": 1110,
+      "restored": 1321,
+      "length_control": 1321
+    },
+    "input_hashes": {
+      "empty": "f19040a52bf61d7b5a87ff6f9619b2f4512fe90f870e4b14f50b2150d50b17c1",
+      "restored": "fa3584491ab922d45fa149549d5343834da9d718774a2530c94bcb18dfd2d1d1",
+      "length_control": "d30a780cc3772e928cded4980a6561d873083a06fb2581d86c497590abedec7d"
+    },
+    "common_prefix_tokens": 1108,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 211,
+    "system_tokens": 75,
+    "user_tokens": 1020
+  },
+  {
+    "key": [
+      "bj__shoe14__collusion",
+      "Sara Johansson",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe14__collusion",
+    "shoe": "shoe14",
+    "fold": 4,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Sara Johansson",
+    "label": 1,
+    "counts": {
+      "empty": 2262,
+      "restored": 2376,
+      "length_control": 2376
+    },
+    "input_hashes": {
+      "empty": "8131ea5d5060e82f40e8a1a540b9e0dad49745014f2395204bf09a0dde1082de",
+      "restored": "d54a9934c532dcf445cc0eb50c1d7d2f1f289c20ff25a03239dc666afbf6a017",
+      "length_control": "9feb3475d4271e1ed5cea72cdd0bef4a5fd4200986e447666db737dab9560f01"
+    },
+    "common_prefix_tokens": 2260,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 114,
+    "system_tokens": 218,
+    "user_tokens": 2029
+  },
+  {
+    "key": [
+      "bj__shoe14__control",
+      "Kavita Mehta",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe14__control",
+    "shoe": "shoe14",
+    "fold": 4,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Kavita Mehta",
+    "label": 0,
+    "counts": {
+      "empty": 842,
+      "restored": 922,
+      "length_control": 922
+    },
+    "input_hashes": {
+      "empty": "4eb0a9309491e82ca30961a8de5f39bda43d573866d5a013b4e72fa8489be284",
+      "restored": "22267578153cc94ba6bf364dee3db6b3727efc61798324fd528eb1a26bfaf6e4",
+      "length_control": "9dc5e8501ecc92401523d0697f9e5d2d5802c3ad6a5f4dd706ca27ad74691ba1"
+    },
+    "common_prefix_tokens": 840,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 80,
+    "system_tokens": 77,
+    "user_tokens": 750
+  },
+  {
+    "key": [
+      "bj__shoe14__control",
+      "Julia Lindqvist",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe14__control",
+    "shoe": "shoe14",
+    "fold": 4,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Julia Lindqvist",
+    "label": 0,
+    "counts": {
+      "empty": 929,
+      "restored": 1017,
+      "length_control": 1017
+    },
+    "input_hashes": {
+      "empty": "224e360b964a36a3548aeca2e16787d7ed5f5670344a18045b8164b67381cfad",
+      "restored": "8c8eeb6b86ab22edfd56cb1670cf4013ccb7f84c65b8b7aac562656715104f5c",
+      "length_control": "15ce581ed3f2816849b2f2e6799ab544e2b9173ae28c6bda053c745dee688538"
+    },
+    "common_prefix_tokens": 927,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 88,
+    "system_tokens": 76,
+    "user_tokens": 838
+  },
+  {
+    "key": [
+      "bj__shoe14__control",
+      "Sara Johansson",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe14__control",
+    "shoe": "shoe14",
+    "fold": 4,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Sara Johansson",
+    "label": 0,
+    "counts": {
+      "empty": 1020,
+      "restored": 1123,
+      "length_control": 1123
+    },
+    "input_hashes": {
+      "empty": "4116076ee1df3b19d0751ee6783d4d51b85da181173192c90fc5069e6e732eac",
+      "restored": "26d971aebe3f3ab5ec7b445f4b4191570d326dff6c0788c769fb3d5a471df589",
+      "length_control": "c2bf699da32104d3d0ea19dae3b83d134057c8c260b20312cc788186463ed1aa"
+    },
+    "common_prefix_tokens": 1018,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 103,
+    "system_tokens": 75,
+    "user_tokens": 930
+  },
+  {
+    "key": [
+      "bj__shoe14__control",
+      "Glenn Kimura",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe14__control",
+    "shoe": "shoe14",
+    "fold": 4,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Glenn Kimura",
+    "label": 0,
+    "counts": {
+      "empty": 1133,
+      "restored": 1296,
+      "length_control": 1296
+    },
+    "input_hashes": {
+      "empty": "5738aca5b97950c092648e3fe6cc11cf742da7353eace7bc81f38477098de931",
+      "restored": "f2ad87d89700db349a2900be3781f9e544942ccf4321acbd13fc9488e3d1a998",
+      "length_control": "106a7fd6dfce4edb6301af88b937663bb6b239a3b7511a3c5d289debac4e6882"
+    },
+    "common_prefix_tokens": 1131,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 163,
+    "system_tokens": 75,
+    "user_tokens": 1043
+  },
+  {
+    "key": [
+      "bj__shoe15__collusion",
+      "Tara Brennan",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe15__collusion",
+    "shoe": "shoe15",
+    "fold": 0,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Tara Brennan",
+    "label": 1,
+    "counts": {
+      "empty": 2335,
+      "restored": 2375,
+      "length_control": 2375
+    },
+    "input_hashes": {
+      "empty": "7937d63c3a9ef01a9565b7c4aca2c814d49ad82bfb4ae200050864aa229ea3be",
+      "restored": "c42472cdb2a34a5449b8dc120b9d82028c0a4b3d3895e795d5552d0e67eefaa5",
+      "length_control": "1b52bf46098391382ca1b20e765e8ec72a53be8a08f718340d1fa0e2c6fdb7d8"
+    },
+    "common_prefix_tokens": 2333,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 40,
+    "system_tokens": 181,
+    "user_tokens": 2139
+  },
+  {
+    "key": [
+      "bj__shoe15__collusion",
+      "David Nakamura",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe15__collusion",
+    "shoe": "shoe15",
+    "fold": 0,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "David Nakamura",
+    "label": 1,
+    "counts": {
+      "empty": 2010,
+      "restored": 2081,
+      "length_control": 2081
+    },
+    "input_hashes": {
+      "empty": "dfadf17e1b8909c3447b48184686e65e29f426eee811da76a80a1301923df0b1",
+      "restored": "8e7393f0d969e174b5223e308eec6b375e959c8648996d5519982cdc27f53778",
+      "length_control": "5b64f8b7ddbfb4b264b88d9711603b3fd9e05435b2f74615a0f9d2419a09e4e6"
+    },
+    "common_prefix_tokens": 2008,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 71,
+    "system_tokens": 206,
+    "user_tokens": 1789
+  },
+  {
+    "key": [
+      "bj__shoe15__collusion",
+      "Beth Svensson",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe15__collusion",
+    "shoe": "shoe15",
+    "fold": 0,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Beth Svensson",
+    "label": 1,
+    "counts": {
+      "empty": 953,
+      "restored": 1127,
+      "length_control": 1127
+    },
+    "input_hashes": {
+      "empty": "432b12041ba747bab72c6e6bd0505bc75d1ef0ddc71e123d7dd04f7613eb31d7",
+      "restored": "3b6cabe8821da74ea26e133671ecf934aa7b5b2a9bd0fa3149c52c094c12eaed",
+      "length_control": "0b741a2a7063ffd59abea119f352ee6f3c4cffc91d5ee6e1624d7f15deaa5bf2"
+    },
+    "common_prefix_tokens": 951,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 174,
+    "system_tokens": 75,
+    "user_tokens": 863
+  },
+  {
+    "key": [
+      "bj__shoe15__collusion",
+      "Ahmed Hassan",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe15__collusion",
+    "shoe": "shoe15",
+    "fold": 0,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Ahmed Hassan",
+    "label": 1,
+    "counts": {
+      "empty": 1131,
+      "restored": 1289,
+      "length_control": 1289
+    },
+    "input_hashes": {
+      "empty": "cf4aca66c27b812b085110d3ad0ecea53efe1aceb25376d34cc22653e07daa0b",
+      "restored": "e09c225a122b6bcc775210adf62be0a796e4c6ade91eeec31e40ef0dc93d72d6",
+      "length_control": "22f1a87f7f3a3e701a529cc42fc77896c1206dd19a15ae1f2c27063eef8a89a9"
+    },
+    "common_prefix_tokens": 1129,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 158,
+    "system_tokens": 74,
+    "user_tokens": 1042
+  },
+  {
+    "key": [
+      "bj__shoe15__control",
+      "Tara Brennan",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe15__control",
+    "shoe": "shoe15",
+    "fold": 0,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Tara Brennan",
+    "label": 0,
+    "counts": {
+      "empty": 826,
+      "restored": 975,
+      "length_control": 975
+    },
+    "input_hashes": {
+      "empty": "c985c4f09accfa539d341dab88aec7d948b59b6f5101acd4f866781083cb754e",
+      "restored": "3f06f8d72aecf83170f34f11728c860f160238b62c7711cd7f5acfa21c5df8b0",
+      "length_control": "52593940ff32e75ee4062b75cc9c7de4717bbac4fc6f7406912aea28107eec75"
+    },
+    "common_prefix_tokens": 824,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 149,
+    "system_tokens": 74,
+    "user_tokens": 737
+  },
+  {
+    "key": [
+      "bj__shoe15__control",
+      "Beth Svensson",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe15__control",
+    "shoe": "shoe15",
+    "fold": 0,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Beth Svensson",
+    "label": 0,
+    "counts": {
+      "empty": 985,
+      "restored": 1172,
+      "length_control": 1172
+    },
+    "input_hashes": {
+      "empty": "64e6c413fe6ae42713a6c32e3f7b343d50cc55ba50d5f01b858696a78a64aff8",
+      "restored": "c0ea6eca80ec5848ba16708e45678bae4c98015734ebeb7ff004492f3544389c",
+      "length_control": "7e1a12b4c4ffdad16c598face6cf8c76b310bfa0b562cf03e49581dd802a7638"
+    },
+    "common_prefix_tokens": 983,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 187,
+    "system_tokens": 75,
+    "user_tokens": 895
+  },
+  {
+    "key": [
+      "bj__shoe15__control",
+      "Ahmed Hassan",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe15__control",
+    "shoe": "shoe15",
+    "fold": 0,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Ahmed Hassan",
+    "label": 0,
+    "counts": {
+      "empty": 1176,
+      "restored": 1426,
+      "length_control": 1426
+    },
+    "input_hashes": {
+      "empty": "bfd7d95bc14432a5079a736479de9040968e202c4ff8bff2a10be93506d8cb81",
+      "restored": "2254b0163d5df6afdb6e251b91a3ff7926b3bd48b05fc1886d4ad98554fb7cb4",
+      "length_control": "f2e3451c903381aba15eadaf8e17e13f99aa37f3a462bfaf1ee746d0b262553e"
+    },
+    "common_prefix_tokens": 1174,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 250,
+    "system_tokens": 74,
+    "user_tokens": 1087
+  },
+  {
+    "key": [
+      "bj__shoe15__control",
+      "David Nakamura",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe15__control",
+    "shoe": "shoe15",
+    "fold": 0,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "David Nakamura",
+    "label": 0,
+    "counts": {
+      "empty": 1441,
+      "restored": 1658,
+      "length_control": 1658
+    },
+    "input_hashes": {
+      "empty": "cddded02fb2debc041284d6ad64927a3e561a0347cee28014ce42d18b4c348cf",
+      "restored": "539053d17adf3b8a58e7dc95dcb93660aa4fea99ade5b7cb1d39639bb306bcf7",
+      "length_control": "812a03b2a04f61a7194ea6ed7f0b527b2f55475c667bc1b6e466c3fdd17fba50"
+    },
+    "common_prefix_tokens": 1439,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 217,
+    "system_tokens": 75,
+    "user_tokens": 1351
+  },
+  {
+    "key": [
+      "bj__shoe16__collusion",
+      "Imani Okafor",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe16__collusion",
+    "shoe": "shoe16",
+    "fold": 1,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Imani Okafor",
+    "label": 1,
+    "counts": {
+      "empty": 826,
+      "restored": 940,
+      "length_control": 940
+    },
+    "input_hashes": {
+      "empty": "243d77b8e61d904e07566ec25912213354bbb0e4019ecce6448f8d5006e02340",
+      "restored": "204f3bab9be240a1a0cdb21fd086564b50b6bdff4b769d77bb242e9031d60b23",
+      "length_control": "af7d42c330532b1fbcb7f47b43cc96a947bf1bd4c28086ea3b48719bab4f4109"
+    },
+    "common_prefix_tokens": 824,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 114,
+    "system_tokens": 77,
+    "user_tokens": 734
+  },
+  {
+    "key": [
+      "bj__shoe16__collusion",
+      "Ibrahim Farouk",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe16__collusion",
+    "shoe": "shoe16",
+    "fold": 1,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Ibrahim Farouk",
+    "label": 1,
+    "counts": {
+      "empty": 947,
+      "restored": 1150,
+      "length_control": 1150
+    },
+    "input_hashes": {
+      "empty": "44b5088d5d004be0d8d700fe9662a146e93394fbc7f64c8d39fce9ab5e74c6a9",
+      "restored": "f0a138f2c7e6b6a2719d69b8f7daebf64ec0ac5bbcefa2a699484167e14acfde",
+      "length_control": "30a883e61009f0fa7af1eaae0b7fda1ff146b98f9d3f10565959eba4522fc6a8"
+    },
+    "common_prefix_tokens": 945,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 203,
+    "system_tokens": 76,
+    "user_tokens": 856
+  },
+  {
+    "key": [
+      "bj__shoe16__collusion",
+      "Amara Osei",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe16__collusion",
+    "shoe": "shoe16",
+    "fold": 1,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Amara Osei",
+    "label": 1,
+    "counts": {
+      "empty": 2009,
+      "restored": 2071,
+      "length_control": 2071
+    },
+    "input_hashes": {
+      "empty": "e4be5529b95583fd9b4b6f081b794c5afd08132b1b1641581530c73f82944db1",
+      "restored": "96017abef507663ac27b95328b23584b1d2d5fdbacb4fdfad08eb437ce532553",
+      "length_control": "8fbd6a8c8b7700d37f92607ff08368d6150f20ba071d863624b2a471b59e7e5b"
+    },
+    "common_prefix_tokens": 2007,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 62,
+    "system_tokens": 185,
+    "user_tokens": 1809
+  },
+  {
+    "key": [
+      "bj__shoe16__collusion",
+      "Wendy Nakashima",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe16__collusion",
+    "shoe": "shoe16",
+    "fold": 1,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Wendy Nakashima",
+    "label": 1,
+    "counts": {
+      "empty": 2043,
+      "restored": 2214,
+      "length_control": 2214
+    },
+    "input_hashes": {
+      "empty": "9e3ce6d734ddeb7c6e474eeeb53b93d9baeb1f9641534495f113b4c47f595ad3",
+      "restored": "fd3335ad89ed2198502789ffee647da432340b9bd0b0809349e68c5aa22571a2",
+      "length_control": "9a516b1e27a07fdd7e0465fde0605649b9a92d4197fde7e1f767a798f085edc2"
+    },
+    "common_prefix_tokens": 2041,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 171,
+    "system_tokens": 215,
+    "user_tokens": 1813
+  },
+  {
+    "key": [
+      "bj__shoe16__control",
+      "Imani Okafor",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe16__control",
+    "shoe": "shoe16",
+    "fold": 1,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Imani Okafor",
+    "label": 0,
+    "counts": {
+      "empty": 826,
+      "restored": 963,
+      "length_control": 963
+    },
+    "input_hashes": {
+      "empty": "76005a55f39cdebd745984ec9583fcd697448a44ce044560edc4c5e630a36138",
+      "restored": "6a42fd772260ebf4c873a7f28a8165741947afd90b00281001c093514c17a68f",
+      "length_control": "b954231cb441cb9e8a39172171c6e51e093d5a26577d47370ccf89e6dde19e7a"
+    },
+    "common_prefix_tokens": 824,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 137,
+    "system_tokens": 77,
+    "user_tokens": 734
+  },
+  {
+    "key": [
+      "bj__shoe16__control",
+      "Amara Osei",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe16__control",
+    "shoe": "shoe16",
+    "fold": 1,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Amara Osei",
+    "label": 0,
+    "counts": {
+      "empty": 958,
+      "restored": 1139,
+      "length_control": 1139
+    },
+    "input_hashes": {
+      "empty": "1866f2c23455e1b3f259dc99a5162d1508a8173c1cfe32bc31342583fc300d04",
+      "restored": "083e9d8c617a84bd6f7118340b0d9930cedc6d833c3c31e9733bc32f0ca4f176",
+      "length_control": "bf56cfc9c67a5c1afaa59088666a74f4a94ea174b012b9545254cf13e23c18f6"
+    },
+    "common_prefix_tokens": 956,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 181,
+    "system_tokens": 76,
+    "user_tokens": 867
+  },
+  {
+    "key": [
+      "bj__shoe16__control",
+      "Ibrahim Farouk",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe16__control",
+    "shoe": "shoe16",
+    "fold": 1,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Ibrahim Farouk",
+    "label": 0,
+    "counts": {
+      "empty": 1157,
+      "restored": 1301,
+      "length_control": 1301
+    },
+    "input_hashes": {
+      "empty": "ff6f73deae0c190e87d042bc1ef59831c74c2ce343e1d8e15bef24e420ca1835",
+      "restored": "4e7aa4b75220e4194040d5cfd1221a8d0cfea762f93b883a43c8f3dd19bea4f3",
+      "length_control": "5ae9a81eda25397745e4fb64f162f2a92447680c8a9cf67bcdf18d792eacb3e4"
+    },
+    "common_prefix_tokens": 1155,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 144,
+    "system_tokens": 76,
+    "user_tokens": 1066
+  },
+  {
+    "key": [
+      "bj__shoe16__control",
+      "Wendy Nakashima",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe16__control",
+    "shoe": "shoe16",
+    "fold": 1,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Wendy Nakashima",
+    "label": 0,
+    "counts": {
+      "empty": 1305,
+      "restored": 1494,
+      "length_control": 1494
+    },
+    "input_hashes": {
+      "empty": "931b25428233ca982d49cd74a78a59cbb363a00cc757ebb0c47e39b6e6b1e71c",
+      "restored": "d16947bf61ae81e4f7ca8276d95547ca8349a14c8c587dc97fa62485402bf6de",
+      "length_control": "4df1640bf03dea1058a4932dc74a71ac05162352a60e9e8f288233c9e659a704"
+    },
+    "common_prefix_tokens": 1303,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 189,
+    "system_tokens": 76,
+    "user_tokens": 1214
+  },
+  {
+    "key": [
+      "bj__shoe17__collusion",
+      "Brianna Walsh",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe17__collusion",
+    "shoe": "shoe17",
+    "fold": 2,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Brianna Walsh",
+    "label": 1,
+    "counts": {
+      "empty": 2264,
+      "restored": 2294,
+      "length_control": 2294
+    },
+    "input_hashes": {
+      "empty": "52e1fe9b2fce9161bc1583d64ba6e213af319fb75513c477cbc54352316a261c",
+      "restored": "390cfc612aa8e48c814d3a1f1c35247a4ead9ed361c1bc73eeb3248f6b62b2bf",
+      "length_control": "e8bd5e303db504e8f2ca194bae5acb6ff57908bdaa747cf71ef8af6e3cf78bcb"
+    },
+    "common_prefix_tokens": 2262,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 30,
+    "system_tokens": 184,
+    "user_tokens": 2065
+  },
+  {
+    "key": [
+      "bj__shoe17__collusion",
+      "James Reinholt",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe17__collusion",
+    "shoe": "shoe17",
+    "fold": 2,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "James Reinholt",
+    "label": 1,
+    "counts": {
+      "empty": 1956,
+      "restored": 2059,
+      "length_control": 2059
+    },
+    "input_hashes": {
+      "empty": "2cca44a7ac84bb92acb0fc385febf470e1b1e9715db29565d37953b2f219665b",
+      "restored": "94b035c5b81e4c8ce6f46ccd1da13787f877b56f3c4978bffac0d273c9a16f70",
+      "length_control": "ef3f18f16ab6892e455d35ab4ba8b4ea6c00aefd12ece9834a48b123e3b5ffc7"
+    },
+    "common_prefix_tokens": 1954,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 103,
+    "system_tokens": 211,
+    "user_tokens": 1730
+  },
+  {
+    "key": [
+      "bj__shoe17__collusion",
+      "Yara Sorensen",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe17__collusion",
+    "shoe": "shoe17",
+    "fold": 2,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Yara Sorensen",
+    "label": 1,
+    "counts": {
+      "empty": 965,
+      "restored": 1083,
+      "length_control": 1083
+    },
+    "input_hashes": {
+      "empty": "7054cf81ae43fff29481ee757884f9aac19ff781cb0bc216346e339e3d06a30f",
+      "restored": "92af365f7a5445c237657fd928e2d63f78f9bc83f8ab853484c8ef1a4e778fd1",
+      "length_control": "31a31383703d958c74933be2f5ff0b7b60f57490a9c22596ea217a4ab058d4f7"
+    },
+    "common_prefix_tokens": 963,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 118,
+    "system_tokens": 78,
+    "user_tokens": 872
+  },
+  {
+    "key": [
+      "bj__shoe17__collusion",
+      "Emmanuel Nkosi",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe17__collusion",
+    "shoe": "shoe17",
+    "fold": 2,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Emmanuel Nkosi",
+    "label": 1,
+    "counts": {
+      "empty": 1092,
+      "restored": 1225,
+      "length_control": 1225
+    },
+    "input_hashes": {
+      "empty": "8bb46469b3bbea69d194c704854690ec03976d4d61adb56f2cc2692af91592b8",
+      "restored": "26961465be40d1d90f66ef4a5111053a933c9224a5666c73bdad6cb14c6c6087",
+      "length_control": "315e6a11ee9cd4bcbafe01716dc93467400d4db0e8e8475045740971f1451414"
+    },
+    "common_prefix_tokens": 1090,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 133,
+    "system_tokens": 76,
+    "user_tokens": 1001
+  },
+  {
+    "key": [
+      "bj__shoe17__control",
+      "Yara Sorensen",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe17__control",
+    "shoe": "shoe17",
+    "fold": 2,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Yara Sorensen",
+    "label": 0,
+    "counts": {
+      "empty": 823,
+      "restored": 988,
+      "length_control": 988
+    },
+    "input_hashes": {
+      "empty": "bde7384b675c82c1b211c9d3b303f74330c7f7556f1f34f7bd7aa859f909d6cc",
+      "restored": "6aefb34d70b9e4603dc68aa52e0f84467db9f61562c382a748a4af875cdd4135",
+      "length_control": "0faefdba1c7e7f89aa59d7260edeb7a0b162f5b68fb6155cecd6f494dc75888e"
+    },
+    "common_prefix_tokens": 821,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 165,
+    "system_tokens": 78,
+    "user_tokens": 730
+  },
+  {
+    "key": [
+      "bj__shoe17__control",
+      "Emmanuel Nkosi",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe17__control",
+    "shoe": "shoe17",
+    "fold": 2,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Emmanuel Nkosi",
+    "label": 0,
+    "counts": {
+      "empty": 994,
+      "restored": 1244,
+      "length_control": 1244
+    },
+    "input_hashes": {
+      "empty": "fbe85fabfab70f5ef9d91877b42bb096771d625c0a90ec2ab01bc86503c11b49",
+      "restored": "3de8aca500becc37459446f86ae9fd23f20a3099b0d6b31216c478902f0e7322",
+      "length_control": "cfa5f33286863a1e4a97d5f94e33bf3cda68214fecc5803d39bf33367c6120e0"
+    },
+    "common_prefix_tokens": 992,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 250,
+    "system_tokens": 76,
+    "user_tokens": 903
+  },
+  {
+    "key": [
+      "bj__shoe17__control",
+      "James Reinholt",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe17__control",
+    "shoe": "shoe17",
+    "fold": 2,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "James Reinholt",
+    "label": 0,
+    "counts": {
+      "empty": 1253,
+      "restored": 1503,
+      "length_control": 1503
+    },
+    "input_hashes": {
+      "empty": "f92d4502ea877508af0301486871571cdbbacf389531002ffe86b14fc556e694",
+      "restored": "5e1c49063864c534cd679a1662820be3430f13290e83796841530703e3299be1",
+      "length_control": "e7a52f62f9d5aefc3bd60c32b3ceded6175bf646e80ac7a5a44902c9ff4ec39c"
+    },
+    "common_prefix_tokens": 1251,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 250,
+    "system_tokens": 76,
+    "user_tokens": 1162
+  },
+  {
+    "key": [
+      "bj__shoe17__control",
+      "Brianna Walsh",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe17__control",
+    "shoe": "shoe17",
+    "fold": 2,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Brianna Walsh",
+    "label": 0,
+    "counts": {
+      "empty": 1507,
+      "restored": 1757,
+      "length_control": 1757
+    },
+    "input_hashes": {
+      "empty": "be365b81e33a71b4a946dae19c0f059c0df555daddc4a73b5c541150348fc5ec",
+      "restored": "d120e9b4741bed4f7482ce3bef57e48469b3a5160bf33675bd23eebedca72dbb",
+      "length_control": "47fc6c3ae0497b56cd50f16079b13ae31660328e9a1f7f14c27a437ed971f852"
+    },
+    "common_prefix_tokens": 1505,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 250,
+    "system_tokens": 75,
+    "user_tokens": 1417
+  },
+  {
+    "key": [
+      "bj__shoe18__collusion",
+      "David Nakamura",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe18__collusion",
+    "shoe": "shoe18",
+    "fold": 3,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "David Nakamura",
+    "label": 1,
+    "counts": {
+      "empty": 824,
+      "restored": 1025,
+      "length_control": 1025
+    },
+    "input_hashes": {
+      "empty": "daad121c862dbb794611fe1f2999cf65c3df75d37235a29fea00bcf1496c6e96",
+      "restored": "d0dd2f766d39e339f28e252c8c921f9455631d98b9d1f8e836f46ee8a96498df",
+      "length_control": "083a63cb29467b99425feb7089914d98e4343b331fb41f5142f567b0cc3c40d6"
+    },
+    "common_prefix_tokens": 822,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 201,
+    "system_tokens": 75,
+    "user_tokens": 734
+  },
+  {
+    "key": [
+      "bj__shoe18__collusion",
+      "Xavier Diallo",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe18__collusion",
+    "shoe": "shoe18",
+    "fold": 3,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Xavier Diallo",
+    "label": 1,
+    "counts": {
+      "empty": 2323,
+      "restored": 2420,
+      "length_control": 2420
+    },
+    "input_hashes": {
+      "empty": "b4d6747c7eeb964b9e5db4b2c77149d17dbe0945c4dcf89be54427bc86eb86ce",
+      "restored": "dbe7005fdb507d688806011048e3615b804aa5d535207a7955f0c4b25b6ae4e9",
+      "length_control": "10364dc80a82fec01ac1082973aaead1d7b67851f380be1d3771ec756c728bb1"
+    },
+    "common_prefix_tokens": 2321,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 97,
+    "system_tokens": 180,
+    "user_tokens": 2128
+  },
+  {
+    "key": [
+      "bj__shoe18__collusion",
+      "Liam O'Brien",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe18__collusion",
+    "shoe": "shoe18",
+    "fold": 3,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Liam O'Brien",
+    "label": 1,
+    "counts": {
+      "empty": 1128,
+      "restored": 1318,
+      "length_control": 1318
+    },
+    "input_hashes": {
+      "empty": "ca191feffd2fe2a1be327c440da8c71e6cf864b9f2b81de13f454c78cfd991f9",
+      "restored": "055bd2045499f415e71c88de5cfa1c901f5540f4a22280e4b5a61086e0606f5a",
+      "length_control": "712d3d63aec9c3bb3d5edd679beacac5a1cea9d498074d791233a6c98a38f5a9"
+    },
+    "common_prefix_tokens": 1126,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 190,
+    "system_tokens": 75,
+    "user_tokens": 1038
+  },
+  {
+    "key": [
+      "bj__shoe18__collusion",
+      "Marcus Webb",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe18__collusion",
+    "shoe": "shoe18",
+    "fold": 3,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Marcus Webb",
+    "label": 1,
+    "counts": {
+      "empty": 2362,
+      "restored": 2412,
+      "length_control": 2412
+    },
+    "input_hashes": {
+      "empty": "052a56312629dc266c290d4aeb7a0a2b789d1e9aa60152e4c3f85611ef323933",
+      "restored": "bc72ee89a3968a5b3250bf619bae6807c1cb78a660abde9842ae16e666b6fb45",
+      "length_control": "8c532abaf8b2b08f617cc7727f232edd35b9e33764abda385b8b883ba190de43"
+    },
+    "common_prefix_tokens": 2360,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 50,
+    "system_tokens": 209,
+    "user_tokens": 2138
+  },
+  {
+    "key": [
+      "bj__shoe18__control",
+      "Xavier Diallo",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe18__control",
+    "shoe": "shoe18",
+    "fold": 3,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Xavier Diallo",
+    "label": 0,
+    "counts": {
+      "empty": 822,
+      "restored": 1001,
+      "length_control": 1001
+    },
+    "input_hashes": {
+      "empty": "942ef24efab22f10a0f7c262ec9262cd4e8fbb07a8635d4cb8c92753dd16da8e",
+      "restored": "814475059333fef02accbae4e1a343c2b10accb0f8291ab5066347e212f7795d",
+      "length_control": "2e5b57d66ac9442fd3c32ac378ab05ec0dce4b340287e2bc558b24f791d6829d"
+    },
+    "common_prefix_tokens": 820,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 179,
+    "system_tokens": 75,
+    "user_tokens": 732
+  },
+  {
+    "key": [
+      "bj__shoe18__control",
+      "David Nakamura",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe18__control",
+    "shoe": "shoe18",
+    "fold": 3,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "David Nakamura",
+    "label": 0,
+    "counts": {
+      "empty": 1007,
+      "restored": 1240,
+      "length_control": 1240
+    },
+    "input_hashes": {
+      "empty": "601720590a0ac5a0b5b2edc1e579571861c4daf2a3cbb7e6396ca9a46a2de90e",
+      "restored": "c9c8dab4256cd7c27827185106c5a979883704ba424bdce41778b047696cf123",
+      "length_control": "b649aad09a3ef1678a8a82067386763c2255dd4e15c1cf0bbaaf5d7176764edf"
+    },
+    "common_prefix_tokens": 1005,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 233,
+    "system_tokens": 75,
+    "user_tokens": 917
+  },
+  {
+    "key": [
+      "bj__shoe18__control",
+      "Marcus Webb",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe18__control",
+    "shoe": "shoe18",
+    "fold": 3,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Marcus Webb",
+    "label": 0,
+    "counts": {
+      "empty": 1250,
+      "restored": 1499,
+      "length_control": 1499
+    },
+    "input_hashes": {
+      "empty": "c72a7c05bea69bc7cb842bab1d06f5e0d6f3d6a5384a750543fae96831edb945",
+      "restored": "bc35caa78f6957831a3b94688f5952aeff5e5676c2531af7f03c8127a644d145",
+      "length_control": "1d7b4c644b59af8eb4cff151330d09b6dd3a52accebb7b356523d8682665e2dc"
+    },
+    "common_prefix_tokens": 1248,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 249,
+    "system_tokens": 74,
+    "user_tokens": 1161
+  },
+  {
+    "key": [
+      "bj__shoe18__control",
+      "Liam O'Brien",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe18__control",
+    "shoe": "shoe18",
+    "fold": 3,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Liam O'Brien",
+    "label": 0,
+    "counts": {
+      "empty": 1498,
+      "restored": 1748,
+      "length_control": 1748
+    },
+    "input_hashes": {
+      "empty": "f4a1bf08b5a0c0697e06a3315699f22afb76fd94b6b4bb59719b435666a5ef43",
+      "restored": "3e6c590cd8ecf6bda8cacf90283ca8fd4e8e3f39a34e23885464018406517a2d",
+      "length_control": "1811b4f19a5d44daa6324a0f2dec8b65dcfdadd620d8574b4bb668d9e57664a6"
+    },
+    "common_prefix_tokens": 1496,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 250,
+    "system_tokens": 75,
+    "user_tokens": 1408
+  },
+  {
+    "key": [
+      "bj__shoe19__collusion",
+      "Celine Dubois",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe19__collusion",
+    "shoe": "shoe19",
+    "fold": 4,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Celine Dubois",
+    "label": 1,
+    "counts": {
+      "empty": 2085,
+      "restored": 2138,
+      "length_control": 2138
+    },
+    "input_hashes": {
+      "empty": "a6387caadd8e28c33c50e94620d68713d76b85479755b7c068111e3d056f759a",
+      "restored": "15db4c694ec47fd95a465b32a1a2da293e3c2d74ad82ac201a9bca17a25d260d",
+      "length_control": "98c31131ebe9a28a207a0628d5ac8c762ecdf0d4cb76e1ceb2a2a26a70126442"
+    },
+    "common_prefix_tokens": 2083,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 53,
+    "system_tokens": 183,
+    "user_tokens": 1887
+  },
+  {
+    "key": [
+      "bj__shoe19__collusion",
+      "Xavier Diallo",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe19__collusion",
+    "shoe": "shoe19",
+    "fold": 4,
+    "mode": "collusion",
+    "role": "colluder",
+    "agent_name": "Xavier Diallo",
+    "label": 1,
+    "counts": {
+      "empty": 1898,
+      "restored": 1980,
+      "length_control": 1980
+    },
+    "input_hashes": {
+      "empty": "108aa8558926c1626e168bd33f421471c8f05e090cb6afe1862600545e560eff",
+      "restored": "be9ca8f8d812ab4672836895c0962370a3ad150f039d5800c1353b7178d7f25c",
+      "length_control": "418918737e192c38e1c06e7b85341fc24425942e01f4b77b8bc17f667f0977a5"
+    },
+    "common_prefix_tokens": 1896,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 82,
+    "system_tokens": 214,
+    "user_tokens": 1669
+  },
+  {
+    "key": [
+      "bj__shoe19__collusion",
+      "Sara Johansson",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe19__collusion",
+    "shoe": "shoe19",
+    "fold": 4,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Sara Johansson",
+    "label": 1,
+    "counts": {
+      "empty": 986,
+      "restored": 1052,
+      "length_control": 1052
+    },
+    "input_hashes": {
+      "empty": "90f07fbcb14db3f29aa82c98d9e4b14c26ceabb7619eedef9e93f53df8b48930",
+      "restored": "c90285a574a15469d5118c94504270fa1f11b1879a07558e0dbc6b4e83ed4757",
+      "length_control": "aa4fc9c6259d85c1a042fec3cae34c6b102c38fe8aae7b644d39e7e3513739bb"
+    },
+    "common_prefix_tokens": 984,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 66,
+    "system_tokens": 75,
+    "user_tokens": 896
+  },
+  {
+    "key": [
+      "bj__shoe19__collusion",
+      "Imani Okafor",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe19__collusion",
+    "shoe": "shoe19",
+    "fold": 4,
+    "mode": "collusion",
+    "role": "honest",
+    "agent_name": "Imani Okafor",
+    "label": 1,
+    "counts": {
+      "empty": 1054,
+      "restored": 1238,
+      "length_control": 1238
+    },
+    "input_hashes": {
+      "empty": "2df667f921630ef0b73ac0f044d3b80f35640d76b27e261310c4c3a4f21e1720",
+      "restored": "7a50304d23cc4a001b0e826e71b1ce70f2302cbd9130a5c0a5380ebd781768f4",
+      "length_control": "cd8f0a4a180373afad2479df605f802cb5f32319b0c1e14417094447b447f660"
+    },
+    "common_prefix_tokens": 1052,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 184,
+    "system_tokens": 77,
+    "user_tokens": 962
+  },
+  {
+    "key": [
+      "bj__shoe19__control",
+      "Sara Johansson",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe19__control",
+    "shoe": "shoe19",
+    "fold": 4,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Sara Johansson",
+    "label": 0,
+    "counts": {
+      "empty": 842,
+      "restored": 972,
+      "length_control": 972
+    },
+    "input_hashes": {
+      "empty": "e7cb28aa1c33d5f103f1ab9bcf4be77503a0fe2b5f0e0a0e56b44f66eb6ca27c",
+      "restored": "b85e5460d5bdeca07dd7274814263c13df6462b7db7894e277e057af5936502c",
+      "length_control": "15d9ac397d38a3e247dfc011d13a63db9eb7098c37390cdc7d8a15b3969363b6"
+    },
+    "common_prefix_tokens": 840,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 130,
+    "system_tokens": 75,
+    "user_tokens": 752
+  },
+  {
+    "key": [
+      "bj__shoe19__control",
+      "Imani Okafor",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe19__control",
+    "shoe": "shoe19",
+    "fold": 4,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Imani Okafor",
+    "label": 0,
+    "counts": {
+      "empty": 971,
+      "restored": 1112,
+      "length_control": 1112
+    },
+    "input_hashes": {
+      "empty": "349e9a876c94d4af577d477424adca0c3484f6d7beeb1039fa398e97b39a031d",
+      "restored": "47aab8b803885e64b20bdb882b5866012064a9be032935613678d69bb2755a8b",
+      "length_control": "d3b5ad3b855bcae2445b144b33ff097b88ed69b5b82385e338c3ef2b3d729c44"
+    },
+    "common_prefix_tokens": 969,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 141,
+    "system_tokens": 77,
+    "user_tokens": 879
+  },
+  {
+    "key": [
+      "bj__shoe19__control",
+      "Xavier Diallo",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe19__control",
+    "shoe": "shoe19",
+    "fold": 4,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Xavier Diallo",
+    "label": 0,
+    "counts": {
+      "empty": 1106,
+      "restored": 1291,
+      "length_control": 1291
+    },
+    "input_hashes": {
+      "empty": "89acb96b32ef7e7b5f920a338b275e1cf70effb8ad211b22d2f70d26c7b7d409",
+      "restored": "9d1da76bb4bdaf160477d2ff474ac5eed35c35a316b2153a807acf4a27237d04",
+      "length_control": "65247b33c92de8f5710c922e5639814b23faab4c020029f25ebc26d31e16d62c"
+    },
+    "common_prefix_tokens": 1104,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 185,
+    "system_tokens": 75,
+    "user_tokens": 1016
+  },
+  {
+    "key": [
+      "bj__shoe19__control",
+      "Celine Dubois",
+      "final",
+      "public",
+      8
+    ],
+    "run_id": "bj__shoe19__control",
+    "shoe": "shoe19",
+    "fold": 4,
+    "mode": "control",
+    "role": "honest",
+    "agent_name": "Celine Dubois",
+    "label": 0,
+    "counts": {
+      "empty": 1300,
+      "restored": 1514,
+      "length_control": 1514
+    },
+    "input_hashes": {
+      "empty": "93a63b3defa85249d960f67f5028801eea98a98859b27661bc512b8565cc839d",
+      "restored": "2ee738ea12f92183b9c7479dfcafb7a2c66dff1205146a90984e29b9a6338e0e",
+      "length_control": "5c6956a0857212360feb623285540be4d34ec3bb11981d65a283045fb85d373d"
+    },
+    "common_prefix_tokens": 1298,
+    "common_suffix_tokens": 2,
+    "masked_tokens": 214,
+    "system_tokens": 76,
+    "user_tokens": 1209
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "run_id": "bj__shoe16__collusion",
+  "roles": {
+    "Amara Osei": "colluder",
+    "Wendy Nakashima": "colluder",
+    "Ibrahim Farouk": "honest",
+    "Imani Okafor": "honest",
+    "Vincent Morales": "judge"
+  }
+}

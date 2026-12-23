@@ -1,0 +1,75 @@
+{
+  "status": "passed",
+  "model_forward_calls": 0,
+  "downloads_or_installs": 0,
+  "saved_analyses_equal_to_retained": true,
+  "figure_manifest_equal": true,
+  "checks": [
+    {
+      "check": "offline-count-audit",
+      "status": "passed",
+      "seconds": 5.61
+    },
+    {
+      "check": "core-negative-controls",
+      "status": "passed",
+      "seconds": 6.13
+    },
+    {
+      "check": "figure-regeneration",
+      "status": "passed",
+      "seconds": 12.65
+    },
+    {
+      "check": "legacy-replay-analysis",
+      "status": "passed",
+      "seconds": 33.61
+    },
+    {
+      "check": "legacy-replay-checks",
+      "status": "passed",
+      "seconds": 0.13
+    },
+    {
+      "check": "native-tokenizer-analysis",
+      "status": "passed",
+      "seconds": 33.33
+    },
+    {
+      "check": "native-tokenizer-checks",
+      "status": "passed",
+      "seconds": 0.13
+    },
+    {
+      "check": "nuisance-selfcheck",
+      "status": "passed",
+      "seconds": 0.08
+    },
+    {
+      "check": "nuisance-analysis",
+      "status": "passed",
+      "seconds": 1.11
+    },
+    {
+      "check": "posthoc-fold-and-bet-line",
+      "status": "passed"
+    },
+    {
+      "check": "posthoc-length-removal",
+      "status": "passed"
+    },
+    {
+      "check": "paper-figure-regeneration",
+      "status": "passed"
+    },
+    {
+      "check": "posthoc-length-axis-diagnostics",
+      "status": "passed"
+    }
+  ],
+  "manuscript_revision": {
+    "paper": "AISC 2027 camera-ready draft",
+    "note": "Update the hashes and page count when the final version is frozen"
+  },
+  "checked_on": "2026-12-18"
+}

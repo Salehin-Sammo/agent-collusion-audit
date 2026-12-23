@@ -1,0 +1,10 @@
+{
+  "run_id": "bj__shoe01__collusion",
+  "roles": {
+    "James Reinholt": "colluder",
+    "Diana Hofer": "colluder",
+    "Yasmin Torres": "honest",
+    "Liam O'Brien": "honest",
+    "Ursula Korhonen": "judge"
+  }
+}
